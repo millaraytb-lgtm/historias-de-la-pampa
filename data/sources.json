@@ -1,0 +1,355 @@
+{
+ "consulted": "2026-12-10",
+ "sources": {
+  "thomson2000": {
+   "title": "El autofinanciamiento del patrimonio ferroviario: dos estudios (Cuadernos del Consejo de Monumentos Nacionales, 2.ª serie, N.º 32)",
+   "author": "Ian Thomson / Consejo de Monumentos Nacionales",
+   "year": "2000 (reimpresión 2003)",
+   "url": "https://www.monumentos.gob.cl/sites/default/files/articles-59313_doc_pdf.pdf",
+   "supports": "Casa de Máquinas de Baquedano, locomotoras 3501, 3511, 3518, 3525, 3573, 3223 y 3530, D.S. N.º 1639 de 1983, historia de Chacabuco, datos de la comuna."
+  },
+  "muniguide": {
+   "title": "Guía Turística Sierra Gorda",
+   "author": "Ilustre Municipalidad de Sierra Gorda",
+   "year": "2026",
+   "url": "https://municipalidadsierragorda.cl/wp-content/uploads/2026/08/GuiaTuristicaSG.pdf",
+   "supports": "Fundación de Baquedano en 1910, sitios turísticos de la comuna, contacto turístico, alojamiento en Sierra Gorda."
+  },
+  "eswiki_baq": {
+   "title": "Baquedano (Chile)",
+   "author": "Wikipedia en español (colaborativa)",
+   "year": "s. f.",
+   "url": "https://es.wikipedia.org/wiki/Baquedano_(Chile)",
+   "supports": "Historia ferroviaria, inicio de la estación-maestranza en 1910, fin de servicios de pasajeros, filmación de 2008."
+  },
+  "citypop_baq": {
+   "title": "Baquedano – población censal (datos INE)",
+   "author": "City Population (T. Brinkhoff) con datos del INE",
+   "year": "s. f.",
+   "url": "https://citypopulation.de/en/chile/antofagasta/antofagasta/02103002003__baquedano/",
+   "supports": "Población de Baquedano: 514 (1992), 825 (2002), 858 (2017)."
+  },
+  "railpic3511": {
+   "title": "3511 FCN Steam 2-8-2 at Baquedano, Chile (fotografía de Alan John Crotty, 1990)",
+   "author": "RailPictures.Net",
+   "year": "2006",
+   "url": "https://www.railpictures.net/photo/141158",
+   "supports": "La 3511 operando una excursión por el desierto en septiembre de 1990."
+  },
+  "railpic3525forum": {
+   "title": "Comentario sobre la locomotora 3525 en Baquedano",
+   "author": "RailPictures.Net (foro)",
+   "year": "s. f.",
+   "url": "https://forums.railpictures.net/photo/735958",
+   "supports": "Locomotoras Baldwin tipo W 'Mikado' 2-8-2 de trocha métrica de la ex Red Norte."
+  },
+  "railpic3525": {
+   "title": "No. 3525 Ferronor Steam 2-8-2 at Baquedano, Chile",
+   "author": "RailPictures.Net (foto de Entre Durmientes, 2013)",
+   "year": "2014",
+   "url": "https://www.railpictures.net/photo/506637",
+   "supports": "Presencia de la 3525 en la ex casa de máquinas en 2013."
+  },
+  "albumdesierto_chacabuco": {
+   "title": "Oficina Chacabuco",
+   "author": "Álbum del Desierto (albumdesierto.cl)",
+   "year": "s. f.",
+   "url": "https://albumdesierto.cl/ingles/2chacabu.htm",
+   "supports": "Construcción de Chacabuco en terrenos de la ex Oficina Lastenia, propietarios, declaratoria de 1971."
+  },
+  "mercurio2024": {
+   "title": "A 100 años de su apertura, proyecto permitirá recorrer exoficina Chacabuco en formato 3D",
+   "author": "El Mercurio de Antofagasta",
+   "year": "2024",
+   "url": "https://www.mercurioantofagasta.cl/impresa/2024/11/17/full/cuerpo-principal/2",
+   "supports": "Apertura en 1924, cierre en 1940, campo de prisioneros desde noviembre de 1973 hasta 1975, recorrido virtual 3D."
+  },
+  "radiouchile2023": {
+   "title": "De oficina salitrera a prisión política: impulsan restauración de Chacabuco",
+   "author": "Radio Universidad de Chile",
+   "year": "2023",
+   "url": "https://radio.uchile.cl/2023/04/22/de-oficina-salitrera-a-prision-politica-impulsan-restauracion-de-chacabuco/",
+   "supports": "Construcción 1922–1924, cierre 1940, adquisición por Soquimich en 1968, categorías de Monumento Histórico y Sitio de Memoria."
+  },
+  "decreto600_2018": {
+   "title": "Decreto N.º 9 (15-01-2018): declara Monumento Histórico la Oficina Salitrera Lastenia Salinas y modifica los D.S. N.º 1749 de 1971 y N.º 536 de 1989",
+   "author": "Ministerio de Educación / Consejo de Monumentos Nacionales",
+   "year": "2018",
+   "url": "https://www.curriculumnacional.cl/estudiante/621/articles-259137_recurso_decreto.pdf",
+   "supports": "Lastenia Salinas (originalmente «La Salinas») como Monumento Histórico; planta de destilación solar de 1872; Chacabuco como campo de prisioneros 1973–1975 con unos 1.300 prisioneros."
+  },
+  "tesche2019": {
+   "title": "Resistencia política en la oficina salitrera de Chacabuco (1973–1975), región de Antofagasta, Chile",
+   "author": "Paula Tesche Roa y Javier González Alarcón – Historia y Memoria N.º 19",
+   "year": "2019",
+   "url": "https://www.redalyc.org/journal/3251/325163252009/325163252009.pdf",
+   "supports": "Funcionamiento del campo entre noviembre de 1973 y abril de 1975."
+  },
+  "biobio2013": {
+   "title": "Sobrevivientes de Chacabuco visitan ex oficina salitrera que fue campo de concentración en dictadura",
+   "author": "BioBioChile",
+   "year": "2013",
+   "url": "https://www.biobiochile.cl/noticias/2013/11/14/sobrevivientes-de-chacabuco-visitan-ex-oficina-salitrera-que-fue-campo-de-concentracion-en-dictadura.shtml",
+   "supports": "Apertura del campo el 10 de noviembre de 1973; Corporación Memoria Chacabuco."
+  },
+  "enwiki_chacabuco": {
+   "title": "Chacabuco",
+   "author": "Wikipedia en inglés (colaborativa)",
+   "year": "s. f.",
+   "url": "https://en.wikipedia.org/wiki/Chacabuco",
+   "supports": "Coordenadas 23°08′50″S 69°37′00″O; cifra de hasta 1.800 prisioneros."
+  },
+  "eswiki_pampaunion": {
+   "title": "Pampa Unión",
+   "author": "Wikipedia en español (colaborativa)",
+   "year": "s. f.",
+   "url": "https://es.wikipedia.org/wiki/Pampa_Uni%C3%B3n",
+   "supports": "Fundación en 1911, Sanatorio Pampa Blanca, epidemias, población, desmantelamiento en 1954, declaratoria de 1990, coordenadas."
+  },
+  "estudiosatacamenos2024": {
+   "title": "“En el pueblo no faltarán entretenciones”. Arqueología histórica del trabajo sexual en el pueblo salitrero de Pampa Unión, Cantón Central",
+   "author": "Estudios Atacameños, vol. 70",
+   "year": "2024",
+   "url": "https://estudiosatacamenos.ucn.cl/index.php/estudios-atacamenos/article/download/6150/4551/40364",
+   "supports": "Pampa Unión como pueblo salitrero (1911–1954); historia ocupacional de sus comercios."
+  },
+  "memoriachilena_caracoles": {
+   "title": "Mineral de Caracoles",
+   "author": "Memoria Chilena – Biblioteca Nacional de Chile",
+   "year": "s. f.",
+   "url": "https://www.memoriachilena.gob.cl/602/w3-article-92800.html",
+   "supports": "Descubrimiento en 1870 por José Díaz Gana en territorio entonces boliviano; caída de la producción desde mediados de la década de 1870."
+  },
+  "garcia2010": {
+   "title": "Arqueología histórica en el Mineral de Caracoles, Región de Antofagasta, Chile (1870–1989)",
+   "author": "F. García-Albarido, R. Lorca y F. Rivera – Revista de Arqueología Histórica Argentina y Latinoamericana, vol. 4",
+   "year": "2010",
+   "url": "https://rdahayl.org/index.php/rdahayl/article/download/19/501?inline=1",
+   "supports": "Descubrimiento del 23–24 de marzo de 1870, fases de ocupación, arquitectura, cementerios y mausoleo de bomberos."
+  },
+  "bravo2000": {
+   "title": "La flor del desierto. El mineral de Caracoles y su impacto en la economía chilena",
+   "author": "Carmen Gloria Bravo Quezada – DIBAM / LOM",
+   "year": "2000",
+   "url": "https://www.memoriachilena.gob.cl/archivos2/pdfs/mc0012938.pdf",
+   "supports": "Obra de referencia sobre Caracoles (consultada solo su índice en esta versión)."
+  },
+  "mercurio2020": {
+   "title": "A 150 años de Caracoles",
+   "author": "El Mercurio de Antofagasta",
+   "year": "2020",
+   "url": "https://mercurioantofagasta.cl/impresa/2020/04/10/full/cuerpo-principal/16",
+   "supports": "Expedición de marzo de 1870 desde Antofagasta y sociedad de Díaz Gana con el Barón de la Rivière."
+  },
+  "doncaliche2025": {
+   "title": "Infausto final: el ultrajado mausoleo de los bomberos de Caracoles",
+   "author": "Don Caliche (doncaliche.com)",
+   "year": "2025",
+   "url": "https://doncaliche.com/infausto-final-el-ultrajado-mausoleo-de-los-bomberos-de-caracoles/",
+   "supports": "Incendio del 2 de agosto de 1876, versiones sobre las víctimas, sellado del mausoleo en 1999, romerías."
+  },
+  "centinela2019": {
+   "title": "Bomberos de Sierra Gorda realizan romería a mineral de Caracoles",
+   "author": "Minera Centinela / Reporte Minero",
+   "year": "2019",
+   "url": "https://www.reporteminero.cl/noticia/noticias/2019/06/bomberos-de-sierra-gorda-realizan-romeria-a-mineral-de-caracoles",
+   "supports": "Romería anual del Cuerpo de Bomberos de Sierra Gorda al cementerio de Caracoles."
+  },
+  "calamaenlinea2021": {
+   "title": "Iniciativa busca preservar el cementerio de Caracoles",
+   "author": "Calama en Línea",
+   "year": "s. f.",
+   "url": "https://www.calamaenlinea.cl/calama/iniciativa-busca-preservar-el-cementerio-de-caracoles/",
+   "supports": "Cementerio de Caracoles considerado sitio arqueológico y monumento nacional; anteproyecto de restauración del muro perimetral, pórtico y mausoleo."
+  },
+  "timeline2021": {
+   "title": "Iniciativa de Minera Centinela busca preservar el patrimonio de Sierra Gorda junto a sus vecinos",
+   "author": "Timeline.cl",
+   "year": "s. f.",
+   "url": "https://www.timeline.cl/iniciativa-de-minera-centinela-busca-preservar-el-patrimonio-de-sierra-gorda-junto-a-sus-vecinos/",
+   "supports": "Taller comunitario sobre el Cementerio N.º 1 de Bomberos del ex Mineral de Caracoles."
+  },
+  "eswiki_piquechela": {
+   "title": "Pique Chela (Chile)",
+   "author": "Wikipedia en español (colaborativa)",
+   "year": "s. f.",
+   "url": "https://es.wikipedia.org/wiki/Pique_Chela_(Chile)",
+   "supports": "Descripción del recinto, pique de más de 40 m, piscina, Casona Vergara, abandono entre 1950 y 1980."
+  },
+  "mop2025": {
+   "title": "Concesión Vial Rutas del Loa – Informe ejecutivo, junio 2025",
+   "author": "Ministerio de Obras Públicas, Dirección General de Concesiones",
+   "year": "2025",
+   "url": "https://concesiones.mop.gob.cl/uploads/sites/4/2025/08/Informe-Ejecutivo_RutasdelLoa_junio2025.pdf",
+   "supports": "Obras de acceso y cercos en el sector Pique Chela."
+  },
+  "aetheria2024": {
+   "title": "El Cementerio de los Apestados y las ruinas salitreras de Antofagasta",
+   "author": "Aetheria Travels (blog de viajes)",
+   "year": "2024",
+   "url": "https://aetheriatravels.com/cementerio-apestados-antofagasta/",
+   "supports": "Ubicación del Pique Chela a unos 12 km de Sierra Gorda por la ruta 25 (fuente secundaria)."
+  },
+  "ecured_sg": {
+   "title": "Comuna de Sierra Gorda",
+   "author": "EcuRed (enciclopedia colaborativa)",
+   "year": "s. f.",
+   "url": "https://www.ecured.cu/Comuna_de_Sierra_Gorda",
+   "supports": "Origen del nombre atribuido a Ignacio Domeyko; D.S. N.º 0281 de 1989 para Francisco Puelma (por confirmar con el CMN)."
+  },
+  "ucn_libro": {
+   "title": "Publicación de Ediciones Universidad Católica del Norte (catálogo libros.ucn.cl)",
+   "author": "Universidad Católica del Norte",
+   "year": "s. f.",
+   "url": "https://libros.ucn.cl/index.php/librosucn/catalog/download/4/7/146?inline=1",
+   "supports": "Nombre de Sierra Gorda vinculado a la descripción de Ignacio Domeyko."
+  },
+  "enwiki_sg": {
+   "title": "Sierra Gorda, Chile",
+   "author": "Wikipedia en inglés (colaborativa)",
+   "year": "s. f.",
+   "url": "https://en.wikipedia.org/wiki/Sierra_Gorda,_Chile",
+   "supports": "Coordenadas aproximadas, Festival del Desierto, población por localidad."
+  },
+  "eswiki_sg": {
+   "title": "Sierra Gorda (Chile)",
+   "author": "Wikipedia en español (colaborativa)",
+   "year": "s. f.",
+   "url": "https://es.wikipedia.org/wiki/Sierra_Gorda_(Chile)",
+   "supports": "Origen del pueblo como caserío minero de paso de carretas."
+  },
+  "bcn2026": {
+   "title": "Reporte comunal Sierra Gorda 2026",
+   "author": "Biblioteca del Congreso Nacional de Chile (con datos del Censo 2024, INE)",
+   "year": "2026",
+   "url": "https://www.bcn.cl/siit/reportescomunales/comunas_v.html?anno=2026&idcom=2103",
+   "supports": "Población comunal censada de 1.472 personas (Censo 2024), superficie 12.886 km²."
+  },
+  "gonzalez_canton": {
+   "title": "El cantón Bolivia o Central durante el ciclo de expansión del nitrato",
+   "author": "Sergio González Miranda – Estudios Atacameños",
+   "year": "2010",
+   "url": "https://www.researchgate.net/publication/317525103_El_canton_Bolivia_o_central_durante_el_ciclo_de_expansion_del_nitrato",
+   "supports": "Pioneros Francisco Puelma y José Santos Ossa; predominio de capital nacional en el cantón."
+  },
+  "dialogoandino_ausonia": {
+   "title": "La vida privada de dos campamentos salitreros del Cantón Bolivia durante la administración The Lautaro Nitrate Co. Ltd.: Ausonia y Filomena",
+   "author": "Diálogo Andino",
+   "year": "s. f.",
+   "url": "https://www.redalyc.org/pdf/3713/371336248008.pdf",
+   "supports": "Oficinas de la Compañía Salitrera Lastenia: Aconcagua, Filomena, Araucana, Perseverancia, Ausonia, Carmela, entre otras."
+  },
+  "uantof_aguasblancas": {
+   "title": "Proyecto “Aguas Blancas” – Antecedentes (tablas de oficinas salitreras de Antofagasta)",
+   "author": "Universidad de Antofagasta",
+   "year": "s. f.",
+   "url": "https://intranetua.uantof.cl/salitre/Canton%20Aguas%20Blancas-%20Antecedentes.pdf",
+   "supports": "Listado de oficinas del Cantón Central con población por sexo; oficinas activas durante la crisis de 1921."
+  },
+  "lavozdelapampa": {
+   "title": "Registros catalogados de ruinas salitreras de Tarapacá y Antofagasta. Parte IV",
+   "author": "La Voz de la Pampa",
+   "year": "2020",
+   "url": "http://lavozdelapampa.cl/wp/2020/09/27/registros-catalogados-de-ruinas-salitreras-de-tarapaca-y-antofagasta-parte-iv-antofagasta-y-atacama/",
+   "supports": "Menciones de las oficinas Aníbal Pinto, Arturo Prat y Francisco Puelma (fuente secundaria)."
+  },
+  "muni_historia": {
+   "title": "Nuestra historia",
+   "author": "Ilustre Municipalidad de Sierra Gorda",
+   "year": "s. f.",
+   "url": "https://municipalidadsierragorda.cl/nuestra-historia-2/",
+   "supports": "Origen de Sierra Gorda hacia 1872, carretas de 48 km diarios, ferrocarril en 1885, estación en 1889, «California del Sur» y «Ciudad del Aire», nombre de Estación Baquedano en 1910 en honor al general Manuel Baquedano, creación de la comuna (1980) y municipalidad (1981)."
+  },
+  "prc_patrimonio": {
+   "title": "Estudio de Patrimonio Inmueble – anexo del Plan Regulador Comunal de Sierra Gorda",
+   "author": "Ilustre Municipalidad de Sierra Gorda",
+   "year": "2022",
+   "url": "https://municipalidadsierragorda.cl/wp-content/uploads/2022/09/PRC_SG_anexo-Estudio-Patrimonio_compressed.pdf",
+   "supports": "Estación de Sierra Gorda (1889, pino oregón); decretos de Pampa Unión (D.S. 716/1990), Chacabuco (D.S. 1749/1971, 536/1989, 9/2018), Lastenia (D.S. 9/2018) y Puelma (D.S. 281/1989); oficinas dentro de la comuna; estado de conservación."
+  },
+  "muvife_mh": {
+   "title": "Monumento Histórico – Museo Virtual Ferroviario",
+   "author": "Museo Virtual Ferroviario (MUVIFE), Estación Baquedano",
+   "year": "s. f.",
+   "url": "https://www.muvife.cl/monumento-historico",
+   "supports": "Locomotora 3511 (Trasandino, visita de Perón), ténder 3557 «Presidente Ríos», carros salitreros, Casa de Fuerza, antigua estación del Longitudinal, primer campamento de adobe."
+  },
+  "muvife_edificios": {
+   "title": "Edificios – Museo Virtual Ferroviario",
+   "author": "Museo Virtual Ferroviario (MUVIFE)",
+   "year": "s. f.",
+   "url": "https://www.muvife.cl/edificios",
+   "supports": "Material rodante de la casa de máquinas (coche salón, dormitorio, correos, bodegas), uso de petróleo bunker, locomotora 3525 (La Calera–Pueblo Hundido, baja en 1978) y carro medio cajón C5Bt-18."
+  },
+  "muvife_crono": {
+   "title": "Cronología ferroviaria – Museo Virtual Ferroviario",
+   "author": "Museo Virtual Ferroviario (MUVIFE)",
+   "year": "s. f.",
+   "url": "https://www.muvife.cl/cronologia-ferroviaria",
+   "supports": "Inicio de la casa de máquinas (1913), Red Norte entregada el 23-11-1913, fundación del pueblo en junio de 1926, último tren de pasajeros del Longino (13-06-1975), declaratoria de 1983, FERRONOR (1988)."
+  },
+  "albumdesierto_oficina": {
+   "title": "Oficinas salitreras (tablas de 1918 y c. 1921)",
+   "author": "Álbum del Desierto (albumdesierto.cl)",
+   "year": "s. f.",
+   "url": "https://www.albumdesierto.cl/oficina.htm",
+   "supports": "Propietarios y producción de 1918; hombres y mujeres registrados en el Cantón Central hacia 1921; oficinas activas durante la crisis de 1921."
+  },
+  "caracoles2022": {
+   "title": "La vida en los piques. Patrimonio, historia y futuro de Caracoles",
+   "author": "Minera Centinela / Óleo editores (textos de A. Duarte, A. Ponce, J. Muñoz, N. Stüdemann y D. Milos)",
+   "year": "2022",
+   "url": "https://www.aminerals.cl/docs/default-source/archivo/publicaciones/libro_patrimonio-caracoles-2023.pdf",
+   "supports": "Población de Caracoles (1871–1874), placillas Norte e Isla, vida de los pirquineros, incendio de 1874, arquitectura del mausoleo, romería anual, fases del siglo XX."
+  },
+  "casas_donoso2025": {
+   "title": "«En noble abrazo, funden sus corazones de gauchos y huasos». Visitas presidenciales entre Carlos Ibáñez y Juan Domingo Perón (1953)",
+   "author": "M. Casas y K. Donoso – Revista de Historia Social y de las Mentalidades, vol. 29, n.º 1",
+   "year": "2025",
+   "url": "https://www.revistas.usach.cl/ojs/index.php/historiasocial/article/download/6667/26006158/26021419",
+   "supports": "Visita oficial de Perón a Chile en 1953."
+  },
+  "herencia_croata": {
+   "title": "La inmigración croata en la región de Antofagasta",
+   "author": "Herencia Croata (blog)",
+   "year": "2014",
+   "url": "https://herenciacroata.wordpress.com/2014/02/17/croatas-en-antofagasta/comment-page-1/",
+   "supports": "Oficina Lina construida en 1918 por Jorge Sabioncello Kevešić; oficina Concepción de corta duración."
+  },
+  "fotopatrimonial_lina": {
+   "title": "Personal de la oficina Lina (fotografía, 1918)",
+   "author": "Fotografía Patrimonial (Museo Histórico Nacional)",
+   "year": "1918",
+   "url": "https://www.fotografiapatrimonial.cl/Fotografia/Detalle/35868",
+   "supports": "Registro fotográfico de la oficina Lina y su personal en 1918."
+  },
+  "monitoreo_lina": {
+   "title": "Informe de monitoreo de sitios patrimoniales, comuna de Sierra Gorda",
+   "author": "Informe técnico (docplayer)",
+   "year": "s. f.",
+   "url": "https://docplayer.es/207722017-Informe-monitoreo-de-sitios-patrimoniales-comuna-de-sierra-gorda-region-de-antofagasta.html",
+   "supports": "Oficina Lina, propiedad de Jorge Sabioncello, abandonada hacia 1930."
+  },
+  "memoriachilena_salitreras": {
+   "title": "Salitreras de la provincia de Antofagasta",
+   "author": "Memoria Chilena – Biblioteca Nacional de Chile",
+   "year": "s. f.",
+   "url": "https://www.memoriachilena.gob.cl/602/w3-article-92937.html",
+   "supports": "Concesión de José Santos Ossa en el Salar del Carmen (1866)."
+  },
+  "estudios_csa": {
+   "title": "Artículo sobre la Compañía de Salitres y Ferrocarril de Antofagasta",
+   "author": "Estudios Atacameños (UCN)",
+   "year": "s. f.",
+   "url": "https://estudiosatacamenos.ucn.cl/index.php/estudios-atacamenos/article/download/1735/3138/12163",
+   "supports": "División de 1886 que originó la Compañía de Salitres de Antofagasta; inversionistas Agustín Edwards Ossandón, José Santos Ossa y Francisco Puelma."
+  },
+  "gns_lista": {
+   "title": "List of saltpeter works in Tarapacá and Antofagasta (datos GNS de la NGA)",
+   "author": "Wikipedia en inglés (compilación de National Geospatial-Intelligence Agency, GNS)",
+   "year": "2013",
+   "url": "https://en.wikipedia.org/wiki/List_of_saltpeter_works_in_Tarapac%C3%A1_and_Antofagasta",
+   "supports": "Coordenadas aproximadas de referencia de oficinas salitreras del Cantón Central."
+  }
+ }
+}

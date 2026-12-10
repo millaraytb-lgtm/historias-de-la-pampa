@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Ilustración de una locomotora a vapor genérica"><defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b2a6e"/><stop offset=".55" stop-color="#e0663a"/><stop offset="1" stop-color="#f6c443"/></linearGradient></defs>
+<rect width="800" height="500" fill="url(#s)"/>
+<circle cx="560" cy="250" r="70" fill="#f8d35a" opacity=".95"/>
+<path d="M0 300 L120 230 L210 275 L330 205 L450 270 L560 215 L680 262 L800 230 V500 H0Z" fill="#6d3a6e" opacity=".85"/>
+<path d="M0 340 L160 300 L300 330 L470 290 L640 325 L800 300 V500 H0Z" fill="#8c4a5c" opacity=".7"/>
+<path d="M0 380 Q400 345 800 382 V500 H0Z" fill="#d79a5a"/>
+<path d="M0 430 Q400 405 800 432 V500 H0Z" fill="#b8693a"/><g fill="#2b1a17">
+<rect x="0" y="420" width="800" height="8"/><g><rect x="0" y="428" width="26" height="8"/><rect x="48" y="428" width="26" height="8"/><rect x="96" y="428" width="26" height="8"/><rect x="144" y="428" width="26" height="8"/><rect x="192" y="428" width="26" height="8"/><rect x="240" y="428" width="26" height="8"/><rect x="288" y="428" width="26" height="8"/><rect x="336" y="428" width="26" height="8"/><rect x="384" y="428" width="26" height="8"/><rect x="432" y="428" width="26" height="8"/><rect x="480" y="428" width="26" height="8"/><rect x="528" y="428" width="26" height="8"/><rect x="576" y="428" width="26" height="8"/><rect x="624" y="428" width="26" height="8"/><rect x="672" y="428" width="26" height="8"/><rect x="720" y="428" width="26" height="8"/><rect x="768" y="428" width="26" height="8"/></g>
+<rect x="150" y="300" width="250" height="80" rx="10"/><rect x="390" y="270" width="110" height="110" rx="6"/>
+<rect x="175" y="250" width="34" height="55"/><path d="M168 250h48l-6-18h-36z"/><rect x="260" y="270" width="46" height="34" rx="16"/>
+<path d="M110 380 h420 l-20 22 h-380z"/><path d="M110 380 l-40 34 h50z"/>
+<circle cx="190" cy="404" r="22"/><circle cx="250" cy="404" r="22"/><circle cx="310" cy="404" r="22"/><circle cx="370" cy="404" r="22"/><circle cx="455" cy="410" r="16"/>
+<rect x="510" y="320" width="190" height="70" rx="6"/><circle cx="540" cy="404" r="14"/><circle cx="580" cy="404" r="14"/><circle cx="630" cy="404" r="14"/><circle cx="670" cy="404" r="14"/></g>
+<g fill="none" stroke="#f3e3c3" stroke-width="5" opacity=".55" stroke-linecap="round"><path d="M195 225 q-20 -40 20 -70 q40 -30 10 -70"/></g></svg>

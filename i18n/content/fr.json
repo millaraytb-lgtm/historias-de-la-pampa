@@ -1,0 +1,1027 @@
+{
+ "shared": {
+  "tipoW": {
+   "t": "Les locomotives de type W",
+   "b": "D'après l'étude d'Ian Thomson publiée par le Conseil des monuments nationaux du Chili, les locomotives 3501, 3511, 3518 et 3525 de Baquedano sont des machines à vapeur Baldwin, construites aux États-Unis, de type W, avec une disposition d'essieux 2-8-2 dite « Mikado ». Elles appartenaient à l'ancien Réseau Nord des Chemins de fer de l'État et circulaient sur une voie métrique, c'est-à-dire avec des rails espacés d'un mètre. La même étude indique que la 3573, construite par l'allemand Borsig, a été fabriquée selon les mêmes plans que les Baldwin."
+  }
+ },
+ "places": {
+  "baquedano": {
+   "name": "Localité d'Estación Baquedano",
+   "alt": [
+    "Baquedano",
+    "Estación Baquedano"
+   ],
+   "intro": "Baquedano est née du chemin de fer. Fondée en 1910 comme nœud ferroviaire du Grand Nord chilien, cette petite localité en plein désert est aujourd'hui le siège de la municipalité de Sierra Gorda et abrite l'un des ensembles ferroviaires les plus évocateurs du Chili.",
+   "sections": [
+    {
+     "t": "Un carrefour de rails",
+     "b": "Baquedano se trouve au croisement de deux grandes lignes : le chemin de fer d'Antofagasta à la Bolivie, qui montait de la côte vers l'Altiplano, et le réseau longitudinal qui parcourait le nord du Chili du sud au nord. La ligne vers la Bolivie a été commencée à Antofagasta en 1873 et a atteint Salinas en 1879. Dès 1889, une étude du gouvernement soulignait la nécessité d'une gare avec ateliers au point de rencontre des deux lignes."
+    },
+    {
+     "t": "La fondation de 1910",
+     "b": "La construction de la gare et des ateliers a commencé en 1910, l'année que la municipalité de Sierra Gorda retient comme date de fondation de Baquedano. Autour des voies se sont élevées les maisons des cheminots et de leurs familles, et le village est devenu l'un des principaux embranchements du nord. Son âge d'or a coïncidé avec l'essor du salpêtre ; plus tard, l'argent et le cuivre ont maintenu son importance."
+    },
+    {
+     "t": "La fin des trains de voyageurs",
+     "b": "En 1967, une étude de rentabilité a recommandé de supprimer le service de voyageurs entre Iquique et Baquedano. Le service régulier s'est arrêté en juillet 1975 et, vers 1978, plus aucun train de voyageurs ne circulait. Le réseau a été privatisé dans les années 1990. Les locomotives à vapeur ont cessé de fonctionner vers 1978, et plusieurs d'entre elles sont restées dans la rotonde, où elles sont aujourd'hui un patrimoine protégé."
+    },
+    {
+     "t": "Baquedano aujourd'hui",
+     "b": "Baquedano est le siège municipal de la commune de Sierra Gorda. Selon les recensements, elle comptait 514 habitants en 1992, 825 en 2002 et 858 en 2017. Son économie actuelle est liée à l'exploitation minière de la région. En 2008, le village a servi de lieu de tournage pour un film de la saga James Bond. Le guide touristique municipal met en avant le musée ferroviaire, la gare, la rotonde, les campements ferroviaires et la première gare du « Longino »."
+    },
+    {
+     "t": "Des dates qui divergent",
+     "b": "La municipalité indique que l'embranchement situé à 72 km d'Antofagasta reçut le nom d'Estación Baquedano en 1910. Le Musée ferroviaire virtuel situe la fondation du village en juin 1926. Pour le dernier train de voyageurs du Longitudinal Nord, une source indique juillet 1975 et une autre le 13 juin 1975. La commune de Sierra Gorda fut créée en 1980, avec Baquedano pour chef-lieu, et la municipalité en 1981."
+    }
+   ],
+   "curiosities": [
+    "Selon la municipalité de Sierra Gorda, le nom rend hommage au général Manuel Baquedano González.",
+    "Baquedano se situe au croisement de la ligne principale du chemin de fer d'Antofagasta à la Bolivie et de la ligne exploitée aujourd'hui par Ferronor."
+   ],
+   "timeline": [
+    {
+     "d": "1873",
+     "t": "Début de la construction du chemin de fer vers l'intérieur, à Antofagasta."
+    },
+    {
+     "d": "1879",
+     "t": "La voie atteint Salinas."
+    },
+    {
+     "d": "1889",
+     "t": "Une étude du gouvernement confirme la nécessité d'une gare avec ateliers à l'embranchement."
+    },
+    {
+     "d": "1910",
+     "t": "Début de la construction de la gare et des ateliers ; fondation de Baquedano."
+    },
+    {
+     "d": "06-1926",
+     "t": "Fondation du village selon le MUVIFE."
+    },
+    {
+     "d": "1975",
+     "t": "En juillet, arrêt du service régulier de voyageurs."
+    },
+    {
+     "d": "1983",
+     "t": "La rotonde et ses locomotives sont classées Monument historique."
+    },
+    {
+     "d": "2008",
+     "t": "Tournage d'un film de James Bond dans le village."
+    }
+   ],
+   "visit": {
+    "access": "Localité habitée, à circulation libre dans ses rues publiques. Les emprises ferroviaires ont leurs propres propriétaires et conditions (voir chaque fiche).",
+    "how": "Baquedano se trouve dans le désert d'Atacama, à environ 90 km d'Antofagasta selon les sources consultées.",
+    "contact": "Office de tourisme municipal : +56 9 8811 1006 / +56 9 6138 9556. Jaime Guzmán #119, Baquedano (selon le guide touristique municipal 2026)."
+   }
+  },
+  "estacion-baquedano": {
+   "name": "Bâtiment de la gare de Baquedano",
+   "alt": [
+    "Estación Baquedano"
+   ],
+   "intro": "La gare était le cœur quotidien du village : on y vendait les billets, on y attendait les voyageurs et on y apprenait les nouvelles de la pampa.",
+   "sections": [
+    {
+     "t": "La gare de l'embranchement",
+     "b": "La gare appartient à l'histoire du chemin de fer d'Antofagasta à la Bolivie et se raccorde au réseau Longitudinal Nord, exploité aujourd'hui par Ferronor. Les sources décrivent des bâtiments de gare avec guichets parmi les éléments conservés de l'ensemble ferroviaire. Le guide touristique municipal mentionne aussi « la première gare du Longino », nom populaire du train longitudinal du nord."
+    },
+    {
+     "t": "Ce qu'il reste à rechercher",
+     "b": "Pour cette version, nous n'avons trouvé aucune source vérifiable sur la date exacte de construction du bâtiment, ses matériaux ou son état de conservation actuel. Ces informations seront ajoutées lorsqu'elles pourront être recoupées avec des archives ferroviaires ou avec le Conseil des monuments nationaux."
+    },
+    {
+     "t": "État actuel",
+     "b": "L'étude patrimoniale du plan d'urbanisme communal décrit les structures en bois, les hangars et la gare de Baquedano comme étant en très mauvais état et nécessitant une restauration urgente. Le Musée ferroviaire virtuel mentionne l'ancienne gare du chemin de fer longitudinal et le premier campement ouvrier, aux maisons en adobe."
+    }
+   ],
+   "curiosities": [],
+   "visit": {}
+  },
+  "casa-de-maquinas": {
+   "name": "Rotonde de Baquedano",
+   "alt": [
+    "Musée ferroviaire de Baquedano",
+    "Ancienne rotonde du FCN"
+   ],
+   "intro": "Dans cette grande halle ferroviaire reposent des locomotives à vapeur qui ont sillonné le désert pendant des décennies. L'ensemble est Monument historique depuis 1983.",
+   "sections": [
+    {
+     "t": "Origines",
+     "b": "La rotonde appartient à Ferronor. L'historien du rail Ian Thomson l'attribue à la compagnie britannique qui a construit la ligne longitudinale entre Pueblo Hundido, aujourd'hui Diego de Almagro, et Pintados, et estime qu'elle a été bâtie vers 1912 ou 1913. Thomson observe que le bâtiment ne correspond pas au style du chemin de fer d'Antofagasta à la Bolivie et qu'il est plus grand que ce dont cette compagnie aurait eu besoin. La centrale électrique voisine, en revanche, aurait pu être construite par le chemin de fer d'Antofagasta à la Bolivie."
+    },
+    {
+     "t": "Un monument rempli de machines",
+     "b": "Le décret suprême n° 1639 du 16 décembre 1983 a classé l'ensemble Monument historique, à la demande du maire de l'époque, Carlos Cantero. Cette année-là, la mise à la ferraille du matériel roulant a cessé. Le classement comprend la rotonde, six locomotives à vapeur, la plupart avec leur tender, plusieurs voitures, la centrale électrique, une partie de l'atelier et d'autres véhicules, dont deux wagons à salpêtre."
+    },
+    {
+     "t": "Restaurations et abandon",
+     "b": "En 1985, l'Université d'Antofagasta a mené une restauration financée par la municipalité. Toutefois, selon Thomson, des vols et la perte de la signalétique ont suivi, et vers 1990 le site avait perdu son statut de musée. Aujourd'hui, le guide municipal le présente de nouveau comme musée ferroviaire de Baquedano. Son état de conservation actuel et ses horaires doivent être confirmés avant le voyage."
+    },
+    {
+     "t": "Date de construction",
+     "b": "La chronologie du Musée ferroviaire virtuel date de 1913 le début de la construction de la rotonde, ce qui concorde avec l'estimation de Thomson. Les locomotives conservées utilisaient du fioul lourd (bunker), d'où l'adaptation de leurs tenders."
+    }
+   ],
+   "curiosities": [
+    "Les locomotives à vapeur ont cessé de fonctionner dans cette région vers 1978.",
+    "Une septième locomotive, la 3530, était également visée par le décret, mais elle a été ferraillée."
+   ],
+   "timeline": [
+    {
+     "d": "v. 1912–1913",
+     "t": "Construction estimée de la rotonde (Thomson)."
+    },
+    {
+     "d": "1913",
+     "t": "Début de la construction (MUVIFE)."
+    },
+    {
+     "d": "v. 1978",
+     "t": "Fin de la traction à vapeur."
+    },
+    {
+     "d": "16-12-1983",
+     "t": "Le décret suprême n° 1639 la classe Monument historique."
+    },
+    {
+     "d": "1985",
+     "t": "Restauration par l'Université d'Antofagasta."
+    },
+    {
+     "d": "v. 1990",
+     "t": "Perte du statut de musée après vols et dégradations."
+    }
+   ],
+   "visit": {
+    "access": "Site appartenant à Ferronor, présenté par la municipalité comme musée ferroviaire. Conditions d'entrée, horaires et tarifs à vérifier : contactez l'office de tourisme municipal avant de vous y rendre.",
+    "contact": "Office de tourisme municipal : +56 9 8811 1006 / +56 9 6138 9556."
+   }
+  },
+  "tornamesa": {
+   "name": "Pont tournant",
+   "alt": [
+    "Plaque tournante"
+   ],
+   "intro": "Le pont tournant est une plateforme pivotante qui permettait d'orienter les locomotives et de les répartir sur les voies de la rotonde.",
+   "sections": [
+    {
+     "t": "Son fonctionnement",
+     "b": "Une locomotive à vapeur avance mieux dans un sens. Pour l'inverser ou la conduire sur une voie de réparation, on l'arrêtait sur un pont mobile qui pivotait autour d'un axe central. Un seul dispositif distribuait ainsi les machines vers plusieurs voies disposées en éventail."
+    },
+    {
+     "t": "Le pont tournant de Baquedano",
+     "b": "En 2000, Ian Thomson signalait que le pont tournant existait toujours et qu'il pourrait sans doute être remis en service sans grandes difficultés. Une source collaborative plus récente le décrit comme desservant seize locomotives et en cours de restauration. Ces deux affirmations doivent être vérifiées lors d'une visite technique."
+    }
+   ],
+   "curiosities": [],
+   "visit": {}
+  },
+  "maestranza": {
+   "name": "Ateliers ferroviaires de Baquedano",
+   "alt": [
+    "Gare-ateliers"
+   ],
+   "intro": "Une maestranza est l'atelier où l'on répare et entretient locomotives et wagons. À Baquedano, la gare et les ateliers sont nés ensemble.",
+   "sections": [
+    {
+     "t": "Un atelier au milieu du désert",
+     "b": "Dès 1889, on projetait une gare avec ateliers à l'embranchement de la ligne de Bolivie et de la ligne longitudinale. Les travaux ont commencé en 1910 et ont fait de Baquedano un point stratégique du nord : on y révisait les machines qui devaient traverser des centaines de kilomètres de désert."
+    },
+    {
+     "t": "Propriétaires",
+     "b": "Selon Thomson, le chemin de fer d'Antofagasta à la Bolivie a vendu ses installations de Baquedano aux Chemins de fer de l'État en 1960. À partir de 1990, le réseau nord a été exploité par Ferronor, privatisée à la fin de cette décennie. Une partie de l'ancien atelier est incluse dans le classement de 1983."
+    }
+   ],
+   "curiosities": [],
+   "timeline": [
+    {
+     "d": "1889",
+     "t": "Une étude du gouvernement recommande une gare avec ateliers."
+    },
+    {
+     "d": "1910",
+     "t": "Début de la construction."
+    },
+    {
+     "d": "1960",
+     "t": "Le FCAB vend ses installations de Baquedano à l'EFE."
+    },
+    {
+     "d": "1990",
+     "t": "Ferronor entre en service."
+    }
+   ],
+   "visit": {}
+  },
+  "torre-de-agua": {
+   "name": "Château d'eau",
+   "alt": [],
+   "intro": "Les locomotives à vapeur avaient besoin de grandes quantités d'eau. Les châteaux d'eau ou réservoirs surélevés permettaient de remplir rapidement les tenders.",
+   "sections": [],
+   "curiosities": [],
+   "visit": {}
+  },
+  "coches-vagones": {
+   "name": "Voitures et wagons d'intérêt patrimonial",
+   "alt": [
+    "Wagons à salpêtre"
+   ],
+   "intro": "À côté des locomotives sont conservés des voitures de voyageurs et des wagons de marchandises qui montrent comment on voyageait et comment on transportait le salpêtre.",
+   "sections": [
+    {
+     "t": "Ce que disent les sources",
+     "b": "L'étude de Thomson mentionne plusieurs voitures de voyageurs et d'autres véhicules ferroviaires, dont deux wagons à salpêtre, inclus dans le classement de 1983. Une source collaborative plus récente évoque de nombreuses voitures de voyageurs et voitures-lits. L'inventaire détaillé de chaque véhicule, avec son numéro et son origine, reste à vérifier."
+    },
+    {
+     "t": "Inventaire du Musée ferroviaire virtuel",
+     "b": "À côté des locomotives sont conservés des wagons à caliche et à salpêtre, une voiture-salon, une voiture-lits, une voiture postale et des wagons-entrepôts venus de différents endroits du Chili. Près du pont tournant se trouve un tender qui, d'après sa numérotation, appartiendrait à la locomotive 3557 « Presidente Ríos », la première construite aux ateliers centraux de San Bernardo."
+    }
+   ],
+   "curiosities": [],
+   "visit": {}
+  },
+  "otros-elementos-ferroviarios": {
+   "name": "Autres bâtiments et éléments de l'ensemble ferroviaire",
+   "alt": [
+    "Centrale électrique",
+    "Campements ferroviaires"
+   ],
+   "intro": "L'ensemble ferroviaire ne se limite pas aux locomotives : il comprend la centrale électrique, une partie de l'atelier et les campements où vivaient les travailleurs.",
+   "sections": [
+    {
+     "t": "Centrale électrique et atelier",
+     "b": "La centrale fournissait l'énergie au site. Thomson suggère qu'elle a pu être construite par le chemin de fer d'Antofagasta à la Bolivie et la compte, avec une partie de l'atelier, parmi les biens classés en 1983."
+    },
+    {
+     "t": "Campements ferroviaires",
+     "b": "Le guide touristique municipal cite les campements ferroviaires parmi les attraits de Baquedano. Les familles des mécaniciens, chauffeurs et ouvriers d'atelier y vivaient. Leur histoire détaillée attend des témoignages locaux et des sources d'archives."
+    }
+   ],
+   "curiosities": [],
+   "visit": {}
+  },
+  "locomotora-3511": {
+   "name": "Locomotive n° 3511",
+   "alt": [
+    "La 3511"
+   ],
+   "intro": "La 3511 est la locomotive qui figure sur le logo d'Historias de la Pampa. C'est une machine à vapeur Baldwin de type W qui, selon les sources, a transporté une délégation présidentielle et faisait encore des excursions dans le désert en 1990.",
+   "sections": [
+    {
+     "t": "Une locomotive chargée d'histoire",
+     "b": "Selon Ian Thomson, au début des années 1950, la 3511 a tiré un train transportant la délégation du président argentin Juan Domingo Perón lors de sa visite. En septembre 1990, elle a été photographiée à Baquedano, prête à partir pour une excursion dans le désert d'Atacama."
+    },
+    {
+     "t": "Des rails au monument",
+     "b": "En 1996, la 3511 a été déclarée hors service. En septembre 1999, Ferronor a annoncé qu'elle serait réparée. Nous n'avons trouvé aucune source ultérieure confirmant cette réparation ni son état de conservation actuel ; ces deux points restent à vérifier."
+    },
+    {
+     "t": "Le Transandin et la visite de Perón",
+     "b": "Le Musée ferroviaire virtuel indique que la 3511 a servi sur le chemin de fer Transandin par Los Andes et qu'elle fut utilisée lors d'une visite officielle de Juan Domingo Perón. Perón effectua une visite officielle au Chili en février 1953 ; aucune source consultée ne précise la date exacte du voyage de la 3511. Elle se trouve aujourd'hui dans le remisage de l'ensemble. Son année de construction et ses restaurations restent à vérifier."
+    }
+   ],
+   "curiosities": [
+    "C'est la seule locomotive du site dont on connaît des photographies publiées en service lors d'excursions touristiques (1990)."
+   ],
+   "timeline": [
+    {
+     "d": "v. 1950–1953",
+     "t": "Transporte la délégation du président Perón (Thomson)."
+    },
+    {
+     "d": "1983",
+     "t": "Incluse dans le classement Monument historique."
+    },
+    {
+     "d": "09-1990",
+     "t": "Photographiée lors d'une excursion dans le désert."
+    },
+    {
+     "d": "1996",
+     "t": "Déclarée hors service."
+    },
+    {
+     "d": "09-1999",
+     "t": "Ferronor annonce sa réparation."
+    }
+   ],
+   "visit": {}
+  },
+  "locomotora-3501": {
+   "name": "Locomotive n° 3501",
+   "alt": [],
+   "intro": "La 3501 est l'une des quatre locomotives Baldwin de type W conservées dans la rotonde de Baquedano.",
+   "sections": [],
+   "curiosities": [],
+   "visit": {}
+  },
+  "locomotora-3518": {
+   "name": "Locomotive n° 3518",
+   "alt": [],
+   "intro": "La 3518 est une autre des locomotives Baldwin de type W de l'ancien Réseau Nord restées à Baquedano.",
+   "sections": [
+    {
+     "t": "Informations à vérifier",
+     "b": "Il a été affirmé qu'en 1954 elle fut affectée au chemin de fer d'Arica à La Paz, puis louée à sa section bolivienne. Nous n'avons trouvé aucune source le confirmant ; l'information reste donc en attente."
+    }
+   ],
+   "curiosities": [],
+   "visit": {}
+  },
+  "locomotora-3525": {
+   "name": "Locomotive n° 3525",
+   "alt": [],
+   "intro": "La 3525 est une Baldwin de type W « Mikado ». Des photographies publiées la montrent dans l'ancienne rotonde en 2012 et 2013.",
+   "sections": [
+    {
+     "t": "Service sur le Réseau Nord",
+     "b": "Selon le Musée ferroviaire virtuel, la 3525 a longtemps circulé entre La Calera et Pueblo Hundido (aujourd'hui Diego de Almagro). Vers 1957, les Mikado de type W étendirent leur rayon d'action jusqu'à Pintados et Iquique. Elle fut retirée du service par le décret 5/13 du 19 juillet 1978 et classée Monument historique par le décret suprême n° 1639 de 1983."
+    }
+   ],
+   "curiosities": [],
+   "visit": {}
+  },
+  "locomotora-3573": {
+   "name": "Locomotive n° 3573",
+   "alt": [],
+   "intro": "La 3573 a été construite par la firme allemande Borsig selon les mêmes plans que les Baldwin de type W.",
+   "sections": [
+    {
+     "t": "Du chemin de fer d'Arica à La Paz",
+     "b": "Selon Thomson, la 3573 a été construite à l'origine pour le chemin de fer d'Arica à La Paz. Elle est ensuite arrivée sur le réseau nord et fait partie de l'ensemble protégé de Baquedano. Son année de construction reste à vérifier."
+    }
+   ],
+   "curiosities": [],
+   "visit": {}
+  },
+  "locomotora-3223": {
+   "name": "Locomotive n° 3223",
+   "alt": [],
+   "intro": "La 3223 est la seule locomotive de l'ensemble à avoir appartenu à la flotte d'origine de la compagnie qui a construit la ligne longitudinale.",
+   "sections": [
+    {
+     "t": "Une Henschel de type Q",
+     "b": "Selon Thomson, la 3223 a été fabriquée par l'entreprise allemande Henschel. Elle est de type Q, avec une disposition d'essieux 2-6-0, et c'est la seule survivante à Baquedano de la flotte du Chilean Northern Railway, la compagnie britannique qui a construit le tronçon longitudinal entre Pueblo Hundido et Pintados."
+    },
+    {
+     "t": "Identification à confirmer",
+     "b": "L'identification de cette machine présente une divergence dans les documents de protection patrimoniale. Les données techniques (Henschel, type Q, 2-6-0) proviennent de Thomson et doivent être confirmées avant d'être considérées comme définitives."
+    }
+   ],
+   "curiosities": [],
+   "visit": {}
+  },
+  "locomotora-3530": {
+   "name": "Locomotive n° 3530 (disparue)",
+   "alt": [],
+   "intro": "La 3530 se trouvait à Baquedano et figurait dans le décret de 1983, mais elle a été ferraillée. Sa fiche rappelle que le patrimoine peut aussi se perdre.",
+   "sections": [
+    {
+     "t": "Une absence documentée",
+     "b": "Thomson indique que la 3530 était protégée par le décret de Monument historique, mais qu'elle a été démantelée pour la ferraille. Aucun document concluant n'indique si certaines de ses pièces subsistent, et ses données techniques ne sont pas vérifiées. Elle est présentée comme patrimoine à découvrir virtuellement."
+    }
+   ],
+   "curiosities": [],
+   "visit": {}
+  },
+  "chacabuco": {
+   "name": "Salpêtrière de Chacabuco",
+   "alt": [
+    "Ancienne Oficina Chacabuco",
+    "Camp de prisonniers politiques de Chacabuco"
+   ],
+   "intro": "Chacabuco fut l'une des dernières grandes salpêtrières construites au Chili. Inaugurée en 1924, elle ferma quelques années plus tard et, en 1973, fut transformée en camp de prisonniers politiques. C'est aujourd'hui un Monument historique et un lieu de mémoire.",
+   "sections": [
+    {
+     "t": "Origines et construction",
+     "b": "Chacabuco a été construite entre 1922 et 1924 sur les terrains de l'ancienne salpêtrière Lastenia. Ses propriétaires furent l'Anglo Nitrate Company puis l'Anglo Lautaro Nitrate Company. Selon Thomson, ce fut la dernière et la plus grande des salpêtrières à utiliser le procédé Shanks, avec une production d'environ 150 000 tonnes métriques de salpêtre par an. Les estimations de sa main-d'œuvre vont de 1 500 à plus de 3 000 personnes."
+    },
+    {
+     "t": "La vie à la salpêtrière",
+     "b": "Comme d'autres salpêtrières, Chacabuco était une ville complète, avec des logements pour les travailleurs et leurs familles et des espaces collectifs. Les sources mentionnent un théâtre, dont le bâtiment est toujours debout, ainsi qu'une bibliothèque, une piscine et des équipements sportifs. Des fiches individuelles pour chaque bâtiment seront ajoutées lorsque nous disposerons de données suffisantes."
+    },
+    {
+     "t": "La fermeture",
+     "b": "La crise économique des années 1930 et le déclin du procédé Shanks ont mis la salpêtrière à l'arrêt. Les sources divergent sur la date : Thomson et d'autres auteurs indiquent un arrêt en 1938 ; la presse régionale et d'autres sources retiennent 1940 comme fermeture définitive. Au cours des décennies suivantes commença son démantèlement. En 1968, elle fut acquise par Soquimich et, le 26 juillet 1971, le décret suprême n° 1749 la classa Monument historique."
+    },
+    {
+     "t": "Camp de prisonniers et mémoire",
+     "b": "Après le coup d'État de 1973, le 10 novembre de la même année, Chacabuco fut ouverte comme camp de prisonniers politiques, accueillant des détenus venus de différentes régions du pays. Ce fut l'un des plus grands lieux de détention du Chili. Les chiffres varient : un décret de 2018 parle d'environ 1 300 prisonniers et d'autres sources de jusqu'à 1 800. Le camp a fonctionné jusqu'en 1975, bien que certaines sources indiquent la fin de 1974. Le site est aujourd'hui reconnu comme Monument historique et lieu de mémoire, et les associations d'anciens prisonniers rappellent qu'il ne s'agit pas seulement d'une attraction touristique."
+    },
+    {
+     "t": "Conservation et présent",
+     "b": "Selon Thomson, les militaires ont quitté le site en 1979 et celui-ci a été confié au ministère des Biens nationaux. En 1990 a commencé une restauration financée par l'Allemagne, et le site a ouvert aux visiteurs en 1992. En 2018, un nouveau décret a modifié son classement à la demande de la Corporation Mémoire du Camp de prisonniers politiques de Chacabuco. Pour son centenaire, en 2024, une visite virtuelle en 3D a été lancée."
+    },
+    {
+     "t": "Protection",
+     "b": "Outre le décret suprême n° 1749 de 1971, le décret suprême n° 536 de 1989 a ajouté ses terrils (tortas de ripio), et le décret suprême n° 9 de 2018 a modifié sa dénomination et ses limites en « Oficina Salitrera y Campo de Prisioneros Chacabuco »."
+    }
+   ],
+   "curiosities": [
+    "Chacabuco se trouve en bordure de la route 5, près de l'embranchement vers Calama.",
+    "Elle a coûté environ un million de livres sterling, selon Álbum del Desierto."
+   ],
+   "timeline": [
+    {
+     "d": "1922",
+     "t": "Début de la construction sur les terrains de l'ancienne salpêtrière Lastenia."
+    },
+    {
+     "d": "1924",
+     "t": "Inauguration."
+    },
+    {
+     "d": "1938 / 1940",
+     "t": "Arrêt de la production (les sources divergent sur l'année)."
+    },
+    {
+     "d": "1968",
+     "t": "Acquise par Soquimich."
+    },
+    {
+     "d": "26-07-1971",
+     "t": "Décret suprême n° 1749 : Monument historique."
+    },
+    {
+     "d": "10-11-1973",
+     "t": "Ouverture comme camp de prisonniers politiques."
+    },
+    {
+     "d": "1974 / 1975",
+     "t": "Fermeture du camp (les sources divergent)."
+    },
+    {
+     "d": "1979",
+     "t": "Confiée au ministère des Biens nationaux."
+    },
+    {
+     "d": "1990–1992",
+     "t": "Restauration et ouverture au public."
+    },
+    {
+     "d": "2018",
+     "t": "Le décret n° 9 modifie son classement."
+    },
+    {
+     "d": "2024",
+     "t": "Centenaire et visite virtuelle en 3D."
+    }
+   ],
+   "visit": {
+    "access": "Site patrimonial et lieu de mémoire. Les conditions de visite, horaires et tarifs en vigueur doivent être confirmés avant le voyage auprès de l'organisme responsable ou de l'office de tourisme municipal. Restez dans les zones autorisées : certains murs et toits sont instables.",
+    "how": "En bordure de la route 5, près de l'embranchement vers Calama (route 25).",
+    "duration": "Variable selon le parcours autorisé.",
+    "difficulty": "Sol de terre et de gravier, avec des dénivelés."
+   },
+   "safety": [
+    "C'est un lieu de mémoire : comportez-vous avec respect.",
+    "Ne montez ni sur les murs ni sur les toits.",
+    "Emportez de l'eau, une protection solaire et des chaussures fermées."
+   ]
+  },
+  "lastenia-salinas": {
+   "name": "Salpêtrière Lastenia Salinas",
+   "alt": [
+    "Oficina Lastenia"
+   ],
+   "intro": "Lastenia est la salpêtrière sur les terrains de laquelle Chacabuco a été bâtie. Elle a été classée Monument historique en 2018.",
+   "sections": [
+    {
+     "t": "Contexte",
+     "b": "La Compagnie salpêtrière Lastenia contrôlait plusieurs salpêtrières du canton Central, comme Aconcagua, Filomena, Araucana et Ausonia. Chacabuco a été construite sur les terrains de l'ancienne salpêtrière Lastenia. Le décret n° 9 de janvier 2018 a classé Monument historique la salpêtrière Lastenia Salinas, située dans la commune de Sierra Gorda, et a fixé les limites du monument."
+    },
+    {
+     "t": "La Salinas et la distillation solaire",
+     "b": "Selon le décret de 2018, la salpêtrière s'appelait à l'origine « La Salinas », et on y construisit en 1872 la première installation connue de distillation solaire pour produire de l'eau potable. L'ancienne salpêtrière, la Compagnie salpêtrière Lastenia et la construction ultérieure de Chacabuco sont trois réalités distinctes. L'emplacement exact de ses vestiges par rapport à Chacabuco doit être vérifié sur place."
+    }
+   ],
+   "curiosities": [],
+   "visit": {}
+  },
+  "francisco-puelma": {
+   "name": "Salpêtrière Francisco Puelma",
+   "alt": [
+    "Oficina Puelma"
+   ],
+   "intro": "Cette salpêtrière porte le nom de Francisco Puelma, l'un des pionniers qui ont lancé la recherche du salpêtre au sud du fleuve Loa.",
+   "sections": [
+    {
+     "t": "Un nom de pionnier",
+     "b": "Selon l'historien Sergio González, l'explorateur José Antonio Moreno pensait qu'il y avait du salpêtre au sud du fleuve Loa, ce qui incita des industriels comme Francisco Puelma et José Santos Ossa à se lancer dans sa recherche. Des années plus tard, deux salpêtrières portant leurs noms apparurent dans le canton Central. Le guide municipal cite l'Oficina Puelma parmi les sites de la commune."
+    },
+    {
+     "t": "Protection",
+     "b": "Ses ruines ont été classées Monument historique par le décret suprême n° 281 du 23 mai 1989, selon l'étude patrimoniale du plan d'urbanisme communal. Elle s'appelait auparavant Carmen Alto, commença à produire en 1907 avec le procédé Shanks et se trouve à environ 300 mètres de la gare de Carmen Alto (km 122 du chemin de fer d'Antofagasta à la Bolivie). Elle est très dégradée."
+    }
+   ],
+   "curiosities": [],
+   "visit": {}
+  },
+  "jose-santos-ossa": {
+   "name": "Salpêtrière José Santos Ossa",
+   "alt": [
+    "Oficina Ossa"
+   ],
+   "intro": "Son nom rappelle José Santos Ossa, explorateur et industriel lié aux débuts du salpêtre dans l'actuel territoire d'Antofagasta.",
+   "sections": [
+    {
+     "t": "Contexte",
+     "b": "La salpêtrière figure dans les listes du canton Central. Selon des documents de l'Université d'Antofagasta, elle fut l'une des rares salpêtrières de la région à ne pas interrompre ses activités pendant la crise de 1921. Sa localisation exacte dans les limites de la commune et son état actuel restent à vérifier."
+    },
+    {
+     "t": "Fonctionnement",
+     "b": "L'étude patrimoniale municipale indique qu'elle fonctionna de 1910 à 1926, avec un campement en damier et des rangées de maisons séparées de la zone industrielle, à 132 km au nord-est d'Antofagasta."
+    }
+   ],
+   "curiosities": [],
+   "visit": {}
+  },
+  "anibal-pinto": {
+   "name": "Salpêtrière Aníbal Pinto",
+   "alt": [],
+   "intro": "Salpêtrière du canton Central mentionnée dans des listes historiques."
+  },
+  "arturo-prat": {
+   "name": "Salpêtrière Arturo Prat",
+   "alt": [],
+   "intro": "Salpêtrière du canton Central associée, dans les sources, à la Compagnie des salpêtres d'Antofagasta."
+  },
+  "lina": {
+   "name": "Salpêtrière Lina",
+   "alt": [],
+   "intro": "Le guide touristique municipal la cite parmi les sites de la commune.",
+   "sections": [
+    {
+     "t": "Contexte",
+     "b": "Des sources sur l'immigration croate indiquent que Jorge (Juraj) Sabioncello Kevešić, originaire de Nerežišća (île de Brač), construisit la salpêtrière en 1918 et en fut propriétaire. Des photographies de 1918 montrent son personnel. Elle fut abandonnée vers 1930. L'étude patrimoniale municipale la situe près du secteur de Spence, à environ 14 km au sud de Sierra Gorda, d'accès difficile et en meilleur état que d'autres salpêtrières."
+    }
+   ]
+  },
+  "aconcagua": {
+   "name": "Salpêtrière Aconcagua",
+   "alt": [],
+   "intro": "Elle appartenait à la Compagnie salpêtrière Lastenia, selon des études sur le canton Bolivie."
+  },
+  "filomena": {
+   "name": "Salpêtrière Santa Filomena",
+   "alt": [
+    "Filomena"
+   ],
+   "intro": "Elle appartenait à la Compagnie salpêtrière Lastenia et a été étudiée avec Ausonia pour sa vie quotidienne."
+  },
+  "ausonia": {
+   "name": "Salpêtrière Ausonia",
+   "alt": [],
+   "intro": "Elle appartenait à la Compagnie salpêtrière Lastenia et a été étudiée avec Filomena pour sa vie quotidienne."
+  },
+  "araucana": {
+   "name": "Salpêtrière Concepción ou Araucana",
+   "alt": [
+    "Araucana",
+    "Concepción"
+   ],
+   "intro": "L'Araucana appartenait à la Compagnie salpêtrière Lastenia. L'équivalence avec le nom « Concepción » reste à vérifier.",
+   "sections": [
+    {
+     "t": "Concepción et Araucana : une même salpêtrière ?",
+     "b": "Les coordonnées de référence des deux salpêtrières diffèrent : Concepción apparaît près de l'ancienne gare de Chela, et Araucana plus au sud. Des sources sur l'immigration croate évoquent une « salpêtrière Concepción de courte durée ». Pour l'instant, tout indique qu'il s'agissait d'établissements distincts ; une vérification est nécessaire."
+    }
+   ]
+  },
+  "anita": {
+   "name": "Salpêtrière Anita",
+   "alt": [],
+   "intro": "Mentionnée dans des tableaux secondaires du canton Central.",
+   "sections": [
+    {
+     "t": "À vérifier",
+     "b": "Les registres géographiques mentionnent deux salpêtrières nommées Anita (l'une dans le Tarapacá, l'autre à Antofagasta). Son lien avec la Compagnie salpêtrière El Loa n'a pas pu être confirmé."
+    }
+   ]
+  },
+  "blanco-encalada": {
+   "name": "Salpêtrière Blanco Encalada",
+   "alt": [],
+   "intro": "Mentionnée dans des listes secondaires du canton Central."
+  },
+  "edwards": {
+   "name": "Salpêtrière Edwards",
+   "alt": [],
+   "intro": "Mentionnée dans des listes secondaires du canton Central.",
+   "sections": [
+    {
+     "t": "À vérifier",
+     "b": "Nous n'avons trouvé aucune source confirmant que la salpêtrière Edwards soit la même que « Agustín Edwards » ou que « Salar del Carmen », la première exploitation salpêtrière d'Antofagasta (1869)."
+    }
+   ]
+  },
+  "chela": {
+   "name": "Salpêtrière Chela",
+   "alt": [],
+   "intro": "Le nom de Chela désigne une ancienne gare, le Pique Chela et une salpêtrière citée dans des inventaires touristiques. Nous n'avons trouvé aucun document sur une « salpêtrière Chela » ; la salpêtrière Concepción se trouvait près de l'ancienne gare de Chela."
+  },
+  "sargento-aldea": {
+   "name": "Salpêtrière Sargento Aldea",
+   "alt": [],
+   "intro": "Elle figure sur la liste préliminaire du projet."
+  },
+  "pampa-union": {
+   "name": "Pampa Unión",
+   "alt": [
+    "Village de Pampa Unión"
+   ],
+   "intro": "Pampa Unión n'était pas une salpêtrière, mais un village libre qui s'est développé près d'une gare pour offrir services, commerces et divertissements aux travailleurs des salpêtrières voisines.",
+   "sections": [
+    {
+     "t": "Un hôpital et une gare",
+     "b": "Pampa Unión a été fondée en 1911 à l'initiative du médecin chilien Lautaro Ponce Arellano, qui obtint une concession pour construire un hôpital : le sanatorium Pampa Blanca, en activité de 1911 à 1930. Il soignait des travailleurs blessés ou malades qui, autrement, auraient dû parcourir plus de cent kilomètres jusqu'à Antofagasta. Le nom du village vient de la gare Pampa Unión du chemin de fer d'Antofagasta à la Bolivie, à côté de laquelle il s'est développé."
+    },
+    {
+     "t": "Commerce et vie quotidienne",
+     "b": "Pampa Unión comptait deux rues longitudinales et six rues transversales, parallèles à la voie ferrée. On y trouvait une imprimerie, un état civil, le téléphone, des épiceries, des bars et des maisons closes, mais aucune église. Les travailleurs vivaient dans des logements collectifs en adobe au sol de terre battue et aux toits de tôle. Sa population habituelle tournait autour de deux mille personnes, mais aux périodes de plus forte activité sa population de passage atteignait dix à quinze mille. Y vivaient des Chiliens, des Boliviens, des Péruviens, des Croates et des Chinois, entre autres."
+    },
+    {
+     "t": "Épidémies et ordre public",
+     "b": "En 1913, des épidémies de peste bubonique et de fièvre jaune firent de nombreux morts, surtout parmi les enfants. Près du village se trouve le cimetière dit « des pestiférés », associé à ces épidémies. En 1921, un poste de Carabineros fut installé."
+    },
+    {
+     "t": "Déclin et ruines",
+     "b": "La crise de 1929 et le salpêtre synthétique réduisirent la demande de salpêtre chilien. Pampa Unión se dépeupla dans les années 1930 et, vers 1940, elle était presque vide. En 1954, elle fut démantelée sur ordre du gouvernorat d'Antofagasta. Il reste aujourd'hui des ruines de bâtiments, le tracé de ses rues et un cimetière d'environ six cents tombes, dont beaucoup d'enfants et plusieurs profanées. Elle a été classée Monument historique par le décret suprême n° 716 du 17 octobre 1990, et ses limites ont été fixées en 2008."
+    }
+   ],
+   "curiosities": [
+    "Des recherches archéologiques récentes ont étudié l'histoire de ses commerces, y compris les lieux de prostitution, pour comprendre la vie sociale de la pampa.",
+    "L'argent ne circulait pas : on utilisait des jetons obtenus en travaillant dans les salpêtrières."
+   ],
+   "timeline": [
+    {
+     "d": "1911",
+     "t": "Fondation et ouverture du sanatorium Pampa Blanca."
+    },
+    {
+     "d": "1913",
+     "t": "Épidémies de peste bubonique et de fièvre jaune."
+    },
+    {
+     "d": "1921",
+     "t": "Installation d'un poste de Carabineros."
+    },
+    {
+     "d": "1930",
+     "t": "Fermeture du sanatorium."
+    },
+    {
+     "d": "v. 1940",
+     "t": "Le village est presque dépeuplé."
+    },
+    {
+     "d": "1954",
+     "t": "Démantèlement sur ordre du gouvernorat."
+    },
+    {
+     "d": "17-10-1990",
+     "t": "Décret suprême n° 716 : Monument historique."
+    }
+   ],
+   "visit": {
+    "access": "Ruines visibles depuis la route 25. Nous ne disposons d'aucune information vérifiée sur la gestion, les clôtures ou les horaires. Visitez avec prudence, sans entrer dans les structures et en respectant le cimetière.",
+    "how": "Sur le Salar del Carmen, en bordure de la route 25, à environ 30 km au sud-ouest de Sierra Gorda.",
+    "difficulty": "Sol irrégulier de terre et de gravats."
+   },
+   "safety": [
+    "Murs en adobe instables : ne vous approchez pas de leur base.",
+    "Le cimetière est un lieu de mémoire : ne touchez pas aux tombes.",
+    "N'emportez aucun objet : tout fait partie du site protégé."
+   ]
+  },
+  "cementerio-apestados": {
+   "name": "Cimetière des pestiférés",
+   "alt": [
+    "Cementerio de los Apestados"
+   ],
+   "intro": "Près de Pampa Unión se trouve un cimetière associé aux épidémies qui frappèrent les villages du salpêtre au début du XXe siècle.",
+   "sections": [
+    {
+     "t": "Mémoire des épidémies",
+     "b": "Des sources de vulgarisation le rattachent aux épidémies qui frappèrent Pampa Unión vers 1913, et des témoignages recueillis à Caracoles évoquent d'autres épidémies dans la pampa, comme la variole de 1905. Nous n'avons toutefois trouvé aucun document primaire précisant quelle maladie ou quel événement est à l'origine de ce cimetière. Il se situerait à environ cinq kilomètres à l'est de Pampa Unión. Le guide municipal le cite parmi les sites de la commune. Nous vous demandons de le visiter avec respect et sans toucher aux sépultures."
+    }
+   ],
+   "curiosities": [],
+   "visit": {
+    "access": "Lieu de mémoire. Conditions d'accès non vérifiées."
+   }
+  },
+  "pique-chela": {
+   "name": "Pique Chela",
+   "alt": [
+    "Station balnéaire du Pique Chela",
+    "Casona Vergara"
+   ],
+   "intro": "Au milieu de la pampa, un puits qui alimentait les trains en eau devint une station balnéaire avec piscine. C'est aujourd'hui un lieu abandonné et dangereux, à découvrir à distance.",
+   "sections": [
+    {
+     "t": "De l'eau pour les trains",
+     "b": "Le Pique Chela est un enclos rectangulaire d'environ quatre mille mètres carrés, construit à la fin du XIXe siècle. Son élément principal est un puits de plus de quarante mètres de profondeur, d'où l'on tirait l'eau souterraine pour alimenter les trains. Le puits est aujourd'hui à sec et représente un danger."
+    },
+    {
+     "t": "Une station balnéaire dans la pampa",
+     "b": "Selon les sources collaboratives consultées, le lieu fut aménagé dans les années 1920 en station balnéaire et lieu de repos. Il conserve une piscine métallique d'environ douze mètres sur six, des restes de cabines et une maison-réfectoire appelée Casona Vergara. Un bouquet d'arbres secs permet de le repérer depuis la route."
+    },
+    {
+     "t": "Abandon",
+     "b": "Entre 1950 et 1980, le chemin de fer cessa d'utiliser l'eau du puits, en pleine crise minière, et le site fut peu à peu abandonné. En 2025, un rapport du ministère des Travaux publics a mentionné des travaux d'accès et des clôtures dans le secteur du Pique Chela, dans le cadre de la concession routière Rutas del Loa."
+    },
+    {
+     "t": "Pique Chela et salpêtrière Chela ?",
+     "b": "Ils partagent un nom, mais pour cette version nous n'avons trouvé aucune source attestant un lien historique direct entre le Pique Chela et la salpêtrière Chela. C'est pourquoi nous les présentons dans des fiches séparées."
+    },
+    {
+     "t": "Lien avec la salpêtrière Concepción",
+     "b": "L'étude patrimoniale municipale mentionne l'ancienne gare de Chela à côté de l'ancienne salpêtrière Concepción, qui possède un puits. Les coordonnées de référence de Concepción correspondent approximativement au secteur du Pique Chela. Le lien entre les deux doit être vérifié ; ne pas confondre avec une « salpêtrière Chela », qui n'est pas documentée."
+    }
+   ],
+   "curiosities": [
+    "Il se trouve à environ 12 km de la localité de Sierra Gorda, le long de la route 25."
+   ],
+   "visit": {
+    "access": "L'accès n'est pas encouragé. Le puits de plus de 40 m représente un danger grave. Observez-le uniquement de l'extérieur.",
+    "how": "Repère général : près de la route 25, à l'ouest de Sierra Gorda."
+   },
+   "safety": [
+    "Ne vous approchez jamais du bord du puits.",
+    "N'entrez ni dans la piscine ni dans les constructions.",
+    "Respectez les clôtures."
+   ]
+  },
+  "sierra-gorda": {
+   "name": "Sierra Gorda",
+   "alt": [
+    "Village de Sierra Gorda"
+   ],
+   "intro": "Sierra Gorda est le village qui donne son nom à la commune. Né comme hameau minier sur la route des charrettes, il est aujourd'hui connu pour son festival et son lien avec l'activité minière.",
+   "sections": [
+    {
+     "t": "Un nom donné par Domeyko",
+     "b": "Plusieurs sources attribuent le nom de Sierra Gorda au scientifique Ignacio Domeyko, qui aurait ainsi décrit une succession de montagnes basses dans ce secteur du désert. La date exacte et le document original de cette description restent à vérifier."
+    },
+    {
+     "t": "Hameau minier et ferroviaire",
+     "b": "Selon l'encyclopédie collaborative, le village est né comme hameau minier, étape presque obligée des charrettes qui se rendaient aux mines de l'intérieur, comme Caracoles. Son histoire est aussi liée au chemin de fer et aux salpêtrières du canton Central."
+    },
+    {
+     "t": "Identité et présent",
+     "b": "Chaque été, Sierra Gorda organise le Festival del Desierto, qui attire des milliers de personnes. Son école porte le nom de « Caracoles », en souvenir de l'ancienne mine d'argent. Selon le recensement de 2024, la commune compte 1 472 habitants pour une superficie d'environ 12 886 kilomètres carrés. Le guide municipal indique qu'il existe un hébergement dans le village."
+    },
+    {
+     "t": "Chemin de fer, gare et commune",
+     "b": "Selon la municipalité, le village se forma vers 1872, le chemin de fer arriva en 1885 et la gare fut commencée en 1889. L'étude patrimoniale décrit la gare comme un bâtiment de plain-pied de style néoclassique anglais, entièrement en pin d'Oregon, en état moyen et inutilisé. Caracoles fut surnommée « la Californie du Sud » et Sierra Gorda « la Cité de l'Air ». La commune fut créée en 1980 et la municipalité le 1er juin 1981."
+    }
+   ],
+   "curiosities": [
+    "Chaque année, les pompiers de Sierra Gorda font un pèlerinage au cimetière de Caracoles."
+   ],
+   "timeline": [
+    {
+     "d": "1870",
+     "t": "Découverte de l'argent de Caracoles, à l'est du village actuel."
+    },
+    {
+     "d": "v. 1872",
+     "t": "Formation du hameau."
+    },
+    {
+     "d": "1885",
+     "t": "Arrivée du chemin de fer."
+    },
+    {
+     "d": "1889",
+     "t": "Construction de la gare."
+    },
+    {
+     "d": "1980",
+     "t": "Création de la commune."
+    },
+    {
+     "d": "2008",
+     "t": "La commune sert de lieu de tournage à un film de James Bond."
+    },
+    {
+     "d": "2019",
+     "t": "Pèlerinage des pompiers et habitants à Caracoles."
+    },
+    {
+     "d": "2024",
+     "t": "Recensement : 1 472 habitants dans la commune."
+    }
+   ],
+   "visit": {
+    "access": "Localité habitée, à circulation libre.",
+    "contact": "Office de tourisme municipal : +56 9 8811 1006 / +56 9 6138 9556."
+   },
+   "services": {
+    "nearby": "Hébergement dans le village, selon le guide touristique municipal. Autres services à vérifier."
+   }
+  },
+  "caracoles": {
+   "name": "Ancienne mine de Caracoles",
+   "alt": [
+    "Mine d'argent de Caracoles",
+    "Placilla"
+   ],
+   "intro": "En mars 1870, sur un territoire alors bolivien, un groupe de prospecteurs découvrit de l'argent dans la sierra de Caracoles. La nouvelle déclencha une ruée minière qui transforma l'histoire d'Antofagasta.",
+   "sections": [
+    {
+     "t": "La découverte",
+     "b": "L'expédition du prospecteur José Díaz Gana quitta Antofagasta en mars 1870. Selon l'étude archéologique de García-Albarido, Lorca et Rivera, le groupe atteignit la sierra de Caracoles le 23 mars et, le lendemain, trouva de l'argent natif dans le ravin de La Deseada. L'origine du nom « Caracoles » n'est pas expliquée dans les sources consultées."
+    },
+    {
+     "t": "La fièvre de l'argent",
+     "b": "En quelques années, les premières huttes devinrent des villages. Les autorités boliviennes appelèrent le Premier Caracoles « établissement principal » et, vers 1872, la mine comptait déjà plusieurs secteurs. Les habitations passèrent des tentes aux enclos de pierre sèche, puis aux maisons de bois et de tôle. Des capitaux chiliens furent massivement investis dans la mine, dont l'argent partait par la côte."
+    },
+    {
+     "t": "Entre la Bolivie et le Chili",
+     "b": "Caracoles est essentielle pour comprendre l'histoire commune du Chili et de la Bolivie. Dès le milieu des années 1870, sa production chuta en raison d'une technique rudimentaire et de l'éloignement des ports. Après la guerre du Pacifique, le Chili créa la province d'Antofagasta et Caracoles devint chef-lieu de département."
+    },
+    {
+     "t": "Nouvelles vies et abandon",
+     "b": "Dans les années 1930, un institut de développement minier construisit une usine, et dans les années 1950 la CORFO réoccupa le site. Caracoles est aujourd'hui un site archéologique avec des vestiges d'habitations, de fonderies, de dépotoirs et trois cimetières. Dans les années 1990, le cimetière principal fut gravement pillé."
+    },
+    {
+     "t": "Population et vie quotidienne",
+     "b": "Selon le livre patrimonial de 2022, la mine comptait environ 1 000 personnes en 1871, le double en 1872 et environ 5 000 en 1874, réparties entre les villages de Norte (capitale administrative bolivienne) et d'Isla, avec église, sous-préfecture, poste, prison, caserne, pompiers, théâtres, hôtels et cimetières. Vers 1880, les mineurs indépendants prédominaient. Phases ultérieures : usine de l'Institut de développement minier (1936–1955), Université technique de l'État (1970) et Flomax (1976–1989)."
+    }
+   ],
+   "curiosities": [
+    "José Díaz Gana utilisa une partie de sa fortune pour faire construire un palais de style mauresque à Santiago.",
+    "Au milieu des années 1870, un grand incendie frappa le village ; ses pompiers sont honorés dans un mausolée."
+   ],
+   "timeline": [
+    {
+     "d": "23–24-03-1870",
+     "t": "Découverte d'argent natif dans le ravin de La Deseada."
+    },
+    {
+     "d": "1872",
+     "t": "La mine compte déjà plusieurs secteurs."
+    },
+    {
+     "d": "1874 / 1876",
+     "t": "Grand incendie dans le village."
+    },
+    {
+     "d": "1879–1883",
+     "t": "Guerre du Pacifique ; Caracoles devient ensuite chef-lieu de département chilien."
+    },
+    {
+     "d": "1892",
+     "t": "Réorganisation en sous-délégation."
+    },
+    {
+     "d": "Années 1930",
+     "t": "Usine de développement minier."
+    },
+    {
+     "d": "Années 1950",
+     "t": "Réoccupation par la CORFO."
+    },
+    {
+     "d": "Années 1990",
+     "t": "Pillage du cimetière Caracoles 1."
+    }
+   ],
+   "visit": {
+    "access": "Les visites autonomes ne sont pas encouragées. Site archéologique sensible, dans un secteur aux pistes difficiles et proche d'exploitations minières. Découvrez-le virtuellement.",
+    "how": "Repère général : secteur montagneux à l'est de Sierra Gorda."
+   },
+   "safety": [
+    "Pistes effacées par les pluies et les séismes.",
+    "Présence d'exploitations et de propriétés minières.",
+    "Site archéologique protégé : n'emportez et ne déplacez rien."
+   ]
+  },
+  "mausoleo-caracoles": {
+   "name": "Mausolée des pompiers de Caracoles",
+   "alt": [
+    "Mausolée de l'ancienne mine de Caracoles",
+    "Cimetière n° 1 des pompiers de Caracoles"
+   ],
+   "intro": "L'ancien cimetière de Caracoles abrite un mausolée dédié aux pompiers de la mine, lié au grand incendie du milieu des années 1870. C'est le monument représenté sur le logo d'Historias de la Pampa.",
+   "sections": [
+    {
+     "t": "Le grand incendie",
+     "b": "À l'aube du 2 août 1876, un grand incendie frappa le village de Caracoles. Les maisons, pour la plupart fragiles, laissèrent le feu se propager rapidement, et l'intervention des compagnies de pompiers de la mine évita une plus grande tragédie. Les sources divergent sur les victimes : l'historien Ricardo Rabanal évoque des registres de trois ou quatre morts, sans préciser s'il s'agissait de civils ou de pompiers, tandis que d'autres sources mentionnent des pompiers boliviens décédés."
+    },
+    {
+     "t": "Le mausolée",
+     "b": "L'étude archéologique de García-Albarido, Lorca et Rivera décrit le mausolée comme une structure semi-enterrée en bois, revêtue de tôle lisse et ondulée et ornée de finitions en bois, à environ 22 mètres au nord-ouest de l'entrée du cimetière principal. Sa date de construction n'est pas documentée dans les sources consultées, et l'on ne sait pas avec certitude combien de personnes y reposent."
+    },
+    {
+     "t": "Pillage, soin et mémoire",
+     "b": "Le cimetière a été pillé dans les années 1990. En septembre 1999, des pompiers d'Antofagasta trouvèrent le mausolée ouvert : ils remirent les restes en ordre, refermèrent les cercueils et le scellèrent. Depuis, les pompiers et les habitants de Sierra Gorda y organisent des pèlerinages. Ces dernières années, un avant-projet de restauration du mur d'enceinte, du portique et du mausolée a été présenté à la communauté."
+    },
+    {
+     "t": "1874 ou 1876 ?",
+     "b": "Le livre patrimonial de 2022 situe le grand incendie en 1874, avec des pompiers boliviens parmi les morts ; une autre source le date du 2 août 1876. Nous conservons les deux dates en attendant des documents primaires."
+    },
+    {
+     "t": "Architecture",
+     "b": "Le même livre décrit une structure en pin d'Oregon à doubles poutres, revêtue de plaques de zinc clouées et de moulures en bois aux angles, couronnée d'une tour en bois sculpté qui abritait une cloche. L'entrée est au sud et l'escalier intérieur est fragile. Les pompiers ont posé des panneaux de fibres pour protéger les tombes."
+    }
+   ],
+   "curiosities": [
+    "La forme du mausolée sur le logo est une représentation artistique. Les descriptions archéologiques consultées mentionnent une structure semi-enterrée en bois et en tôle ; il convient de les comparer avec des photographies actuelles."
+   ],
+   "timeline": [
+    {
+     "d": "1874 / 1876",
+     "t": "Grand incendie de Caracoles."
+    },
+    {
+     "d": "Années 1990",
+     "t": "Pillage du cimetière."
+    },
+    {
+     "d": "09-1999",
+     "t": "Des pompiers d'Antofagasta scellent le mausolée."
+    },
+    {
+     "d": "2019",
+     "t": "Pèlerinage des pompiers et habitants de Sierra Gorda."
+    }
+   ],
+   "visit": {
+    "access": "Site funéraire et archéologique d'accès difficile. Les visites autonomes ne sont pas encouragées ; participez aux activités communautaires organisées, le cas échéant."
+   },
+   "safety": [
+    "Respectez le cimetière et le mausolée : n'y entrez pas et ne touchez à aucun reste.",
+    "N'emportez aucun objet : le pillage a déjà détruit une partie de cette histoire."
+   ]
+  },
+  "carro-medio-cajon": {
+   "name": "Wagon medio cajón",
+   "alt": [
+    "Wagon C5Bt-18"
+   ],
+   "intro": "Wagon de marchandises ouvert à ridelles basses, avec rambarde métallique et bogies en tôle, conservé dans l'ensemble de Baquedano.",
+   "sections": [
+    {
+     "t": "Fiche",
+     "b": "Selon le Musée ferroviaire virtuel, il s'agit d'un wagon C5Bt-18 avec rambarde métallique, bogies en tôle et tampons à motif de losanges. Sa tare est de 11 540 kg et une marque sur un bogie suggère une révision en 1974. Il est protégé par le décret suprême n° 1639 de 1983."
+    }
+   ],
+   "curiosities": [],
+   "visit": {}
+  }
+ },
+ "routes": {
+  "ruta-ferroviaria": {
+   "name": "Itinéraire du patrimoine ferroviaire d'Estación Baquedano",
+   "desc": "Une promenade à pied autour de la gare, des ateliers, de la rotonde, du pont tournant et du matériel roulant de l'ensemble ferroviaire.",
+   "time": "1 à 2 heures (estimation, selon les conditions d'accès au site)",
+   "safety": "Vérifiez au préalable les conditions d'entrée. Ne montez ni sur les locomotives ni dans les voitures. Les voies peuvent être en service : traversez uniquement aux endroits autorisés."
+  },
+  "ruta-locomotoras": {
+   "name": "Itinéraire des locomotives historiques",
+   "desc": "Découvrez une à une les machines à vapeur de l'ensemble de Baquedano, à commencer par la 3511, vedette du logo.",
+   "time": "Environ 45 minutes (estimation)",
+   "safety": "Ne montez pas sur les locomotives : arêtes métalliques, pièces détachées et surfaces brûlantes au soleil."
+  },
+  "ruta-salitrera": {
+   "name": "Itinéraire du patrimoine du salpêtre",
+   "desc": "Un parcours en véhicule dans l'ancien canton Central : Chacabuco, les traces de Lastenia, le village de Pampa Unión et les salpêtrières pionnières.",
+   "time": "Une demi-journée à une journée entière (estimation)",
+   "safety": "Voyagez avec de l'eau, du carburant et une personne informée de votre itinéraire. Les salpêtrières sans conditions d'accès vérifiées se découvrent virtuellement."
+  },
+  "ruta-chacabuco": {
+   "name": "Itinéraire historique de Chacabuco",
+   "desc": "Un parcours suggéré à l'intérieur de Chacabuco, toujours dans les zones autorisées : théâtre, place, magasin de la compagnie (pulpería), logements, secteur industriel et espaces de mémoire. L'emplacement de chaque élément doit être confirmé sur place.",
+   "time": "1 h 30 à 2 heures (estimation)",
+   "safety": "Suivez les indications du personnel responsable. N'entrez pas dans les constructions instables.",
+   "stops": {
+    "teatro": "Théâtre",
+    "plaza": "Place",
+    "pulperia": "Magasin de la compagnie (pulpería)",
+    "viviendas": "Logements ouvriers",
+    "industrial": "Secteur industriel (vu depuis des zones sûres)",
+    "memoria": "Espaces de mémoire"
+   }
+  },
+  "ruta-minera": {
+   "name": "Itinéraire du patrimoine minier",
+   "desc": "Une expérience virtuelle à travers Sierra Gorda, le Pique Chela, l'ancienne mine de Caracoles et le mausolée de ses pompiers. Ces lieux ne sont pas proposés à la visite physique, pour des raisons de sécurité et de protection du patrimoine.",
+   "time": "30 à 40 minutes d'écoute",
+   "safety": "Expérience virtuelle : n'essayez pas de suivre cet itinéraire par vos propres moyens."
+  },
+  "ruta-identidad": {
+   "name": "Itinéraire de l'identité pampina",
+   "desc": "De Baquedano à Sierra Gorda, en passant par Pampa Unión et son cimetière, jusqu'à Chacabuco : villages, mémoire et vie quotidienne du désert.",
+   "time": "Une journée entière (estimation)",
+   "safety": "Longues distances sans services entre les localités. Faites le plein et emportez de l'eau en plus."
+  }
+ }
+}

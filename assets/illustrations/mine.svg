@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Ilustración de un castillete minero"><defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a2560"/><stop offset=".55" stop-color="#e0663a"/><stop offset="1" stop-color="#f6c443"/></linearGradient></defs>
+<rect width="800" height="500" fill="url(#s)"/>
+<circle cx="620" cy="250" r="70" fill="#f8d35a" opacity=".95"/>
+<path d="M0 300 L120 230 L210 275 L330 205 L450 270 L560 215 L680 262 L800 230 V500 H0Z" fill="#6d3a6e" opacity=".85"/>
+<path d="M0 340 L160 300 L300 330 L470 290 L640 325 L800 300 V500 H0Z" fill="#8c4a5c" opacity=".7"/>
+<path d="M0 380 Q400 345 800 382 V500 H0Z" fill="#d79a5a"/>
+<path d="M0 430 Q400 405 800 432 V500 H0Z" fill="#b8693a"/><g fill="none" stroke="#2b1a17" stroke-width="12" stroke-linejoin="round">
+<path d="M330 400 L400 170 L470 400"/><path d="M352 330 h96 M370 260 h60"/><path d="M400 170 l120 150"/></g>
+<g fill="#2b1a17"><circle cx="400" cy="175" r="26"/><circle cx="400" cy="175" r="10" fill="#e8a65a"/>
+<rect x="500" y="320" width="120" height="78"/><rect x="150" y="350" width="110" height="48"/><path d="M140 350 l65 -40 l65 40z"/></g></svg>

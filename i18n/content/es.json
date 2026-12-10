@@ -1,0 +1,1025 @@
+{
+ "shared": {
+  "tipoW": {
+   "t": "Las locomotoras tipo W",
+   "b": "Según el estudio de Ian Thomson publicado por el Consejo de Monumentos Nacionales, las locomotoras 3501, 3511, 3518 y 3525 de Baquedano son máquinas a vapor Baldwin, de Estados Unidos, del tipo W y con disposición de ruedas 2-8-2, conocida como «Mikado». Pertenecieron a la antigua Red Norte de los Ferrocarriles del Estado y circularon por vía de trocha métrica, es decir, con rieles separados por un metro. El mismo estudio indica que la 3573, construida por la alemana Borsig, se fabricó con los mismos planos que las Baldwin."
+  }
+ },
+ "places": {
+  "baquedano": {
+   "name": "Localidad de Estación Baquedano",
+   "alt": [
+    "Baquedano",
+    "Estación Baquedano"
+   ],
+   "intro": "Baquedano nació del ferrocarril. Fundada en 1910 como nodo ferroviario del Norte Grande, esta pequeña localidad en pleno desierto es hoy la sede de la Municipalidad de Sierra Gorda y guarda uno de los conjuntos ferroviarios más evocadores de Chile.",
+   "sections": [
+    {
+     "t": "Un cruce de caminos de hierro",
+     "b": "Baquedano se levanta donde se cruzan dos grandes líneas: la del Ferrocarril de Antofagasta a Bolivia, que avanzaba desde la costa hacia el altiplano, y la red longitudinal que recorría el norte de Chile de sur a norte. La línea a Bolivia comenzó a construirse en Antofagasta en 1873 y alcanzó Salinas en 1879. Hacia 1889, un estudio del gobierno ya advertía la necesidad de una estación con maestranza en el punto donde ambas rutas se encontraban."
+    },
+    {
+     "t": "La fundación de 1910",
+     "b": "La construcción de la estación-maestranza comenzó en 1910, el mismo año que la Municipalidad de Sierra Gorda reconoce como fecha de fundación de Baquedano. Alrededor de los rieles crecieron las viviendas de trabajadores ferroviarios y sus familias, y el pueblo se convirtió en uno de los principales empalmes del norte. Su época de esplendor coincidió con el auge del salitre; más tarde, la plata y el cobre sostuvieron su importancia."
+    },
+    {
+     "t": "El fin de los trenes de pasajeros",
+     "b": "En 1967, un estudio de rentabilidad recomendó terminar el servicio de pasajeros entre Iquique y Baquedano. El servicio regular se detuvo en julio de 1975 y hacia 1978 ya no circulaban trenes de pasajeros. La red fue privatizada en la década de 1990. Las locomotoras a vapor dejaron de trabajar alrededor de 1978, y varias de ellas permanecieron en la casa de máquinas, donde hoy son patrimonio protegido."
+    },
+    {
+     "t": "Baquedano hoy",
+     "b": "Baquedano es la sede municipal de la comuna de Sierra Gorda. Según los censos, tenía 514 habitantes en 1992, 825 en 2002 y 858 en 2017. Su economía actual se vincula a la minería de la zona. En 2008, el pueblo fue escenario del rodaje de una película de la saga de James Bond. La guía turística municipal destaca el Museo Ferroviario, la estación, la casa de máquinas, los campamentos ferroviarios y la primera estación del Longino."
+    },
+    {
+     "t": "Fechas que difieren",
+     "b": "La Municipalidad indica que el empalme ubicado a 72 km de Antofagasta recibió el nombre de Estación Baquedano en 1910. El Museo Virtual Ferroviario sitúa la fundación del pueblo en junio de 1926. Para el último tren de pasajeros del Longitudinal Norte, una fuente indica julio de 1975 y otra el 13 de junio de 1975. La comuna de Sierra Gorda se creó en 1980, con Baquedano como capital, y la Municipalidad en 1981."
+    }
+   ],
+   "curiosities": [
+    "Según la Municipalidad de Sierra Gorda, el nombre homenajea al general Manuel Baquedano González.",
+    "Baquedano está en la intersección de la línea principal del Ferrocarril de Antofagasta a Bolivia con la línea que hoy opera Ferronor."
+   ],
+   "timeline": [
+    {
+     "d": "1873",
+     "t": "Comienza en Antofagasta la construcción del ferrocarril hacia el interior."
+    },
+    {
+     "d": "1879",
+     "t": "La vía alcanza Salinas."
+    },
+    {
+     "d": "1889",
+     "t": "Un estudio del gobierno confirma la necesidad de una estación-maestranza en el empalme."
+    },
+    {
+     "d": "1910",
+     "t": "Se inicia la construcción de la estación-maestranza; fundación de Baquedano."
+    },
+    {
+     "d": "06-1926",
+     "t": "Fundación del pueblo según MUVIFE."
+    },
+    {
+     "d": "1975",
+     "t": "En julio se detiene el servicio regular de pasajeros."
+    },
+    {
+     "d": "1983",
+     "t": "La casa de máquinas y sus locomotoras son declaradas Monumento Histórico."
+    },
+    {
+     "d": "2008",
+     "t": "Rodaje de una película de James Bond en el pueblo."
+    }
+   ],
+   "visit": {
+    "access": "Localidad habitada, de libre circulación por sus calles públicas. Los recintos ferroviarios tienen propietarios y condiciones propias (ver cada ficha).",
+    "how": "Baquedano se ubica en el desierto de Atacama, a unos 90 km de Antofagasta, según las fuentes consultadas.",
+    "contact": "Oficina de turismo municipal: +56 9 8811 1006 / +56 9 6138 9556. Jaime Guzmán #119, Baquedano (según guía turística municipal 2026)."
+   }
+  },
+  "estacion-baquedano": {
+   "name": "Edificio de la Estación Ferroviaria de Baquedano",
+   "alt": [
+    "Estación Baquedano"
+   ],
+   "intro": "La estación fue el corazón cotidiano del pueblo: allí se vendían boletos, se esperaba a los viajeros y se cruzaban las noticias de la pampa.",
+   "sections": [
+    {
+     "t": "La estación del empalme",
+     "b": "La estación pertenece a la historia del Ferrocarril de Antofagasta a Bolivia y se conecta con la red Longitudinal Norte, hoy operada por Ferronor. Las fuentes describen edificios de estación con boleterías como parte del conjunto ferroviario que se conserva. La guía turística municipal menciona además «la primera estación del Longino», nombre popular del tren longitudinal del norte."
+    },
+    {
+     "t": "Lo que falta por investigar",
+     "b": "Para esta versión no encontramos fuentes verificables sobre la fecha exacta de construcción del edificio, sus materiales ni su estado de conservación actual. Esta información se incorporará cuando pueda contrastarse con archivos ferroviarios o con el Consejo de Monumentos Nacionales."
+    },
+    {
+     "t": "Estado actual",
+     "b": "El estudio de patrimonio del Plan Regulador Comunal describe las estructuras de madera, galpones y la estación de Baquedano en muy mal estado y con necesidad urgente de restauración. El Museo Virtual Ferroviario menciona la antigua estación del Ferrocarril Longitudinal y el primer campamento de trabajadores, con casas de adobe."
+    }
+   ],
+   "curiosities": [],
+   "visit": {}
+  },
+  "casa-de-maquinas": {
+   "name": "Casa de Máquinas de Baquedano",
+   "alt": [
+    "Museo Ferroviario de Baquedano",
+    "Ex casa de máquinas del FCN"
+   ],
+   "intro": "En esta gran nave ferroviaria descansan locomotoras a vapor que recorrieron el desierto durante décadas. Desde 1983 el conjunto es Monumento Histórico.",
+   "sections": [
+    {
+     "t": "Origen",
+     "b": "La casa de máquinas es propiedad de Ferronor. El historiador ferroviario Ian Thomson la atribuye a la empresa británica que construyó la línea longitudinal entre Pueblo Hundido, hoy Diego de Almagro, y Pintados, y estima que se levantó hacia 1912 o 1913. Thomson observa que el edificio no corresponde al estilo del Ferrocarril de Antofagasta a Bolivia y que es más grande de lo que esa empresa habría necesitado. La sala de fuerza contigua, en cambio, podría haber sido construida por el Ferrocarril de Antofagasta a Bolivia."
+    },
+    {
+     "t": "Un monumento lleno de máquinas",
+     "b": "El Decreto Supremo N.º 1639, del 16 de diciembre de 1983, declaró Monumento Histórico el conjunto, a solicitud del entonces alcalde Carlos Cantero. Ese año se detuvo el desguace de material rodante. La declaratoria comprende la casa de máquinas, seis locomotoras a vapor, la mayoría con su ténder, varios coches, la sala de fuerza, parte del taller y otros vehículos, entre ellos dos carros salitreros."
+    },
+    {
+     "t": "Restauraciones y abandono",
+     "b": "En 1985 la Universidad de Antofagasta realizó una restauración financiada por la municipalidad. Sin embargo, según Thomson, siguieron robos y pérdida de señalética, y hacia 1990 el lugar había perdido su condición de museo. Hoy la guía municipal vuelve a presentarlo como Museo Ferroviario de Baquedano. Su estado de conservación actual y sus horarios de visita deben confirmarse antes de viajar."
+    },
+    {
+     "t": "Fecha de construcción",
+     "b": "La cronología del Museo Virtual Ferroviario fecha en 1913 el inicio de la construcción de la casa de máquinas, lo que coincide con la estimación de Thomson. Las locomotoras conservadas usaban petróleo bunker, por lo que sus ténderes fueron adaptados."
+    }
+   ],
+   "curiosities": [
+    "Las locomotoras a vapor dejaron de trabajar en esta zona alrededor de 1978.",
+    "Una séptima locomotora, la 3530, también estaba incluida en el decreto, pero fue desguazada."
+   ],
+   "timeline": [
+    {
+     "d": "c. 1912–1913",
+     "t": "Construcción estimada de la casa de máquinas (Thomson)."
+    },
+    {
+     "d": "1913",
+     "t": "Inicio de la construcción (MUVIFE)."
+    },
+    {
+     "d": "c. 1978",
+     "t": "Fin de la tracción a vapor."
+    },
+    {
+     "d": "16-12-1983",
+     "t": "D.S. N.º 1639 la declara Monumento Histórico."
+    },
+    {
+     "d": "1985",
+     "t": "Restauración de la Universidad de Antofagasta."
+    },
+    {
+     "d": "c. 1990",
+     "t": "Pierde su condición de museo tras robos y deterioro."
+    }
+   ],
+   "visit": {
+    "access": "Recinto de propiedad de Ferronor, presentado por la municipalidad como Museo Ferroviario. Condiciones de ingreso, horarios y valores pendientes de verificación: consulta a la oficina de turismo municipal antes de ir.",
+    "contact": "Oficina de turismo municipal: +56 9 8811 1006 / +56 9 6138 9556."
+   }
+  },
+  "tornamesa": {
+   "name": "Tornamesa ferroviaria",
+   "alt": [
+    "Mesa giratoria"
+   ],
+   "intro": "La tornamesa es una plataforma giratoria que permitía orientar las locomotoras y distribuirlas hacia las vías de la casa de máquinas.",
+   "sections": [
+    {
+     "t": "Cómo funciona",
+     "b": "Una locomotora a vapor avanza mejor en un sentido. Para invertir su dirección o llevarla a una vía de reparación, se la detenía sobre un puente móvil que giraba sobre un eje central. Así, un solo dispositivo distribuía las máquinas hacia distintas vías en abanico."
+    },
+    {
+     "t": "La tornamesa de Baquedano",
+     "b": "En el año 2000, Ian Thomson informó que la tornamesa seguía existiendo y que probablemente podría volver a operar sin grandes problemas. Una fuente colaborativa más reciente la describe con capacidad para dieciséis locomotoras y en proceso de restauración. Ambas afirmaciones deben contrastarse con una visita técnica."
+    }
+   ],
+   "curiosities": [],
+   "visit": {}
+  },
+  "maestranza": {
+   "name": "Maestranza Ferroviaria de Baquedano",
+   "alt": [
+    "Estación-maestranza"
+   ],
+   "intro": "Una maestranza es el taller donde se reparan y mantienen locomotoras y carros. En Baquedano, la estación y la maestranza nacieron juntas.",
+   "sections": [
+    {
+     "t": "Un taller en medio del desierto",
+     "b": "Desde 1889 se proyectaba una estación con maestranza en el empalme de la línea hacia Bolivia con la línea longitudinal. La construcción comenzó en 1910 y convirtió a Baquedano en un punto estratégico del norte: aquí se revisaban máquinas que debían cruzar cientos de kilómetros de desierto."
+    },
+    {
+     "t": "Propietarios",
+     "b": "Según Thomson, el Ferrocarril de Antofagasta a Bolivia vendió sus instalaciones de Baquedano a la Empresa de los Ferrocarriles del Estado en 1960. Desde 1990 la red norte fue operada por Ferronor, privatizada a fines de esa década. Parte del antiguo taller está incluida en la declaratoria de Monumento Histórico de 1983."
+    }
+   ],
+   "curiosities": [],
+   "timeline": [
+    {
+     "d": "1889",
+     "t": "Estudio de gobierno recomienda una estación-maestranza."
+    },
+    {
+     "d": "1910",
+     "t": "Comienza su construcción."
+    },
+    {
+     "d": "1960",
+     "t": "El FCAB vende sus instalaciones de Baquedano a EFE."
+    },
+    {
+     "d": "1990",
+     "t": "Comienza a operar Ferronor."
+    }
+   ],
+   "visit": {}
+  },
+  "torre-de-agua": {
+   "name": "Torre de Agua",
+   "alt": [],
+   "intro": "Las locomotoras a vapor necesitaban grandes cantidades de agua. Las torres o estanques elevados permitían cargarla rápidamente en los ténderes.",
+   "sections": [],
+   "curiosities": [],
+   "visit": {}
+  },
+  "coches-vagones": {
+   "name": "Coches y vagones de interés patrimonial",
+   "alt": [
+    "Carros salitreros"
+   ],
+   "intro": "Junto a las locomotoras se conservan coches de pasajeros y carros de carga que muestran cómo se viajaba y cómo se transportaba el salitre.",
+   "sections": [
+    {
+     "t": "Lo que registran las fuentes",
+     "b": "El estudio de Thomson menciona varios coches de pasajeros y otros vehículos ferroviarios, entre ellos dos carros salitreros, incluidos en la declaratoria de 1983. Una fuente colaborativa más reciente menciona numerosos coches de pasajeros y coches dormitorio. El inventario detallado de cada coche, con su número y origen, está pendiente de verificación."
+    },
+    {
+     "t": "Inventario del Museo Virtual Ferroviario",
+     "b": "Junto a las locomotoras se conservan carros calicheros y salitreros, un coche salón, un coche dormitorio, un coche de correos y vagones bodega traídos desde distintos lugares de Chile. Cerca de la tornamesa hay un ténder que, por su numeración, correspondería a la locomotora 3557 «Presidente Ríos», la primera construida en la Maestranza Central de San Bernardo."
+    }
+   ],
+   "curiosities": [],
+   "visit": {}
+  },
+  "otros-elementos-ferroviarios": {
+   "name": "Otros edificios y elementos del conjunto ferroviario",
+   "alt": [
+    "Sala de fuerza",
+    "Campamentos ferroviarios"
+   ],
+   "intro": "El conjunto ferroviario incluye más que locomotoras: la sala de fuerza, parte del taller y los campamentos donde vivían los trabajadores.",
+   "sections": [
+    {
+     "t": "Sala de fuerza y taller",
+     "b": "La sala de fuerza suministraba energía al recinto. Thomson sugiere que pudo ser construida por el Ferrocarril de Antofagasta a Bolivia y la incluye entre los bienes de la declaratoria de 1983, junto con parte del taller."
+    },
+    {
+     "t": "Campamentos ferroviarios",
+     "b": "La guía turística municipal menciona los campamentos ferroviarios entre los atractivos de Baquedano. Allí vivieron las familias de maquinistas, fogoneros y mecánicos. Su historia detallada espera testimonios locales y fuentes de archivo."
+    }
+   ],
+   "curiosities": [],
+   "visit": {}
+  },
+  "locomotora-3511": {
+   "name": "Locomotora N.º 3511",
+   "alt": [
+    "La 3511"
+   ],
+   "intro": "La 3511 es la locomotora que aparece en el logotipo de Historias de la Pampa. Es una máquina a vapor Baldwin tipo W que, según las fuentes, llevó a una delegación presidencial y todavía hacía excursiones por el desierto en 1990.",
+   "sections": [
+    {
+     "t": "Una locomotora con historia",
+     "b": "Según Ian Thomson, a comienzos de la década de 1950 la 3511 arrastró un tren que transportaba a la comitiva del presidente argentino Juan Domingo Perón durante su visita. En septiembre de 1990 fue fotografiada en Baquedano esperando partir con una excursión por el desierto de Atacama."
+    },
+    {
+     "t": "De la vía al monumento",
+     "b": "En 1996 la 3511 fue declarada inoperativa. En septiembre de 1999, Ferronor anunció que sería reparada. No encontramos fuentes posteriores que confirmen si esa reparación se concretó, ni su estado de conservación actual; ambos datos quedan pendientes de verificación."
+    },
+    {
+     "t": "Trasandino y visita de Perón",
+     "b": "El Museo Virtual Ferroviario indica que la 3511 sirvió en el Ferrocarril Trasandino por Los Andes y fue utilizada durante una visita oficial de Juan Domingo Perón. Perón visitó oficialmente Chile en febrero de 1953; ninguna fuente consultada precisa la fecha exacta del viaje de la 3511. Hoy se encuentra en la cochera del conjunto. El año de fabricación y sus restauraciones siguen pendientes de verificación."
+    }
+   ],
+   "curiosities": [
+    "Es la única locomotora del recinto con registros fotográficos publicados de excursiones turísticas en funcionamiento (1990)."
+   ],
+   "timeline": [
+    {
+     "d": "c. 1950–1953",
+     "t": "Traslada a la comitiva del presidente Perón (Thomson)."
+    },
+    {
+     "d": "1983",
+     "t": "Incluida en la declaratoria de Monumento Histórico."
+    },
+    {
+     "d": "09-1990",
+     "t": "Fotografiada operando una excursión en el desierto."
+    },
+    {
+     "d": "1996",
+     "t": "Declarada inoperativa."
+    },
+    {
+     "d": "09-1999",
+     "t": "Ferronor anuncia su reparación."
+    }
+   ],
+   "visit": {}
+  },
+  "locomotora-3501": {
+   "name": "Locomotora N.º 3501",
+   "alt": [],
+   "intro": "La 3501 es una de las cuatro locomotoras Baldwin tipo W conservadas en la casa de máquinas de Baquedano.",
+   "sections": [],
+   "curiosities": [],
+   "visit": {}
+  },
+  "locomotora-3518": {
+   "name": "Locomotora N.º 3518",
+   "alt": [],
+   "intro": "La 3518 es otra de las locomotoras Baldwin tipo W de la antigua Red Norte que quedaron en Baquedano.",
+   "sections": [
+    {
+     "t": "Antecedentes por verificar",
+     "b": "Se ha señalado que en 1954 fue destinada al Ferrocarril de Arica a La Paz y luego arrendada a su sección boliviana. No encontramos una fuente que lo confirme, por lo que este dato se mantiene pendiente."
+    }
+   ],
+   "curiosities": [],
+   "visit": {}
+  },
+  "locomotora-3525": {
+   "name": "Locomotora N.º 3525",
+   "alt": [],
+   "intro": "La 3525 es una Baldwin tipo W «Mikado». Fotografías publicadas la muestran dentro de la ex casa de máquinas en 2012 y 2013.",
+   "sections": [
+    {
+     "t": "Servicio en la Red Norte",
+     "b": "Según el Museo Virtual Ferroviario, la 3525 trabajó durante muchos años entre La Calera y Pueblo Hundido (hoy Diego de Almagro). Hacia 1957, las Mikado tipo W extendieron su radio hasta Pintados e Iquique. Fue dada de baja por el Decreto 5/13 del 19 de julio de 1978 y declarada Monumento Histórico por el D.S. N.º 1639 de 1983."
+    }
+   ],
+   "curiosities": [],
+   "visit": {}
+  },
+  "locomotora-3573": {
+   "name": "Locomotora N.º 3573",
+   "alt": [],
+   "intro": "La 3573 fue construida por la firma alemana Borsig con los mismos planos que las Baldwin tipo W.",
+   "sections": [
+    {
+     "t": "Del Ferrocarril de Arica a La Paz",
+     "b": "Según Thomson, la 3573 fue construida originalmente para el Ferrocarril de Arica a La Paz. Llegó luego a la red norte y forma parte del conjunto protegido de Baquedano. Su año de fabricación está pendiente de verificación."
+    }
+   ],
+   "curiosities": [],
+   "visit": {}
+  },
+  "locomotora-3223": {
+   "name": "Locomotora N.º 3223",
+   "alt": [],
+   "intro": "La 3223 es la única locomotora del conjunto que perteneció a la flota original de la empresa que construyó la línea longitudinal.",
+   "sections": [
+    {
+     "t": "Una Henschel tipo Q",
+     "b": "Según Thomson, la 3223 fue fabricada por la empresa alemana Henschel. Es del tipo Q, con disposición de ruedas 2-6-0, y es la única sobreviviente en Baquedano de la flota del Chilean Northern Railway, la compañía británica que construyó el tramo longitudinal entre Pueblo Hundido y Pintados."
+    },
+    {
+     "t": "Identificación por confirmar",
+     "b": "Existe una discrepancia en la identificación de esta máquina en la documentación de protección patrimonial. Los datos técnicos (Henschel, tipo Q, 2-6-0) provienen de Thomson y deben confirmarse antes de considerarse definitivos."
+    }
+   ],
+   "curiosities": [],
+   "visit": {}
+  },
+  "locomotora-3530": {
+   "name": "Locomotora N.º 3530 (desaparecida)",
+   "alt": [],
+   "intro": "La 3530 estuvo en Baquedano y fue incluida en el decreto de 1983, pero fue desguazada. Su ficha recuerda que el patrimonio también se pierde.",
+   "sections": [
+    {
+     "t": "Una ausencia documentada",
+     "b": "Thomson señala que la 3530 estaba amparada por el decreto de Monumento Histórico, pero que fue desmantelada para chatarra. No hay documentación concluyente sobre si se conservan algunas de sus piezas, ni datos técnicos verificados. Se presenta como patrimonio de consulta virtual."
+    }
+   ],
+   "curiosities": [],
+   "visit": {}
+  },
+  "chacabuco": {
+   "name": "Oficina Salitrera Chacabuco",
+   "alt": [
+    "Ex Oficina Chacabuco",
+    "Campo de prisioneros políticos de Chacabuco"
+   ],
+   "intro": "Chacabuco fue una de las últimas grandes oficinas salitreras construidas en Chile. Inaugurada en 1924, cerró pocos años después y, en 1973, fue convertida en campo de prisioneros políticos. Hoy es Monumento Histórico y sitio de memoria.",
+   "sections": [
+    {
+     "t": "Origen y construcción",
+     "b": "Chacabuco se construyó entre 1922 y 1924 en terrenos de la antigua Oficina Lastenia. Sus propietarios fueron la Anglo Nitrate Company y, después, la Anglo Lautaro Nitrate Company. Según Thomson, fue la última y la más grande de las oficinas que usaron el sistema Shanks, con una producción cercana a 150 mil toneladas métricas de salitre al año. Las estimaciones de su fuerza de trabajo varían entre 1.500 y más de 3.000 personas."
+    },
+    {
+     "t": "La vida en la oficina",
+     "b": "Como otras oficinas, Chacabuco era un pueblo completo: con viviendas para trabajadores y sus familias y espacios comunitarios. Las fuentes mencionan un teatro, cuyo edificio aún se conserva, además de biblioteca, piscina y espacios deportivos. Las fichas individuales de cada edificio se incorporarán cuando contemos con antecedentes suficientes."
+    },
+    {
+     "t": "El cierre",
+     "b": "La crisis económica de los años treinta y el declive del sistema Shanks paralizaron la oficina. Las fuentes no coinciden en la fecha: Thomson y otros autores indican que se detuvo en 1938; prensa regional y otras fuentes señalan 1940 como cierre definitivo. A partir de las décadas siguientes comenzó su desmantelamiento. En 1968 la adquirió Soquimich, y el 26 de julio de 1971 el Decreto Supremo N.º 1749 la declaró Monumento Histórico."
+    },
+    {
+     "t": "Campo de prisioneros y memoria",
+     "b": "Tras el golpe de Estado de 1973, el 10 de noviembre de ese año Chacabuco fue abierto como campo de prisioneros políticos, con detenidos traídos desde distintos lugares del país. Fue uno de los recintos de detención más grandes de Chile. Las cifras varían: un decreto de 2018 habla de unos 1.300 prisioneros y otras fuentes de hasta 1.800. El campo funcionó hasta 1975, aunque algunas fuentes indican fines de 1974. Hoy el lugar es reconocido como Monumento Histórico y Sitio de Memoria, y las agrupaciones de ex prisioneros recuerdan que no es solo un atractivo turístico."
+    },
+    {
+     "t": "Conservación y presente",
+     "b": "Según Thomson, los militares abandonaron el sitio en 1979 y fue entregado al Ministerio de Bienes Nacionales. En 1990 comenzó una restauración con aportes de Alemania, y en 1992 se abrió a visitas. En 2018, un nuevo decreto modificó su declaratoria a solicitud de la Corporación Memoria Campo de Prisioneros Políticos de Chacabuco. En su centenario, en 2024, se lanzó un recorrido virtual en 3D."
+    },
+    {
+     "t": "Protección",
+     "b": "Además del D.S. N.º 1749 de 1971, el D.S. N.º 536 de 1989 incorporó sus tortas de ripio y el D.S. N.º 9 de 2018 modificó su denominación y límites como «Oficina Salitrera y Campo de Prisioneros Chacabuco»."
+    }
+   ],
+   "curiosities": [
+    "Chacabuco se ubica a un costado de la Ruta 5, cerca del cruce hacia Calama.",
+    "Fue construida con un costo cercano a un millón de libras esterlinas, según Álbum del Desierto."
+   ],
+   "timeline": [
+    {
+     "d": "1922",
+     "t": "Comienza la construcción en terrenos de la ex Oficina Lastenia."
+    },
+    {
+     "d": "1924",
+     "t": "Inauguración."
+    },
+    {
+     "d": "1938 / 1940",
+     "t": "Paralización (las fuentes difieren en el año)."
+    },
+    {
+     "d": "1968",
+     "t": "Adquirida por Soquimich."
+    },
+    {
+     "d": "26-07-1971",
+     "t": "D.S. N.º 1749: Monumento Histórico."
+    },
+    {
+     "d": "10-11-1973",
+     "t": "Abre como campo de prisioneros políticos."
+    },
+    {
+     "d": "1974 / 1975",
+     "t": "Cierre del campo (las fuentes difieren)."
+    },
+    {
+     "d": "1979",
+     "t": "Entregada al Ministerio de Bienes Nacionales."
+    },
+    {
+     "d": "1990–1992",
+     "t": "Restauración y apertura a visitas."
+    },
+    {
+     "d": "2018",
+     "t": "Decreto N.º 9 modifica su declaratoria."
+    },
+    {
+     "d": "2024",
+     "t": "Centenario y recorrido virtual 3D."
+    }
+   ],
+   "visit": {
+    "access": "Sitio patrimonial y de memoria. Las condiciones de visita, horarios y valores vigentes deben confirmarse antes de viajar con la Corporación a cargo o con la oficina de turismo municipal. Recorre solo las áreas habilitadas: hay muros y techos inestables.",
+    "how": "Junto a la Ruta 5, cerca del cruce hacia Calama (Ruta 25).",
+    "duration": "Variable según el recorrido habilitado.",
+    "difficulty": "Terreno de tierra y ripio, con desniveles."
+   },
+   "safety": [
+    "Es un sitio de memoria: compórtate con respeto.",
+    "No subas a muros ni techumbres.",
+    "Lleva agua, protección solar y calzado cerrado."
+   ]
+  },
+  "lastenia-salinas": {
+   "name": "Oficina Salitrera Lastenia Salinas",
+   "alt": [
+    "Oficina Lastenia"
+   ],
+   "intro": "Lastenia es la oficina en cuyos terrenos se levantó Chacabuco. En 2018 fue declarada Monumento Histórico.",
+   "sections": [
+    {
+     "t": "Antecedentes",
+     "b": "La Compañía Salitrera Lastenia controló varias oficinas del Cantón Central, como Aconcagua, Filomena, Araucana y Ausonia. Chacabuco se construyó en los terrenos de la ex Oficina Lastenia. El Decreto N.º 9, de enero de 2018, declaró Monumento Histórico a la Oficina Salitrera Lastenia Salinas, ubicada en la comuna de Sierra Gorda, y fijó los límites del monumento."
+    },
+    {
+     "t": "La Salinas y la destilación solar",
+     "b": "Según el decreto de 2018, la oficina se llamó originalmente «La Salinas» y en ella se construyó en 1872 la primera planta de destilación solar para obtener agua potable de que se tenga noticia. La antigua oficina, la Compañía Salitrera Lastenia y la posterior construcción de Chacabuco son tres realidades distintas. La ubicación precisa de sus vestigios respecto de Chacabuco debe verificarse en terreno."
+    }
+   ],
+   "curiosities": [],
+   "visit": {}
+  },
+  "francisco-puelma": {
+   "name": "Oficina Salitrera Francisco Puelma",
+   "alt": [
+    "Oficina Puelma"
+   ],
+   "intro": "Esta oficina lleva el nombre de Francisco Puelma, uno de los pioneros que impulsaron la búsqueda de salitre al sur del río Loa.",
+   "sections": [
+    {
+     "t": "Un nombre pionero",
+     "b": "Según el historiador Sergio González, el explorador José Antonio Moreno creyó que había salitre al sur del río Loa, lo que motivó a industriales como Francisco Puelma y José Santos Ossa a iniciar su búsqueda. Años después surgieron dos oficinas con sus nombres en el Cantón Central. La guía municipal incluye a la Oficina Puelma entre los sitios de la comuna."
+    },
+    {
+     "t": "Protección",
+     "b": "Sus ruinas fueron declaradas Monumento Histórico por el D.S. N.º 281 del 23 de mayo de 1989, según el estudio de patrimonio del Plan Regulador Comunal. Antes se llamó Carmen Alto, comenzó a producir en 1907 con el sistema Shanks y se ubica a unos 300 metros de la estación Carmen Alto (km 122 del ferrocarril de Antofagasta a Bolivia). Su estado es de franco deterioro."
+    }
+   ],
+   "curiosities": [],
+   "visit": {}
+  },
+  "jose-santos-ossa": {
+   "name": "Oficina Salitrera José Santos Ossa",
+   "alt": [
+    "Oficina Ossa"
+   ],
+   "intro": "Su nombre recuerda a José Santos Ossa, explorador e industrial vinculado a los inicios del salitre en el actual territorio de Antofagasta.",
+   "sections": [
+    {
+     "t": "Antecedentes",
+     "b": "La oficina figura en los listados del Cantón Central. Según documentos de la Universidad de Antofagasta, fue una de las pocas oficinas de la zona que no paralizaron sus faenas durante la crisis de 1921. Su ubicación exacta dentro de los límites comunales y su estado actual están pendientes de verificación."
+    },
+    {
+     "t": "Funcionamiento",
+     "b": "El estudio de patrimonio municipal indica que funcionó entre 1910 y 1926, con campamento en damero y hileras de viviendas separadas del área industrial, a 132 km al noreste de Antofagasta."
+    }
+   ],
+   "curiosities": [],
+   "visit": {}
+  },
+  "anibal-pinto": {
+   "name": "Oficina Salitrera Aníbal Pinto",
+   "alt": [],
+   "intro": "Oficina del Cantón Central mencionada en listados históricos."
+  },
+  "arturo-prat": {
+   "name": "Oficina Salitrera Arturo Prat",
+   "alt": [],
+   "intro": "Oficina del Cantón Central asociada en las fuentes a la Compañía de Salitres de Antofagasta."
+  },
+  "lina": {
+   "name": "Oficina Salitrera Lina",
+   "alt": [],
+   "intro": "La guía turística municipal la incluye entre los sitios de la comuna.",
+   "sections": [
+    {
+     "t": "Antecedentes",
+     "b": "Fuentes sobre la inmigración croata indican que Jorge (Juraj) Sabioncello Kevešić, de Nerežišća (isla de Brač), construyó la oficina en 1918 y fue su propietario. Fotografías de 1918 registran a su personal. Fue abandonada hacia 1930. El estudio de patrimonio municipal la ubica cerca del área de Spence, a unos 14 km al sur de Sierra Gorda, con acceso difícil y en mejor estado que otras oficinas."
+    }
+   ]
+  },
+  "aconcagua": {
+   "name": "Oficina Salitrera Aconcagua",
+   "alt": [],
+   "intro": "Perteneció a la Compañía Salitrera Lastenia, según estudios del Cantón Bolivia."
+  },
+  "filomena": {
+   "name": "Oficina Salitrera Santa Filomena",
+   "alt": [
+    "Filomena"
+   ],
+   "intro": "Perteneció a la Compañía Salitrera Lastenia y fue estudiada junto a Ausonia por su vida cotidiana."
+  },
+  "ausonia": {
+   "name": "Oficina Salitrera Ausonia",
+   "alt": [],
+   "intro": "Perteneció a la Compañía Salitrera Lastenia y fue estudiada junto a Filomena por su vida cotidiana."
+  },
+  "araucana": {
+   "name": "Oficina Salitrera Concepción o Araucana",
+   "alt": [
+    "Araucana",
+    "Concepción"
+   ],
+   "intro": "La Araucana perteneció a la Compañía Salitrera Lastenia. La equivalencia con el nombre «Concepción» está pendiente de verificación.",
+   "sections": [
+    {
+     "t": "¿Concepción y Araucana son la misma oficina?",
+     "b": "Las coordenadas de referencia de ambas oficinas son distintas: Concepción aparece junto a la antigua estación Chela, y Araucana más al sur. Fuentes sobre la inmigración croata mencionan una «oficina Concepción de corta duración». Por ahora, todo indica que se trata de establecimientos distintos; se requiere verificación."
+    }
+   ]
+  },
+  "anita": {
+   "name": "Oficina Salitrera Anita",
+   "alt": [],
+   "intro": "Mencionada en tablas secundarias del Cantón Central.",
+   "sections": [
+    {
+     "t": "Por verificar",
+     "b": "Existen dos oficinas llamadas Anita en los registros geográficos (una en Tarapacá y otra en Antofagasta). Su vínculo con la Compañía Salitrera El Loa no pudo confirmarse."
+    }
+   ]
+  },
+  "blanco-encalada": {
+   "name": "Oficina Salitrera Blanco Encalada",
+   "alt": [],
+   "intro": "Mencionada en listados secundarios del Cantón Central."
+  },
+  "edwards": {
+   "name": "Oficina Salitrera Edwards",
+   "alt": [],
+   "intro": "Mencionada en listados secundarios del Cantón Central.",
+   "sections": [
+    {
+     "t": "Por verificar",
+     "b": "No encontramos fuentes que confirmen que la oficina Edwards sea la misma que «Agustín Edwards» o que «Salar del Carmen», la primera explotación salitrera de Antofagasta (1869)."
+    }
+   ]
+  },
+  "chela": {
+   "name": "Oficina Salitrera Chela",
+   "alt": [],
+   "intro": "El nombre Chela corresponde a una antigua estación ferroviaria, al Pique Chela y a una oficina citada en inventarios turísticos. No encontramos documentación de una «Oficina Chela»; junto a la ex estación Chela existió la oficina Concepción."
+  },
+  "sargento-aldea": {
+   "name": "Oficina Salitrera Sargento Aldea",
+   "alt": [],
+   "intro": "Figura en el listado preliminar del proyecto."
+  },
+  "pampa-union": {
+   "name": "Pampa Unión",
+   "alt": [
+    "Pueblo de Pampa Unión"
+   ],
+   "intro": "Pampa Unión no fue una oficina salitrera, sino un pueblo libre que creció junto a una estación del ferrocarril para dar servicios, comercio y diversión a los trabajadores de las oficinas cercanas.",
+   "sections": [
+    {
+     "t": "Un hospital y una estación",
+     "b": "Pampa Unión se fundó en 1911 por iniciativa del médico chileno Lautaro Ponce Arellano, quien obtuvo una concesión para levantar un hospital: el Sanatorio Pampa Blanca, que funcionó entre 1911 y 1930. Atendía a trabajadores heridos o enfermos que, de otro modo, debían viajar más de cien kilómetros hasta Antofagasta. El nombre del pueblo proviene de la estación Pampa Unión del Ferrocarril de Antofagasta a Bolivia, junto a la cual creció."
+    },
+    {
+     "t": "Comercio y vida cotidiana",
+     "b": "Pampa Unión tenía dos calles longitudinales y seis transversales, paralelas a la vía férrea. Había imprenta, registro civil, teléfonos, almacenes, cantinas y prostíbulos, pero no iglesia. Los trabajadores vivían en conventillos de adobe con piso de tierra y techos de calamina. Su población habitual rondaba las dos mil personas, pero en los momentos de mayor actividad su población flotante llegaba a entre diez y quince mil. Vivían allí chilenos, bolivianos, peruanos, croatas y chinos, entre otros."
+    },
+    {
+     "t": "Epidemias y orden",
+     "b": "En 1913 las epidemias de peste bubónica y fiebre amarilla causaron muchas muertes, especialmente de niños. Cerca del pueblo se encuentra el llamado Cementerio de los Apestados, asociado a esos brotes. En 1921 se instaló un retén de Carabineros."
+    },
+    {
+     "t": "Decadencia y ruinas",
+     "b": "La crisis de 1929 y el salitre sintético redujeron la demanda del salitre chileno. Pampa Unión se despobló en la década de 1930 y, hacia 1940, estaba casi vacía. En 1954 fue desmantelado por orden de la Gobernación de Antofagasta. Hoy quedan ruinas de edificios, el trazado de sus calles y un cementerio con cerca de seiscientas tumbas, muchas de ellas infantiles y varias profanadas. Fue declarado Monumento Histórico por el D.S. N.º 716 del 17 de octubre de 1990, y sus límites se fijaron en 2008."
+    }
+   ],
+   "curiosities": [
+    "Investigaciones arqueológicas recientes han estudiado la historia de sus comercios, incluidos los espacios de trabajo sexual, para comprender la vida social de la pampa.",
+    "No circulaba dinero: se usaban fichas obtenidas por el trabajo en las oficinas."
+   ],
+   "timeline": [
+    {
+     "d": "1911",
+     "t": "Fundación y apertura del Sanatorio Pampa Blanca."
+    },
+    {
+     "d": "1913",
+     "t": "Epidemias de peste bubónica y fiebre amarilla."
+    },
+    {
+     "d": "1921",
+     "t": "Se instala un retén de Carabineros."
+    },
+    {
+     "d": "1930",
+     "t": "Cierra el sanatorio."
+    },
+    {
+     "d": "c. 1940",
+     "t": "El pueblo queda casi despoblado."
+    },
+    {
+     "d": "1954",
+     "t": "Desmantelamiento por orden de la Gobernación."
+    },
+    {
+     "d": "17-10-1990",
+     "t": "D.S. N.º 716: Monumento Histórico."
+    }
+   ],
+   "visit": {
+    "access": "Ruinas a la vista desde la Ruta 25. No contamos con información verificada sobre administración, cercos ni horarios. Visita con precaución, sin ingresar a estructuras y respetando el cementerio.",
+    "how": "En el Salar del Carmen, a un costado de la Ruta 25, aproximadamente a 30 km al suroeste de Sierra Gorda.",
+    "difficulty": "Terreno irregular de tierra y escombros."
+   },
+   "safety": [
+    "Muros de adobe inestables: no te acerques a sus bases.",
+    "El cementerio es un lugar de memoria: no intervengas tumbas.",
+    "No extraigas objetos: todo forma parte del sitio protegido."
+   ]
+  },
+  "cementerio-apestados": {
+   "name": "Cementerio de los Apestados",
+   "alt": [],
+   "intro": "Cerca de Pampa Unión se encuentra un cementerio asociado a las epidemias que golpearon los poblados salitreros a comienzos del siglo XX.",
+   "sections": [
+    {
+     "t": "Memoria de las epidemias",
+     "b": "Fuentes divulgativas lo relacionan con las epidemias que afectaron a Pampa Unión hacia 1913, y testimonios recogidos en Caracoles mencionan otras epidemias en la pampa, como la viruela de 1905. Sin embargo, no hemos encontrado documentación primaria que precise qué enfermedad o acontecimiento dio origen a este cementerio. Se ubicaría a unos cinco kilómetros al este de Pampa Unión. La guía municipal lo incluye entre los sitios de la comuna. Pedimos visitarlo con respeto y sin intervenir las sepulturas."
+    }
+   ],
+   "curiosities": [],
+   "visit": {
+    "access": "Sitio de memoria. Condiciones de acceso no verificadas."
+   }
+  },
+  "pique-chela": {
+   "name": "Pique Chela",
+   "alt": [
+    "Balneario Pique Chela",
+    "Casona Vergara"
+   ],
+   "intro": "En medio de la pampa, un pozo de agua que abastecía a los trenes se transformó en un balneario con piscina. Hoy es un sitio abandonado y peligroso, que conviene conocer a distancia.",
+   "sections": [
+    {
+     "t": "Agua para los trenes",
+     "b": "El Pique Chela es un recinto rectangular de unos cuatro mil metros cuadrados, construido a fines del siglo XIX. Su elemento principal es un pique o pozo de más de cuarenta metros de profundidad, desde donde se extraía agua subterránea, usada para abastecer a los trenes. Hoy el pozo está seco y constituye un peligro."
+    },
+    {
+     "t": "Un balneario en la pampa",
+     "b": "Según las fuentes colaborativas consultadas, en la década de 1920 el lugar se habilitó como balneario y lugar de descanso. Conserva una piscina metálica de unos doce por seis metros, restos de casetas y una casa-comedor conocida como Casona Vergara. Un grupo de árboles secos permite reconocerlo desde el camino."
+    },
+    {
+     "t": "Abandono",
+     "b": "Entre 1950 y 1980 el ferrocarril dejó de usar el agua del pique, en medio de una crisis minera, y el recinto fue quedando abandonado. En 2025, un informe del Ministerio de Obras Públicas registró obras de acceso y cercos en el sector Pique Chela, como parte de la concesión vial Rutas del Loa."
+    },
+    {
+     "t": "¿Pique Chela y Oficina Chela?",
+     "b": "Comparten nombre, pero en esta versión no encontramos fuentes que verifiquen una relación histórica directa entre el Pique Chela y la Oficina Salitrera Chela. Por eso las presentamos como fichas separadas."
+    },
+    {
+     "t": "Relación con la oficina Concepción",
+     "b": "El estudio de patrimonio municipal menciona la ex estación Chela junto a la ex oficina Concepción, que cuenta con un pozo de agua. Las coordenadas de referencia de Concepción coinciden aproximadamente con el sector del Pique Chela. La relación entre ambos debe verificarse; no confundir con una «Oficina Chela», que no está documentada."
+    }
+   ],
+   "curiosities": [
+    "Se encuentra a unos 12 km de la localidad de Sierra Gorda, junto a la ruta 25."
+   ],
+   "visit": {
+    "access": "No se promueve el ingreso. El pique de más de 40 m es un peligro grave. Obsérvalo solo desde el exterior.",
+    "how": "Referencia general: cerca de la ruta 25, al oeste de Sierra Gorda."
+   },
+   "safety": [
+    "Nunca te acerques al borde del pique.",
+    "No ingreses a la piscina ni a las construcciones.",
+    "Respeta los cercos instalados."
+   ]
+  },
+  "sierra-gorda": {
+   "name": "Sierra Gorda",
+   "alt": [
+    "Pueblo de Sierra Gorda"
+   ],
+   "intro": "Sierra Gorda es el pueblo que da nombre a la comuna. Nació como un caserío minero en la ruta de las carretas y hoy es conocido por su festival y su vínculo con la minería.",
+   "sections": [
+    {
+     "t": "Un nombre de Domeyko",
+     "b": "Diversas fuentes atribuyen el nombre de Sierra Gorda al científico Ignacio Domeyko, quien habría descrito así una extensión de montañas bajas y consecutivas en este sector del desierto. La fecha exacta y el documento original de esa descripción están pendientes de verificación."
+    },
+    {
+     "t": "Caserío minero y ferroviario",
+     "b": "Según la enciclopedia colaborativa, el pueblo surgió como un caserío minero, paso casi obligado de las carretas que transitaban hacia los minerales del interior, como Caracoles. Su historia se vincula también al ferrocarril y a las oficinas salitreras del Cantón Central."
+    },
+    {
+     "t": "Identidad y presente",
+     "b": "Sierra Gorda realiza cada verano el Festival del Desierto, que convoca a miles de personas. Su escuela lleva el nombre de «Caracoles», recordando el antiguo mineral de plata. Según el Censo 2024, la comuna tiene 1.472 habitantes y una superficie cercana a 12.886 kilómetros cuadrados. La guía municipal indica que hay alojamiento en el pueblo."
+    },
+    {
+     "t": "Ferrocarril, estación y comuna",
+     "b": "Según la Municipalidad, el pueblo se formó hacia 1872, el ferrocarril llegó en 1885 y en 1889 comenzó la estación. El estudio de patrimonio describe la estación como un volumen de estilo neoclásico inglés, íntegramente de pino oregón, en estado regular y sin uso. Caracoles fue llamado «la California del Sur» y Sierra Gorda «Ciudad del Aire». La comuna se creó en 1980 y la Municipalidad el 1 de junio de 1981."
+    }
+   ],
+   "curiosities": [
+    "Los bomberos de Sierra Gorda realizan cada año una romería al cementerio de Caracoles."
+   ],
+   "timeline": [
+    {
+     "d": "1870",
+     "t": "Descubrimiento de la plata de Caracoles, al este del actual pueblo."
+    },
+    {
+     "d": "c. 1872",
+     "t": "Se forma el caserío."
+    },
+    {
+     "d": "1885",
+     "t": "Llega el ferrocarril."
+    },
+    {
+     "d": "1889",
+     "t": "Construcción de la estación."
+    },
+    {
+     "d": "1980",
+     "t": "Creación de la comuna."
+    },
+    {
+     "d": "2008",
+     "t": "La comuna es escenario del rodaje de una película de James Bond."
+    },
+    {
+     "d": "2019",
+     "t": "Romería de bomberos y vecinos a Caracoles."
+    },
+    {
+     "d": "2024",
+     "t": "Censo: 1.472 habitantes en la comuna."
+    }
+   ],
+   "visit": {
+    "access": "Localidad habitada de libre circulación.",
+    "contact": "Oficina de turismo municipal: +56 9 8811 1006 / +56 9 6138 9556."
+   },
+   "services": {
+    "nearby": "Alojamiento en el pueblo, según la guía turística municipal. Otros servicios por verificar."
+   }
+  },
+  "caracoles": {
+   "name": "Ex Mineral de Caracoles",
+   "alt": [
+    "Mineral de plata de Caracoles",
+    "Placilla"
+   ],
+   "intro": "En marzo de 1870, en territorio entonces boliviano, un grupo de cateadores encontró plata en la sierra de Caracoles. La noticia desató una fiebre minera que transformó la historia de Antofagasta.",
+   "sections": [
+    {
+     "t": "El descubrimiento",
+     "b": "La expedición del cateador José Díaz Gana salió desde Antofagasta en marzo de 1870. Según el estudio arqueológico de García-Albarido, Lorca y Rivera, el grupo llegó a la sierra de Caracoles el 23 de marzo y, al día siguiente, encontró plata nativa en la quebrada La Deseada. El origen del nombre «Caracoles» no está explicado en las fuentes consultadas."
+    },
+    {
+     "t": "La fiebre de la plata",
+     "b": "En pocos años, las chozas iniciales se convirtieron en poblados. La autoridad boliviana llamó «asiento principal» al Primer Caracoles, y hacia 1872 el mineral ya tenía varios sectores. Las viviendas pasaron de carpas a recintos de pirca y, luego, a casas de madera y calamina. Capitales chilenos invirtieron fuertemente en el mineral, cuya plata salía por la costa."
+    },
+    {
+     "t": "Entre Bolivia y Chile",
+     "b": "Caracoles es clave para entender la historia compartida de Chile y Bolivia. Desde mediados de la década de 1870 su producción cayó por la tecnología precaria y la distancia a los puertos. Tras la Guerra del Pacífico, Chile creó la provincia de Antofagasta y Caracoles fue cabecera de departamento."
+    },
+    {
+     "t": "Nuevas vidas y abandono",
+     "b": "En la década de 1930, un instituto de fomento minero levantó una planta industrial, y en los años cincuenta la CORFO volvió a ocupar el sitio. Hoy Caracoles es un sitio arqueológico con restos de viviendas, fundiciones, basurales y tres cementerios. En la década de 1990, el principal cementerio fue gravemente saqueado."
+    },
+    {
+     "t": "Población y vida cotidiana",
+     "b": "Según el libro patrimonial de 2022, el mineral tenía unas 1.000 personas en 1871, el doble en 1872 y unas 5.000 en 1874, repartidas en las placillas Norte (capital administrativa boliviana) e Isla, con iglesia, subprefectura, correo, cárcel, cuartel, bomberos, teatros, hoteles y cementerios. Hacia 1880 predominaban los pirquineros. Fases posteriores: planta del Instituto de Fomento Minero (1936–1955), Universidad Técnica del Estado (1970) y Flomax (1976–1989)."
+    }
+   ],
+   "curiosities": [
+    "José Díaz Gana usó parte de su fortuna para encargar un palacio de estilo morisco en Santiago.",
+    "A mediados de la década de 1870 un gran incendio afectó al poblado; sus bomberos son recordados en un mausoleo."
+   ],
+   "timeline": [
+    {
+     "d": "23–24-03-1870",
+     "t": "Descubrimiento de plata nativa en la quebrada La Deseada."
+    },
+    {
+     "d": "1872",
+     "t": "El mineral ya cuenta con varios sectores."
+    },
+    {
+     "d": "1874 / 1876",
+     "t": "Gran incendio en el poblado."
+    },
+    {
+     "d": "1879–1883",
+     "t": "Guerra del Pacífico; luego Caracoles es cabecera departamental chilena."
+    },
+    {
+     "d": "1892",
+     "t": "Reorganización como subdelegación."
+    },
+    {
+     "d": "Década de 1930",
+     "t": "Planta industrial de fomento minero."
+    },
+    {
+     "d": "Década de 1950",
+     "t": "Reocupación por la CORFO."
+    },
+    {
+     "d": "Década de 1990",
+     "t": "Saqueo del Cementerio Caracoles 1."
+    }
+   ],
+   "visit": {
+    "access": "No se promueven visitas autónomas. Sitio arqueológico sensible, en un sector de caminos difíciles y cercano a faenas mineras. Conócelo de forma virtual.",
+    "how": "Referencia general: sector cordillerano al este de Sierra Gorda."
+   },
+   "safety": [
+    "Caminos borrados por lluvias y sismos.",
+    "Presencia de faenas y propiedad minera.",
+    "Sitio arqueológico protegido: no extraigas ni muevas nada."
+   ]
+  },
+  "mausoleo-caracoles": {
+   "name": "Mausoleo de los Bomberos de Caracoles",
+   "alt": [
+    "Mausoleo del ex Mineral de Caracoles",
+    "Cementerio N.º 1 de Bomberos de Caracoles"
+   ],
+   "intro": "En el antiguo cementerio de Caracoles se conserva un mausoleo dedicado a los bomberos del mineral, vinculado al gran incendio de mediados de la década de 1870. Es el monumento que aparece en el logotipo de Historias de la Pampa.",
+   "sections": [
+    {
+     "t": "El gran incendio",
+     "b": "En la madrugada del 2 de agosto de 1876, un gran incendio afectó al poblado de Caracoles. Las casas, en su mayoría frágiles, permitieron que el fuego avanzara rápido, y la acción de las compañías de bomberos del mineral evitó una tragedia mayor. Las fuentes no coinciden sobre las víctimas: el historiador Ricardo Rabanal señala registros de tres o cuatro muertes, sin precisar si eran civiles o bomberos, y otras fuentes mencionan bomberos bolivianos fallecidos."
+    },
+    {
+     "t": "El mausoleo",
+     "b": "El estudio arqueológico de García-Albarido, Lorca y Rivera describe el mausoleo como una estructura semisubterránea de madera, revestida con calamina lisa y acanalada y con terminaciones decorativas de madera, a unos 22 metros al noroeste del acceso del cementerio principal. Su fecha de construcción no está documentada en las fuentes consultadas, y no se conoce con certeza cuántas personas están sepultadas allí."
+    },
+    {
+     "t": "Saqueo, cuidado y memoria",
+     "b": "El cementerio fue saqueado en la década de 1990. En septiembre de 1999, bomberos de Antofagasta encontraron el mausoleo abierto: reordenaron los restos, cerraron los ataúdes y lo sellaron. Desde entonces, los bomberos y vecinos de Sierra Gorda realizan romerías. En años recientes se presentó a la comunidad un anteproyecto de restauración del muro perimetral, del pórtico y del mausoleo."
+    },
+    {
+     "t": "¿1874 o 1876?",
+     "b": "El libro patrimonial de 2022 sitúa el gran incendio en 1874, con bomberos bolivianos fallecidos; otra fuente lo fecha el 2 de agosto de 1876. Mantenemos ambas fechas hasta contar con documentación primaria."
+    },
+    {
+     "t": "Arquitectura",
+     "b": "El mismo libro describe una estructura de pino oregón con vigas dobles, revestida con planchas de zinc clavadas y molduras de madera en las esquinas, coronada por una torre de madera tallada con espacio para una campana. La entrada está al sur y la escalera interior es frágil. Los bomberos instalaron paneles de cholguán para proteger las tumbas."
+    }
+   ],
+   "curiosities": [
+    "La forma del mausoleo en el logotipo es una representación artística. Las descripciones arqueológicas consultadas mencionan una estructura semisubterránea de madera y calamina; conviene contrastar ambas con fotografías actuales."
+   ],
+   "timeline": [
+    {
+     "d": "1874 / 1876",
+     "t": "Gran incendio de Caracoles."
+    },
+    {
+     "d": "Década de 1990",
+     "t": "Saqueo del cementerio."
+    },
+    {
+     "d": "09-1999",
+     "t": "Bomberos de Antofagasta sellan el mausoleo."
+    },
+    {
+     "d": "2019",
+     "t": "Romería de bomberos y vecinos de Sierra Gorda."
+    }
+   ],
+   "visit": {
+    "access": "Sitio funerario y arqueológico de acceso difícil. No se promueven visitas autónomas; participa en actividades comunitarias organizadas si se realizan."
+   },
+   "safety": [
+    "Respeta el cementerio y el mausoleo: no ingreses ni toques restos.",
+    "No extraigas objetos: el saqueo destruyó parte de esta historia."
+   ]
+  },
+  "carro-medio-cajon": {
+   "name": "Carro medio cajón",
+   "alt": [
+    "Carro C5Bt-18"
+   ],
+   "intro": "Carro de carga abierto de paredes bajas, con baranda metálica y bogies de plancha, conservado en el conjunto de Baquedano.",
+   "sections": [
+    {
+     "t": "Ficha",
+     "b": "Según el Museo Virtual Ferroviario, es un carro C5Bt-18 con baranda metálica, bogies de plancha y topes con diseño de rombos. Su tara es de 11.540 kg y una marca en un bogie sugiere una revisión en 1974. Está protegido por el D.S. N.º 1639 de 1983."
+    }
+   ],
+   "curiosities": [],
+   "visit": {}
+  }
+ },
+ "routes": {
+  "ruta-ferroviaria": {
+   "name": "Ruta del patrimonio ferroviario de Estación Baquedano",
+   "desc": "Un recorrido a pie por la estación, la maestranza, la casa de máquinas, la tornamesa y el material rodante del conjunto ferroviario.",
+   "time": "1 a 2 horas (estimación, sujeta a las condiciones de acceso del recinto)",
+   "safety": "Confirma previamente las condiciones de ingreso. No subas a locomotoras ni coches. Las vías pueden estar activas: cruza solo por lugares habilitados."
+  },
+  "ruta-locomotoras": {
+   "name": "Ruta de las locomotoras históricas",
+   "desc": "Conoce una a una las máquinas a vapor del conjunto de Baquedano, comenzando por la 3511, protagonista del logotipo.",
+   "time": "Aprox. 45 minutos (estimación)",
+   "safety": "No subas a las locomotoras: tienen bordes metálicos, piezas sueltas y superficies muy calientes al sol."
+  },
+  "ruta-salitrera": {
+   "name": "Ruta del patrimonio salitrero",
+   "desc": "Un recorrido en vehículo por el antiguo Cantón Central: Chacabuco, la huella de Lastenia, el pueblo de Pampa Unión y las oficinas pioneras.",
+   "time": "Medio día o un día completo (estimación)",
+   "safety": "Viaja con agua, combustible y alguien que conozca tu itinerario. Las oficinas sin condiciones de acceso verificadas se conocen de forma virtual."
+  },
+  "ruta-chacabuco": {
+   "name": "Ruta histórica de Chacabuco",
+   "desc": "Un recorrido sugerido dentro de Chacabuco, siempre por las áreas habilitadas: teatro, plaza, pulpería, viviendas, sector industrial y espacios de memoria. La ubicación de cada elemento debe confirmarse en terreno.",
+   "time": "1,5 a 2 horas (estimación)",
+   "safety": "Sigue las indicaciones del personal a cargo. No ingreses a construcciones inestables.",
+   "stops": {
+    "teatro": "Teatro",
+    "plaza": "Plaza",
+    "pulperia": "Pulpería",
+    "viviendas": "Viviendas obreras",
+    "industrial": "Sector industrial (observación desde áreas seguras)",
+    "memoria": "Espacios de memoria"
+   }
+  },
+  "ruta-minera": {
+   "name": "Ruta del patrimonio minero",
+   "desc": "Una experiencia virtual por Sierra Gorda, el Pique Chela, el antiguo Mineral de Caracoles y el mausoleo de sus bomberos. Estos lugares no se promueven para visitas físicas por seguridad y protección del patrimonio.",
+   "time": "30 a 40 minutos de escucha",
+   "safety": "Experiencia virtual: no intentes recorrer este itinerario por tu cuenta."
+  },
+  "ruta-identidad": {
+   "name": "Ruta de la identidad pampina",
+   "desc": "De Baquedano a Sierra Gorda, pasando por Pampa Unión y su cementerio, hasta Chacabuco: pueblos, memoria y vida cotidiana del desierto.",
+   "time": "Un día completo (estimación)",
+   "safety": "Distancias largas y sin servicios entre localidades. Carga combustible y lleva agua extra."
+  }
+ }
+}

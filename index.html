@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es-CL" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Historias de la Pampa · Audioguía patrimonial</title>
+  <meta name="description" content="Audioguía patrimonial gratuita y multilingüe de la comuna de Sierra Gorda: Estación Baquedano, locomotoras históricas, oficinas salitreras, Pampa Unión y el ex Mineral de Caracoles.">
+  <meta name="theme-color" content="#5e1a24">
+  <meta name="color-scheme" content="light dark">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/icon-180.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Historias de la Pampa">
+  <meta property="og:title" content="Historias de la Pampa · Audioguía patrimonial">
+  <meta property="og:description" content="Escucha el pasado, descubre el territorio.">
+  <meta property="og:image" content="assets/logos/historias-de-la-pampa-1200.webp">
+  <link rel="preload" href="fonts/source-sans-3-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Saltar al contenido</a>
+
+  <header class="header">
+    <a class="brand" href="#/" aria-label="Historias de la Pampa – Inicio">
+      <img src="assets/logos/historias-de-la-pampa-640.webp" alt="" width="73" height="52">
+      <span class="sr-only">Historias de la Pampa</span>
+    </a>
+    <div class="spacer"></div>
+    <a class="iconbtn" href="#/buscar" data-i18n-aria="search.label" aria-label="Buscar"><svg class="icon" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a>
+    <button class="langbtn" id="langBtn" aria-haspopup="dialog" aria-label="Idioma / Language">ES</button>
+    <button class="iconbtn" id="menuBtn" aria-haspopup="dialog" aria-controls="drawer" data-i18n-aria="nav.menu" aria-label="Menú"><svg class="icon" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </header>
+
+  <div class="layout">
+    <nav class="sidebar" aria-label="Navegación principal"><ul class="navlist" id="sideNav"></ul><div class="credit" id="sideCredit"></div></nav>
+    <main id="main" tabindex="-1" aria-live="polite"></main>
+  </div>
+
+  <nav class="bottomnav" id="bottomNav" aria-label="Navegación inferior"></nav>
+
+  <div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+    <div class="scrim" data-close></div>
+    <div class="panel">
+      <div style="display:flex;align-items:center;justify-content:space-between"><h2 id="drawerTitle" style="margin:0" data-i18n="nav.menu">Menú</h2><button class="iconbtn" data-close data-i18n-aria="nav.close" aria-label="Cerrar"><svg class="icon" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+      <ul class="navlist" id="drawerNav"></ul>
+    </div>
+  </div>
+
+  <div class="drawer" id="langDialog" role="dialog" aria-modal="true" aria-label="Idioma / Language">
+    <div class="scrim" data-close></div>
+    <div class="panel"><div id="langList" class="welcome-langs"></div></div>
+  </div>
+
+  <section class="player" id="player" aria-label="Reproductor de audioguía">
+    <button class="iconbtn close" id="plClose" aria-label="Cerrar"><svg class="icon" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <div class="row">
+      <div class="art"><img id="plArt" alt=""></div>
+      <div class="ttl"><strong id="plTitle"></strong><small id="plSub"></small></div>
+      <span class="waves" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+    </div>
+    <div class="bar" id="plBar" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Progreso"><span id="plFill"></span></div>
+    <div class="times"><span id="plElapsed">0:00</span><span id="plStatus" aria-live="polite"></span><span id="plTotal">0:00</span></div>
+    <div class="ctrls">
+      <button class="iconbtn" id="plRestart"><svg class="icon" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg></button>
+      <button class="iconbtn" id="plBack"><svg class="icon" viewBox="0 0 24 24"><path d="M11 19 4 12l7-7M20 19l-7-7 7-7"/></svg></button>
+      <button class="iconbtn play" id="plPlay"><svg class="icon" viewBox="0 0 24 24" id="plPlayIcon"><path d="M7 4v16l13-8z" fill="currentColor"/></svg></button>
+      <button class="iconbtn" id="plFwd"><svg class="icon" viewBox="0 0 24 24"><path d="m13 5 7 7-7 7M4 5l7 7-7 7"/></svg></button>
+      <button class="iconbtn" id="plStop"><svg class="icon" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="1" fill="currentColor"/></svg></button>
+      <label class="sr-only" for="plSpeed">Velocidad</label>
+      <select id="plSpeed"><option value="0.75">0,75×</option><option value="1" selected>1×</option><option value="1.25">1,25×</option><option value="1.5">1,5×</option></select>
+      <a class="iconbtn" id="plDownload" hidden download><svg class="icon" viewBox="0 0 24 24"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 21h16"/></svg></a>
+    </div>
+    <div class="msg" id="plMsg"></div>
+  </section>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Imagen ampliada">
+    <button class="iconbtn close" data-close aria-label="Cerrar"><svg class="icon" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <img alt=""><p></p>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div id="welcomeRoot"></div>
+
+  <template id="sceneTpl">
+    <svg viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+      <defs>
+        <linearGradient id="skyG" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#3d1f5c"/><stop offset=".35" stop-color="#8e3a6a"/><stop offset=".62" stop-color="#e0663a"/><stop offset=".85" stop-color="#f6b13e"/><stop offset="1" stop-color="#f8d36a"/>
+        </linearGradient>
+        <radialGradient id="sunG"><stop offset="0" stop-color="#fff3b0"/><stop offset=".5" stop-color="#f8d35a"/><stop offset="1" stop-color="#f8d35a" stop-opacity="0"/></radialGradient>
+      </defs>
+      <rect width="1200" height="700" fill="url(#skyG)"/>
+      <circle class="sunglow" cx="760" cy="410" r="200" fill="url(#sunG)" opacity=".55"/>
+      <circle cx="760" cy="410" r="92" fill="#f9d65e"/>
+      <g fill="#ffd9a8" opacity=".55">
+        <ellipse class="cloud" cx="200" cy="140" rx="130" ry="14"/>
+        <ellipse class="cloud c2" cx="420" cy="220" rx="170" ry="12"/>
+        <ellipse class="cloud c3" cx="80" cy="300" rx="110" ry="10"/>
+      </g>
+      <path d="M0 470 L150 380 L280 430 L420 330 L560 420 L700 360 L850 430 L1000 340 L1200 410 V700 H0Z" fill="#5a2c63"/>
+      <path d="M0 520 L180 450 L360 500 L560 440 L760 495 L980 445 L1200 490 V700 H0Z" fill="#8a4058" opacity=".92"/>
+      <path d="M0 570 Q600 520 1200 575 V700 H0Z" fill="#d89a5c"/>
+      <path d="M0 625 Q600 590 1200 630 V700 H0Z" fill="#b8693a"/>
+      <g stroke="#3b2418" stroke-width="5" opacity=".75"><path d="M0 655 L1200 640"/><path d="M0 675 L1200 662"/></g>
+      <g stroke="#3b2418" stroke-width="4" opacity=".5">
+        <path d="M60 652 v26M160 651 v26M260 650 v26M360 649 v26M460 648 v26M560 647 v26M660 646 v26M760 645 v26M860 644 v26M960 643 v26M1060 642 v26M1160 641 v26"/>
+      </g>
+    </svg>
+  </template>
+
+  <noscript><p style="padding:20px">Historias de la Pampa necesita JavaScript para funcionar.</p></noscript>
+  <script src="vendor/leaflet/leaflet.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>

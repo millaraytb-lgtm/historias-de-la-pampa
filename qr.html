@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Código QR y señalética · Historias de la Pampa</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<style>
+  main { padding-bottom: 60px; }
+  .qrbox { background: #fff; display: inline-block; padding: 12px; border-radius: 12px; border: 1px solid var(--line); }
+  .qrbox svg { width: 260px; height: 260px; display: block; }
+  #poster { width: min(100%, 520px); height: auto; border: 1px solid var(--line); border-radius: 8px; box-shadow: var(--shadow); background: #fff; }
+  .twocol { display: grid; gap: 24px; grid-template-columns: 1fr; }
+  @media (min-width: 900px) { .twocol { grid-template-columns: 1fr 1fr; } }
+  @media print { header, .noprint { display: none !important; } #poster { width: 100%; border: 0; box-shadow: none; } body { background: #fff; } }
+</style>
+</head>
+<body>
+<header class="header"><a class="brand" href="index.html"><img src="assets/logos/historias-de-la-pampa-640.webp" alt="Historias de la Pampa – volver a la aplicación" width="73" height="52"></a><div class="spacer"></div><a class="btn small secondary" style="color:#fff;border-color:rgba(255,255,255,.5)" href="index.html">← Volver</a></header>
+<main id="main">
+  <h1>Código QR único y material de difusión</h1>
+  <p class="lead noprint">Un solo código QR para toda la plataforma. Genéralo <strong>solo cuando tengas la dirección web pública definitiva</strong> (por ejemplo, la de GitHub Pages).</p>
+  <div class="notice noprint">Este generador funciona sin conexión y no envía datos a ningún servidor. No crea códigos con direcciones ficticias: primero debes escribir tu dirección real.</div>
+
+  <div class="field noprint">
+    <label for="url">Dirección web pública de la plataforma</label>
+    <input type="url" id="url" placeholder="https://tu-usuario.github.io/historias-de-la-pampa/" autocomplete="off" inputmode="url">
+    <p id="urlMsg" class="muted" aria-live="polite"></p>
+    <button class="btn" id="gen">Generar código QR</button>
+  </div>
+
+  <div class="twocol" id="out" hidden>
+    <section>
+      <h2>Código QR</h2>
+      <div class="qrbox" id="qrSvgBox" role="img" aria-label="Código QR de Historias de la Pampa"></div>
+      <p class="muted"><small>Corrección de errores nivel M y margen de seguridad (zona blanca) de 4 módulos. Tamaño mínimo de impresión recomendado: 3 × 3 cm para lectura a 30 cm; 10 × 10 cm para letreros leídos a 1 m.</small></p>
+      <div class="actions noprint">
+        <button class="btn" id="dlPng">Descargar PNG (2048 px)</button>
+        <button class="btn secondary" id="dlSvg">Descargar SVG</button>
+      </div>
+    </section>
+    <section>
+      <h2>Señalética turística (A4 vertical)</h2>
+      <canvas id="posterCanvas" width="2480" height="3508" hidden></canvas>
+      <img id="poster" alt="Propuesta de letrero con el logotipo de Historias de la Pampa, el código QR, la frase Escanea y descubre la historia, los cuatro idiomas y el logotipo de Phaxsi Warmi">
+      <div class="actions noprint">
+        <button class="btn" id="dlPoster">Descargar letrero PNG (300 ppp)</button>
+        <button class="btn secondary" onclick="window.print()">Imprimir o guardar PDF</button>
+      </div>
+      <p class="muted noprint"><small>Imprime con alto contraste, sin reflejos (papel o vinilo mate) y sin cubrir la zona blanca alrededor del código. Prueba el código con varios teléfonos antes de instalarlo.</small></p>
+    </section>
+  </div>
+</main>
+<script src="vendor/qrcode/qrcode.js"></script>
+<script>
+(() => {
+  const $ = (s) => document.querySelector(s);
+  const urlIn = $('#url'), msg = $('#urlMsg');
+  // sugerir la dirección actual solo si ya está publicada (https y no local)
+  const here = location.href.replace(/qr\.html.*$/, '');
+  if (location.protocol === 'https:' && !/localhost|127\.0\.0\.1|\.local$/.test(location.hostname)) urlIn.value = here;
+  let current = null;
+
+  function validate(u) {
+    try {
+      const x = new URL(u);
+      if (x.protocol !== 'https:') return 'La dirección debe comenzar con https://';
+      if (/^(localhost|127\.|0\.0\.0\.0)|\.local$/.test(x.hostname)) return 'Esta es una dirección local: usa la dirección pública definitiva.';
+      if (/example\.|tu-usuario|ejemplo/.test(x.hostname + x.pathname)) return 'Reemplaza el ejemplo por tu dirección real.';
+      return '';
+    } catch { return 'Escribe una dirección web completa, por ejemplo https://…'; }
+  }
+  function makeQR(u) { const q = qrcode(0, 'M'); q.addData(u, 'Byte'); q.make(); return q; }
+  function qrSVG(q, size = 1000, quiet = 4) {
+    const n = q.getModuleCount(), total = n + quiet * 2; let d = '';
+    for (let r = 0; r < n; r++) for (let c = 0; c < n; c++) if (q.isDark(r, c)) d += `M${c + quiet} ${r + quiet}h1v1h-1z`;
+    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${total} ${total}" width="${size}" height="${size}" shape-rendering="crispEdges"><rect width="${total}" height="${total}" fill="#ffffff"/><path d="${d}" fill="#000000"/></svg>`;
+  }
+  function drawQR(ctx, q, x, y, size, quiet = 4) {
+    const n = q.getModuleCount(), total = n + quiet * 2, m = size / total;
+    ctx.fillStyle = '#fff'; ctx.fillRect(x, y, size, size); ctx.fillStyle = '#000';
+    for (let r = 0; r < n; r++) for (let c = 0; c < n; c++) if (q.isDark(r, c)) ctx.fillRect(Math.floor(x + (c + quiet) * m), Math.floor(y + (r + quiet) * m), Math.ceil(m), Math.ceil(m));
+  }
+  const load = (src) => new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = src; });
+  function download(href, name) { const a = document.createElement('a'); a.href = href; a.download = name; document.body.appendChild(a); a.click(); a.remove(); }
+
+  async function poster(q, url) {
+    const cv = $('#posterCanvas'), ctx = cv.getContext('2d'), W = cv.width, H = cv.height;
+    await document.fonts.ready;
+    const g = ctx.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#5b2a6e'); g.addColorStop(.32, '#c8462b'); g.addColorStop(.55, '#f2a63a'); g.addColorStop(.56, '#fbf5ea'); g.addColorStop(1, '#f4e8d4');
+    ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+    const logo = await load('assets/logos/originales/Historias_de_la_Pampa__Audiogu_a_Patrimonial.png');
+    const lw = W * 0.62, lh = lw * logo.height / logo.width; ctx.drawImage(logo, (W - lw) / 2, 110, lw, lh);
+    ctx.textAlign = 'center'; ctx.fillStyle = '#5e1a24';
+    ctx.font = '700 150px "Playfair Display", Georgia, serif'; ctx.fillText('Escanea y descubre', W / 2, 110 + lh + 190); ctx.fillText('la historia', W / 2, 110 + lh + 345);
+    const qs = 1000, qy = 110 + lh + 440; ctx.fillStyle = '#fff'; ctx.strokeStyle = '#5e1a24'; ctx.lineWidth = 14;
+    ctx.beginPath(); ctx.roundRect((W - qs) / 2 - 40, qy - 40, qs + 80, qs + 80, 50); ctx.fill(); ctx.stroke();
+    if (q) drawQR(ctx, q, (W - qs) / 2, qy, qs);
+    else { ctx.save(); ctx.setLineDash([40, 30]); ctx.strokeStyle = '#b4502f'; ctx.lineWidth = 10; ctx.strokeRect((W - qs) / 2, qy, qs, qs); ctx.restore(); ctx.fillStyle = '#b4502f'; ctx.font = '600 80px "Source Sans 3", Arial, sans-serif'; ctx.fillText('Aquí irá el código QR', W / 2, qy + qs / 2 - 20); ctx.fillText('con la dirección definitiva', W / 2, qy + qs / 2 + 80); }
+    let y = qy + qs + 190;
+    // audífonos
+    ctx.save(); ctx.translate(W / 2 - 640, y - 95); ctx.strokeStyle = '#5e1a24'; ctx.lineWidth = 16; ctx.lineCap = 'round';
+    ctx.beginPath(); ctx.arc(60, 70, 55, Math.PI, 0); ctx.stroke(); ctx.fillStyle = '#5e1a24'; ctx.fillRect(0, 70, 26, 60); ctx.fillRect(94, 70, 26, 60); ctx.restore();
+    ctx.fillStyle = '#3b2418'; ctx.font = '600 84px "Source Sans 3", Arial, sans-serif'; ctx.fillText('Audioguía en 4 idiomas', W / 2 + 60, y);
+    y += 115; ctx.font = '600 70px "Source Sans 3", "Segoe UI Emoji", "Apple Color Emoji", Arial, sans-serif';
+    ctx.fillText('🇨🇱 Español · 🇬🇧 English · 🇧🇷 Português · 🇫🇷 Français', W / 2, y);
+    y += 135; ctx.fillStyle = '#2f7a3e'; ctx.font = '700 86px "Source Sans 3", Arial, sans-serif'; ctx.fillText('Acceso gratuito · Free access', W / 2, y);
+    y += 100; ctx.fillStyle = '#5c4639'; ctx.font = '400 58px "Source Sans 3", Arial, sans-serif'; ctx.fillText(url, W / 2, y);
+    const pw = await load('assets/logos/originales/Logotipo_negro_PHAXSI_WARMI.png');
+    const ph = 130, pwW = ph * pw.width / pw.height; ctx.globalAlpha = .9; ctx.drawImage(pw, (W - pwW) / 2, H - ph - 140, pwW, ph); ctx.globalAlpha = 1;
+    ctx.fillStyle = '#3b2418'; ctx.font = '400 50px "Source Sans 3", Arial, sans-serif'; ctx.fillText('Una iniciativa de Phaxsi Warmi', W / 2, H - 60);
+    $('#poster').src = cv.toDataURL('image/png');
+  }
+
+  window.__posterPreview = () => poster(null, 'https://…');
+  $('#gen').onclick = async () => {
+    const u = urlIn.value.trim(); const err = validate(u);
+    msg.textContent = err; if (err) { urlIn.focus(); return; }
+    current = { q: makeQR(u), url: u };
+    $('#qrSvgBox').innerHTML = qrSVG(current.q, 260); $('#out').hidden = false;
+    await poster(current.q, u);
+  };
+  $('#dlSvg').onclick = () => { if (!current) return; download(URL.createObjectURL(new Blob([qrSVG(current.q, 1000)], { type: 'image/svg+xml' })), 'qr-historias-de-la-pampa.svg'); };
+  $('#dlPng').onclick = () => { if (!current) return; const c = document.createElement('canvas'); c.width = c.height = 2048; drawQR(c.getContext('2d'), current.q, 0, 0, 2048); download(c.toDataURL('image/png'), 'qr-historias-de-la-pampa.png'); };
+  $('#dlPoster').onclick = () => { if (!current) return; download($('#posterCanvas').toDataURL('image/png'), 'letrero-historias-de-la-pampa-A4.png'); };
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Ilustración conmemorativa de un sitio de memoria"><defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f2257"/><stop offset=".55" stop-color="#b54a4a"/><stop offset="1" stop-color="#e7a15b"/></linearGradient></defs>
+<rect width="800" height="500" fill="url(#s)"/>
+<circle cx="640" cy="250" r="70" fill="#f8d35a" opacity=".95"/>
+<path d="M0 300 L120 230 L210 275 L330 205 L450 270 L560 215 L680 262 L800 230 V500 H0Z" fill="#6d3a6e" opacity=".85"/>
+<path d="M0 340 L160 300 L300 330 L470 290 L640 325 L800 300 V500 H0Z" fill="#8c4a5c" opacity=".7"/>
+<path d="M0 380 Q400 345 800 382 V500 H0Z" fill="#d79a5a"/>
+<path d="M0 430 Q400 405 800 432 V500 H0Z" fill="#b8693a"/><g fill="#2b1a17"><rect x="0" y="392" width="800" height="12"/>
+<g transform="translate(140 392)"><rect x="-4" y="-46" width="8" height="46"/><rect x="-18" y="-36" width="36" height="8"/></g><g transform="translate(220 396)"><rect x="-4" y="-46" width="8" height="46"/><rect x="-18" y="-36" width="36" height="8"/></g><g transform="translate(300 392)"><rect x="-4" y="-46" width="8" height="46"/><rect x="-18" y="-36" width="36" height="8"/></g><g transform="translate(520 394)"><rect x="-4" y="-46" width="8" height="46"/><rect x="-18" y="-36" width="36" height="8"/></g><g transform="translate(610 392)"><rect x="-4" y="-46" width="8" height="46"/><rect x="-18" y="-36" width="36" height="8"/></g><g transform="translate(690 396)"><rect x="-4" y="-46" width="8" height="46"/><rect x="-18" y="-36" width="36" height="8"/></g>
+<path d="M370 392 v-90 l40 -40 l40 40 v90z"/><rect x="398" y="330" width="24" height="62" fill="#e8a65a" opacity=".7"/></g>
+<g fill="#f3e3c3"><path d="M410 236 c-10 14 -2 22 0 26 c2 -4 10 -12 0 -26z"/></g></svg>

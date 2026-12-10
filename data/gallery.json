@@ -1,0 +1,12 @@
+{
+  "items": [
+    { "id": "il-rail", "src": "assets/illustrations/rail.svg", "kind": "illustration", "topic": "registros-locomotoras", "place": "casa-de-maquinas", "author": "Historias de la Pampa – Phaxsi Warmi", "date": "2026", "license": "Ilustración original del proyecto" },
+    { "id": "il-nitrate", "src": "assets/illustrations/nitrate.svg", "kind": "illustration", "topic": "oficinas-salitreras", "place": "chacabuco", "author": "Historias de la Pampa – Phaxsi Warmi", "date": "2026", "license": "Ilustración original del proyecto" },
+    { "id": "il-mine", "src": "assets/illustrations/mine.svg", "kind": "illustration", "topic": "caracoles", "place": "caracoles", "author": "Historias de la Pampa – Phaxsi Warmi", "date": "2026", "license": "Ilustración original del proyecto" },
+    { "id": "il-town", "src": "assets/illustrations/town.svg", "kind": "illustration", "topic": "vida-cotidiana", "place": "sierra-gorda", "author": "Historias de la Pampa – Phaxsi Warmi", "date": "2026", "license": "Ilustración original del proyecto" },
+    { "id": "il-memory", "src": "assets/illustrations/memory.svg", "kind": "illustration", "topic": "arquitectura", "place": "mausoleo-caracoles", "author": "Historias de la Pampa – Phaxsi Warmi", "date": "2026", "license": "Ilustración original del proyecto" },
+    { "id": "il-water", "src": "assets/illustrations/water.svg", "kind": "illustration", "topic": "arquitectura", "place": "pique-chela", "author": "Historias de la Pampa – Phaxsi Warmi", "date": "2026", "license": "Ilustración original del proyecto" },
+    { "id": "cmp-demo", "kind": "compare", "before": "assets/illustrations/nitrate-dia.svg", "after": "assets/illustrations/nitrate.svg", "topic": "oficinas-salitreras", "place": "chacabuco", "author": "Historias de la Pampa – Phaxsi Warmi", "date": "2026", "license": "Ilustración original del proyecto", "demo": true }
+  ],
+  "slots": ["fotografias-antiguas", "fotografias-actuales", "documentos", "mapas-antiguos", "planos-ferroviarios", "registros-locomotoras", "oficinas-salitreras", "vida-cotidiana", "caracoles", "pampa-union", "arquitectura"]
+}

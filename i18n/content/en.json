@@ -1,0 +1,1027 @@
+{
+ "shared": {
+  "tipoW": {
+   "t": "The type W locomotives",
+   "b": "According to Ian Thomson's study published by Chile's National Monuments Council, locomotives 3501, 3511, 3518 and 3525 at Baquedano are Baldwin steam engines from the United States, of type W, with a 2-8-2 wheel arrangement known as the “Mikado”. They belonged to the former Northern Network of the State Railways and ran on metre-gauge track, that is, with rails one metre apart. The same study states that number 3573, built by the German firm Borsig, was made to the same drawings as the Baldwins."
+  }
+ },
+ "places": {
+  "baquedano": {
+   "name": "Estación Baquedano (town)",
+   "alt": [
+    "Baquedano",
+    "Estación Baquedano"
+   ],
+   "intro": "Baquedano was born of the railway. Founded in 1910 as a railway hub of Chile's Far North, this small desert town is today the seat of the Municipality of Sierra Gorda and is home to one of the most evocative railway ensembles in Chile.",
+   "sections": [
+    {
+     "t": "A crossroads of iron",
+     "b": "Baquedano stands where two great lines meet: the Antofagasta to Bolivia Railway, which climbed from the coast towards the high plateau, and the longitudinal network that ran north–south through northern Chile. The line to Bolivia began in Antofagasta in 1873 and reached Salinas in 1879. By 1889 a government study was already pointing to the need for a station with workshops at the point where the two routes met."
+    },
+    {
+     "t": "Founded in 1910",
+     "b": "Construction of the station and workshops began in 1910, the year the Municipality of Sierra Gorda recognises as Baquedano's founding date. Homes for railway workers and their families grew up around the tracks, and the town became one of the main junctions of the north. Its heyday coincided with the nitrate boom; later, silver and copper kept it important."
+    },
+    {
+     "t": "The end of passenger trains",
+     "b": "In 1967 a profitability study recommended ending passenger services between Iquique and Baquedano. Regular service stopped in July 1975, and by 1978 no passenger trains were running. The network was privatised in the 1990s. Steam locomotives stopped working around 1978, and several of them remained in the engine shed, where they are now protected heritage."
+    },
+    {
+     "t": "Baquedano today",
+     "b": "Baquedano is the municipal seat of the Sierra Gorda district. According to the censuses, it had 514 inhabitants in 1992, 825 in 2002 and 858 in 2017. Its economy is now linked to mining in the area. In 2008 the town was a filming location for a James Bond film. The municipal tourist guide highlights the Railway Museum, the station, the engine shed, the railway workers' camps and the first station of the “Longino”."
+    },
+    {
+     "t": "Dates that differ",
+     "b": "The Municipality states that the junction 72 km from Antofagasta was named Estación Baquedano in 1910. The Virtual Railway Museum dates the founding of the town to June 1926. For the last passenger train on the Northern Longitudinal line, one source gives July 1975 and another 13 June 1975. The Sierra Gorda district was created in 1980, with Baquedano as its capital, and the Municipality in 1981."
+    }
+   ],
+   "curiosities": [
+    "According to the Municipality of Sierra Gorda, the name honours General Manuel Baquedano González.",
+    "Baquedano lies where the main line of the Antofagasta to Bolivia Railway crosses the line now operated by Ferronor."
+   ],
+   "timeline": [
+    {
+     "d": "1873",
+     "t": "Construction of the railway inland begins in Antofagasta."
+    },
+    {
+     "d": "1879",
+     "t": "The line reaches Salinas."
+    },
+    {
+     "d": "1889",
+     "t": "A government study confirms the need for a station with workshops at the junction."
+    },
+    {
+     "d": "1910",
+     "t": "Construction of the station and workshops begins; Baquedano is founded."
+    },
+    {
+     "d": "06-1926",
+     "t": "Town founded, according to MUVIFE."
+    },
+    {
+     "d": "1975",
+     "t": "Regular passenger service stops in July."
+    },
+    {
+     "d": "1983",
+     "t": "The engine shed and its locomotives are declared a Historic Monument."
+    },
+    {
+     "d": "2008",
+     "t": "A James Bond film is shot in the town."
+    }
+   ],
+   "visit": {
+    "access": "An inhabited town whose public streets are open to all. The railway sites have their own owners and conditions (see each page).",
+    "how": "Baquedano lies in the Atacama Desert, about 90 km from Antofagasta according to the sources consulted.",
+    "contact": "Municipal tourist office: +56 9 8811 1006 / +56 9 6138 9556. Jaime Guzmán #119, Baquedano (according to the 2026 municipal tourist guide)."
+   }
+  },
+  "estacion-baquedano": {
+   "name": "Baquedano Railway Station building",
+   "alt": [
+    "Estación Baquedano"
+   ],
+   "intro": "The station was the everyday heart of the town: tickets were sold here, travellers were met here and the news of the pampa passed through here.",
+   "sections": [
+    {
+     "t": "The junction station",
+     "b": "The station belongs to the history of the Antofagasta to Bolivia Railway and connects with the Northern Longitudinal network, now operated by Ferronor. Sources describe station buildings with ticket offices as part of the surviving railway ensemble. The municipal tourist guide also mentions “the first Longino station”, the popular name of the northern longitudinal train."
+    },
+    {
+     "t": "Still to be researched",
+     "b": "For this version we found no verifiable sources on the building's exact construction date, its materials or its current condition. This information will be added once it can be checked against railway archives or the National Monuments Council."
+    },
+    {
+     "t": "Current condition",
+     "b": "The heritage study of the municipal zoning plan describes the wooden structures, sheds and station at Baquedano as being in very poor condition and in urgent need of restoration. The Virtual Railway Museum mentions the old station of the Longitudinal Railway and the first workers' camp, with adobe houses."
+    }
+   ],
+   "curiosities": [],
+   "visit": {}
+  },
+  "casa-de-maquinas": {
+   "name": "Baquedano Engine Shed",
+   "alt": [
+    "Baquedano Railway Museum",
+    "Former FCN engine shed"
+   ],
+   "intro": "This great railway hall shelters steam locomotives that crossed the desert for decades. The ensemble has been a Historic Monument since 1983.",
+   "sections": [
+    {
+     "t": "Origins",
+     "b": "The engine shed belongs to Ferronor. Railway historian Ian Thomson attributes it to the British company that built the longitudinal line between Pueblo Hundido, today Diego de Almagro, and Pintados, and estimates that it was built around 1912 or 1913. Thomson notes that the building does not match the style of the Antofagasta to Bolivia Railway and is larger than that company would have needed. The adjoining power house, however, may have been built by the Antofagasta to Bolivia Railway."
+    },
+    {
+     "t": "A monument full of engines",
+     "b": "Supreme Decree No. 1639 of 16 December 1983 declared the ensemble a Historic Monument, at the request of the then mayor Carlos Cantero. Scrapping of rolling stock stopped that year. The declaration covers the engine shed, six steam locomotives, most with their tenders, several coaches, the power house, part of the workshop and other vehicles, including two nitrate wagons."
+    },
+    {
+     "t": "Restorations and neglect",
+     "b": "In 1985 the University of Antofagasta carried out a restoration funded by the municipality. However, according to Thomson, theft and loss of signage followed, and by around 1990 the site had lost its status as a museum. Today the municipal guide once again presents it as the Baquedano Railway Museum. Its current condition and opening hours should be confirmed before travelling."
+    },
+    {
+     "t": "Date of construction",
+     "b": "The Virtual Railway Museum's chronology dates the start of construction of the engine shed to 1913, which matches Thomson's estimate. The preserved locomotives burned bunker oil, so their tenders were adapted."
+    }
+   ],
+   "curiosities": [
+    "Steam locomotives stopped working in this area around 1978.",
+    "A seventh locomotive, number 3530, was also covered by the decree, but it was scrapped."
+   ],
+   "timeline": [
+    {
+     "d": "c. 1912–1913",
+     "t": "Estimated construction of the engine shed (Thomson)."
+    },
+    {
+     "d": "1913",
+     "t": "Construction begins (MUVIFE)."
+    },
+    {
+     "d": "c. 1978",
+     "t": "End of steam traction."
+    },
+    {
+     "d": "16-12-1983",
+     "t": "Supreme Decree No. 1639 declares it a Historic Monument."
+    },
+    {
+     "d": "1985",
+     "t": "Restoration by the University of Antofagasta."
+    },
+    {
+     "d": "c. 1990",
+     "t": "Loses its museum status after theft and deterioration."
+    }
+   ],
+   "visit": {
+    "access": "Site owned by Ferronor and presented by the municipality as a Railway Museum. Entry conditions, opening hours and fees still to be verified: contact the municipal tourist office before going.",
+    "contact": "Municipal tourist office: +56 9 8811 1006 / +56 9 6138 9556."
+   }
+  },
+  "tornamesa": {
+   "name": "Railway turntable",
+   "alt": [
+    "Turntable"
+   ],
+   "intro": "The turntable is a rotating platform used to turn locomotives round and send them to the different tracks of the engine shed.",
+   "sections": [
+    {
+     "t": "How it works",
+     "b": "A steam locomotive works best in one direction. To reverse it or move it onto a repair track, it was stopped on a movable bridge that turned on a central pivot. In this way a single device could send engines to several tracks laid out like a fan."
+    },
+    {
+     "t": "The Baquedano turntable",
+     "b": "In 2000, Ian Thomson reported that the turntable still existed and could probably be made to work again without major problems. A more recent collaborative source describes it as serving sixteen locomotives and being restored. Both statements need to be checked by a technical visit."
+    }
+   ],
+   "curiosities": [],
+   "visit": {}
+  },
+  "maestranza": {
+   "name": "Baquedano Railway Workshops",
+   "alt": [
+    "Station and workshops"
+   ],
+   "intro": "A maestranza is the workshop where locomotives and wagons are repaired and maintained. In Baquedano, the station and the workshops were born together.",
+   "sections": [
+    {
+     "t": "A workshop in the middle of the desert",
+     "b": "As early as 1889 a station with workshops was planned at the junction of the line to Bolivia and the longitudinal line. Construction began in 1910 and turned Baquedano into a strategic point in the north: here engines were inspected before crossing hundreds of kilometres of desert."
+    },
+    {
+     "t": "Owners",
+     "b": "According to Thomson, the Antofagasta to Bolivia Railway sold its Baquedano installations to the State Railways in 1960. From 1990 the northern network was operated by Ferronor, which was privatised at the end of that decade. Part of the old workshop is included in the 1983 Historic Monument declaration."
+    }
+   ],
+   "curiosities": [],
+   "timeline": [
+    {
+     "d": "1889",
+     "t": "Government study recommends a station with workshops."
+    },
+    {
+     "d": "1910",
+     "t": "Construction begins."
+    },
+    {
+     "d": "1960",
+     "t": "The FCAB sells its Baquedano installations to the State Railways."
+    },
+    {
+     "d": "1990",
+     "t": "Ferronor begins operating."
+    }
+   ],
+   "visit": {}
+  },
+  "torre-de-agua": {
+   "name": "Water tower",
+   "alt": [],
+   "intro": "Steam locomotives needed large amounts of water. Water towers or raised tanks allowed tenders to be filled quickly.",
+   "sections": [],
+   "curiosities": [],
+   "visit": {}
+  },
+  "coches-vagones": {
+   "name": "Coaches and wagons of heritage interest",
+   "alt": [
+    "Nitrate wagons"
+   ],
+   "intro": "Alongside the locomotives are passenger coaches and freight wagons that show how people travelled and how nitrate was carried.",
+   "sections": [
+    {
+     "t": "What the sources record",
+     "b": "Thomson's study mentions several passenger coaches and other railway vehicles, including two nitrate wagons, covered by the 1983 declaration. A more recent collaborative source mentions numerous passenger coaches and sleeping cars. A detailed inventory of each vehicle, with its number and origin, is still to be verified."
+    },
+    {
+     "t": "Virtual Railway Museum inventory",
+     "b": "Alongside the locomotives are caliche and nitrate wagons, a saloon car, a sleeping car, a mail car and storage wagons brought from various parts of Chile. Near the turntable is a tender whose number suggests it belonged to locomotive 3557 “Presidente Ríos”, the first built at the Central Workshops of San Bernardo."
+    }
+   ],
+   "curiosities": [],
+   "visit": {}
+  },
+  "otros-elementos-ferroviarios": {
+   "name": "Other buildings and features of the railway ensemble",
+   "alt": [
+    "Power house",
+    "Railway workers' camps"
+   ],
+   "intro": "The railway ensemble is more than locomotives: it includes the power house, part of the workshop and the camps where the workers lived.",
+   "sections": [
+    {
+     "t": "Power house and workshop",
+     "b": "The power house supplied energy to the site. Thomson suggests it may have been built by the Antofagasta to Bolivia Railway and lists it, together with part of the workshop, among the items in the 1983 declaration."
+    },
+    {
+     "t": "Railway workers' camps",
+     "b": "The municipal tourist guide lists the railway camps among Baquedano's attractions. The families of drivers, firemen and mechanics lived there. Their detailed history awaits local testimony and archival sources."
+    }
+   ],
+   "curiosities": [],
+   "visit": {}
+  },
+  "locomotora-3511": {
+   "name": "Locomotive No. 3511",
+   "alt": [
+    "The 3511"
+   ],
+   "intro": "The 3511 is the locomotive shown in the Historias de la Pampa logo. It is a Baldwin type W steam engine which, according to the sources, carried a presidential party and was still running desert excursions in 1990.",
+   "sections": [
+    {
+     "t": "A locomotive with a story",
+     "b": "According to Ian Thomson, in the early 1950s the 3511 hauled a train carrying the party of Argentine president Juan Domingo Perón during his visit. In September 1990 it was photographed at Baquedano waiting to depart on an excursion across the Atacama Desert."
+    },
+    {
+     "t": "From the tracks to the monument",
+     "b": "In 1996 the 3511 was declared out of service. In September 1999, Ferronor announced that it would be repaired. We found no later sources confirming whether that repair took place, nor its current condition; both points remain to be verified."
+    },
+    {
+     "t": "The Transandine and Perón's visit",
+     "b": "The Virtual Railway Museum states that the 3511 served on the Transandine Railway via Los Andes and was used during an official visit by Juan Domingo Perón. Perón made an official visit to Chile in February 1953; none of the sources consulted gives the exact date of the 3511's journey. Today it stands in the ensemble's engine house. Its year of construction and restorations are still to be verified."
+    }
+   ],
+   "curiosities": [
+    "It is the only locomotive on the site with published photographs of it running tourist excursions (1990)."
+   ],
+   "timeline": [
+    {
+     "d": "c. 1950–1953",
+     "t": "Carries President Perón's party (Thomson)."
+    },
+    {
+     "d": "1983",
+     "t": "Included in the Historic Monument declaration."
+    },
+    {
+     "d": "09-1990",
+     "t": "Photographed running an excursion in the desert."
+    },
+    {
+     "d": "1996",
+     "t": "Declared out of service."
+    },
+    {
+     "d": "09-1999",
+     "t": "Ferronor announces its repair."
+    }
+   ],
+   "visit": {}
+  },
+  "locomotora-3501": {
+   "name": "Locomotive No. 3501",
+   "alt": [],
+   "intro": "The 3501 is one of the four Baldwin type W locomotives preserved in the Baquedano engine shed.",
+   "sections": [],
+   "curiosities": [],
+   "visit": {}
+  },
+  "locomotora-3518": {
+   "name": "Locomotive No. 3518",
+   "alt": [],
+   "intro": "The 3518 is another of the former Northern Network's Baldwin type W locomotives that remained at Baquedano.",
+   "sections": [
+    {
+     "t": "Details to be verified",
+     "b": "It has been said that in 1954 it was assigned to the Arica to La Paz Railway and later leased to its Bolivian section. We found no source confirming this, so the information remains pending."
+    }
+   ],
+   "curiosities": [],
+   "visit": {}
+  },
+  "locomotora-3525": {
+   "name": "Locomotive No. 3525",
+   "alt": [],
+   "intro": "The 3525 is a Baldwin type W “Mikado”. Published photographs show it inside the former engine shed in 2012 and 2013.",
+   "sections": [
+    {
+     "t": "Service on the Northern Network",
+     "b": "According to the Virtual Railway Museum, the 3525 worked for many years between La Calera and Pueblo Hundido (now Diego de Almagro). Around 1957 the type W Mikados extended their range to Pintados and Iquique. It was withdrawn by Decree 5/13 of 19 July 1978 and declared a Historic Monument by Supreme Decree No. 1639 of 1983."
+    }
+   ],
+   "curiosities": [],
+   "visit": {}
+  },
+  "locomotora-3573": {
+   "name": "Locomotive No. 3573",
+   "alt": [],
+   "intro": "The 3573 was built by the German firm Borsig to the same drawings as the Baldwin type W engines.",
+   "sections": [
+    {
+     "t": "From the Arica to La Paz Railway",
+     "b": "According to Thomson, the 3573 was originally built for the Arica to La Paz Railway. It later came to the northern network and is part of the protected ensemble at Baquedano. Its year of construction is still to be verified."
+    }
+   ],
+   "curiosities": [],
+   "visit": {}
+  },
+  "locomotora-3223": {
+   "name": "Locomotive No. 3223",
+   "alt": [],
+   "intro": "The 3223 is the only locomotive in the ensemble that belonged to the original fleet of the company that built the longitudinal line.",
+   "sections": [
+    {
+     "t": "A Henschel type Q",
+     "b": "According to Thomson, the 3223 was built by the German company Henschel. It is a type Q with a 2-6-0 wheel arrangement, and it is the only survivor at Baquedano from the fleet of the Chilean Northern Railway, the British company that built the longitudinal section between Pueblo Hundido and Pintados."
+    },
+    {
+     "t": "Identification to be confirmed",
+     "b": "There is a discrepancy in how this engine is identified in the heritage protection documents. The technical data (Henschel, type Q, 2-6-0) come from Thomson and should be confirmed before being considered final."
+    }
+   ],
+   "curiosities": [],
+   "visit": {}
+  },
+  "locomotora-3530": {
+   "name": "Locomotive No. 3530 (lost)",
+   "alt": [],
+   "intro": "The 3530 was at Baquedano and was included in the 1983 decree, but it was scrapped. Its page is a reminder that heritage can also be lost.",
+   "sections": [
+    {
+     "t": "A documented absence",
+     "b": "Thomson notes that the 3530 was protected by the Historic Monument decree, yet it was broken up for scrap. There is no conclusive documentation on whether any of its parts survive, nor verified technical data. It is presented as heritage to be explored virtually."
+    }
+   ],
+   "curiosities": [],
+   "visit": {}
+  },
+  "chacabuco": {
+   "name": "Chacabuco Nitrate Works",
+   "alt": [
+    "Former Chacabuco nitrate works",
+    "Chacabuco political prison camp"
+   ],
+   "intro": "Chacabuco was one of the last great nitrate works built in Chile. Opened in 1924, it closed a few years later and, in 1973, was turned into a camp for political prisoners. Today it is a Historic Monument and a memorial site.",
+   "sections": [
+    {
+     "t": "Origins and construction",
+     "b": "Chacabuco was built between 1922 and 1924 on the land of the former Lastenia works. Its owners were the Anglo Nitrate Company and, later, the Anglo Lautaro Nitrate Company. According to Thomson, it was the last and largest of the works to use the Shanks process, producing around 150,000 metric tonnes of nitrate a year. Estimates of its workforce range from 1,500 to more than 3,000 people."
+    },
+    {
+     "t": "Life at the works",
+     "b": "Like other nitrate works, Chacabuco was a complete town, with housing for workers and their families and community spaces. Sources mention a theatre, whose building still stands, as well as a library, a swimming pool and sports facilities. Individual pages for each building will be added once we have enough records."
+    },
+    {
+     "t": "Closure",
+     "b": "The economic crisis of the 1930s and the decline of the Shanks process brought the works to a halt. Sources disagree on the date: Thomson and other authors say it stopped in 1938; regional press and other sources give 1940 as the final closure. In the following decades it began to be dismantled. In 1968 it was acquired by Soquimich, and on 26 July 1971 Supreme Decree No. 1749 declared it a Historic Monument."
+    },
+    {
+     "t": "Prison camp and memory",
+     "b": "After the 1973 coup, on 10 November that year Chacabuco was opened as a camp for political prisoners, holding detainees brought from various parts of the country. It was one of the largest detention sites in Chile. Figures vary: a 2018 decree mentions about 1,300 prisoners and other sources up to 1,800. The camp operated until 1975, although some sources say the end of 1974. Today the site is recognised as a Historic Monument and a Memorial Site, and former prisoners' associations remind visitors that it is not just a tourist attraction."
+    },
+    {
+     "t": "Conservation and the present",
+     "b": "According to Thomson, the military left the site in 1979 and it was handed over to the Ministry of National Assets. Restoration began in 1990 with funding from Germany, and in 1992 it opened to visitors. In 2018 a new decree amended its declaration at the request of the Chacabuco Political Prison Camp Memorial Corporation. For its centenary in 2024, a 3D virtual tour was launched."
+    },
+    {
+     "t": "Protection",
+     "b": "In addition to Supreme Decree No. 1749 of 1971, Supreme Decree No. 536 of 1989 added its waste heaps (tortas de ripio), and Supreme Decree No. 9 of 2018 changed its name and boundaries to “Oficina Salitrera y Campo de Prisioneros Chacabuco”."
+    }
+   ],
+   "curiosities": [
+    "Chacabuco lies beside Route 5, near the turn-off to Calama.",
+    "It was built at a cost of about one million pounds sterling, according to Álbum del Desierto."
+   ],
+   "timeline": [
+    {
+     "d": "1922",
+     "t": "Construction begins on the land of the former Lastenia works."
+    },
+    {
+     "d": "1924",
+     "t": "Opening."
+    },
+    {
+     "d": "1938 / 1940",
+     "t": "Production stops (sources differ on the year)."
+    },
+    {
+     "d": "1968",
+     "t": "Acquired by Soquimich."
+    },
+    {
+     "d": "26-07-1971",
+     "t": "Supreme Decree No. 1749: Historic Monument."
+    },
+    {
+     "d": "10-11-1973",
+     "t": "Opens as a political prison camp."
+    },
+    {
+     "d": "1974 / 1975",
+     "t": "The camp closes (sources differ)."
+    },
+    {
+     "d": "1979",
+     "t": "Handed over to the Ministry of National Assets."
+    },
+    {
+     "d": "1990–1992",
+     "t": "Restoration and opening to visitors."
+    },
+    {
+     "d": "2018",
+     "t": "Decree No. 9 amends its declaration."
+    },
+    {
+     "d": "2024",
+     "t": "Centenary and 3D virtual tour."
+    }
+   ],
+   "visit": {
+    "access": "Heritage and memorial site. Current visiting conditions, opening hours and fees should be confirmed before travelling with the organisation in charge or the municipal tourist office. Keep to the authorised areas: there are unstable walls and roofs.",
+    "how": "Beside Route 5, near the turn-off to Calama (Route 25).",
+    "duration": "Varies with the authorised route.",
+    "difficulty": "Dirt and gravel ground, with uneven levels."
+   },
+   "safety": [
+    "This is a memorial site: please behave respectfully.",
+    "Do not climb walls or roofs.",
+    "Bring water, sun protection and closed shoes."
+   ]
+  },
+  "lastenia-salinas": {
+   "name": "Lastenia Salinas Nitrate Works",
+   "alt": [
+    "Lastenia works"
+   ],
+   "intro": "Lastenia is the works on whose land Chacabuco was built. It was declared a Historic Monument in 2018.",
+   "sections": [
+    {
+     "t": "Background",
+     "b": "The Lastenia Nitrate Company controlled several works in the Central district, such as Aconcagua, Filomena, Araucana and Ausonia. Chacabuco was built on the land of the former Lastenia works. Decree No. 9 of January 2018 declared the Lastenia Salinas Nitrate Works, in the Sierra Gorda district, a Historic Monument and set the boundaries of the monument."
+    },
+    {
+     "t": "La Salinas and solar distillation",
+     "b": "According to the 2018 decree, the works was originally called “La Salinas”, and in 1872 the first known solar distillation plant for drinking water was built there. The old works, the Lastenia Nitrate Company and the later construction of Chacabuco are three different things. The exact location of its remains in relation to Chacabuco should be checked on site."
+    }
+   ],
+   "curiosities": [],
+   "visit": {}
+  },
+  "francisco-puelma": {
+   "name": "Francisco Puelma Nitrate Works",
+   "alt": [
+    "Puelma works"
+   ],
+   "intro": "These works bear the name of Francisco Puelma, one of the pioneers who drove the search for nitrate south of the Loa River.",
+   "sections": [
+    {
+     "t": "A pioneer's name",
+     "b": "According to historian Sergio González, explorer José Antonio Moreno believed there was nitrate south of the Loa River, which encouraged industrialists such as Francisco Puelma and José Santos Ossa to begin searching for it. Years later, two works bearing their names appeared in the Central district. The municipal guide lists the Puelma works among the sites of the district."
+    },
+    {
+     "t": "Protection",
+     "b": "Its ruins were declared a Historic Monument by Supreme Decree No. 281 of 23 May 1989, according to the heritage study of the municipal zoning plan. It was formerly called Carmen Alto, began producing in 1907 with the Shanks process and lies about 300 metres from Carmen Alto station (km 122 of the Antofagasta to Bolivia Railway). It is badly deteriorated."
+    }
+   ],
+   "curiosities": [],
+   "visit": {}
+  },
+  "jose-santos-ossa": {
+   "name": "José Santos Ossa Nitrate Works",
+   "alt": [
+    "Ossa works"
+   ],
+   "intro": "Its name recalls José Santos Ossa, an explorer and industrialist linked to the beginnings of nitrate mining in what is now Antofagasta.",
+   "sections": [
+    {
+     "t": "Background",
+     "b": "The works appear in lists of the Central district. According to documents from the University of Antofagasta, it was one of the few works in the area that did not stop production during the 1921 crisis. Its exact location within the district's boundaries and its present condition are still to be verified."
+    },
+    {
+     "t": "Operation",
+     "b": "The municipal heritage study states that it operated from 1910 to 1926, with a grid-plan camp and rows of houses separate from the industrial area, 132 km north-east of Antofagasta."
+    }
+   ],
+   "curiosities": [],
+   "visit": {}
+  },
+  "anibal-pinto": {
+   "name": "Aníbal Pinto Nitrate Works",
+   "alt": [],
+   "intro": "Works of the Central district mentioned in historical lists."
+  },
+  "arturo-prat": {
+   "name": "Arturo Prat Nitrate Works",
+   "alt": [],
+   "intro": "Works of the Central district linked in the sources to the Antofagasta Nitrate Company."
+  },
+  "lina": {
+   "name": "Lina Nitrate Works",
+   "alt": [],
+   "intro": "The municipal tourist guide lists it among the sites of the district.",
+   "sections": [
+    {
+     "t": "Background",
+     "b": "Sources on Croatian immigration state that Jorge (Juraj) Sabioncello Kevešić, from Nerežišća on the island of Brač, built the works in 1918 and owned it. Photographs from 1918 show its staff. It was abandoned around 1930. The municipal heritage study places it near the Spence area, about 14 km south of Sierra Gorda, hard to reach and in better condition than other works."
+    }
+   ]
+  },
+  "aconcagua": {
+   "name": "Aconcagua Nitrate Works",
+   "alt": [],
+   "intro": "Belonged to the Lastenia Nitrate Company, according to studies of the Bolivia district."
+  },
+  "filomena": {
+   "name": "Santa Filomena Nitrate Works",
+   "alt": [
+    "Filomena"
+   ],
+   "intro": "Belonged to the Lastenia Nitrate Company and was studied together with Ausonia for its daily life."
+  },
+  "ausonia": {
+   "name": "Ausonia Nitrate Works",
+   "alt": [],
+   "intro": "Belonged to the Lastenia Nitrate Company and was studied together with Filomena for its daily life."
+  },
+  "araucana": {
+   "name": "Concepción or Araucana Nitrate Works",
+   "alt": [
+    "Araucana",
+    "Concepción"
+   ],
+   "intro": "Araucana belonged to the Lastenia Nitrate Company. Whether it is the same as “Concepción” is still to be verified.",
+   "sections": [
+    {
+     "t": "Are Concepción and Araucana the same works?",
+     "b": "The reference coordinates of the two works differ: Concepción appears next to the old Chela station, and Araucana further south. Sources on Croatian immigration mention a “short-lived Concepción works”. For now everything suggests they were different establishments; verification is needed."
+    }
+   ]
+  },
+  "anita": {
+   "name": "Anita Nitrate Works",
+   "alt": [],
+   "intro": "Mentioned in secondary tables of the Central district.",
+   "sections": [
+    {
+     "t": "To be verified",
+     "b": "Geographic records list two works called Anita (one in Tarapacá and one in Antofagasta). Its link with the El Loa Nitrate Company could not be confirmed."
+    }
+   ]
+  },
+  "blanco-encalada": {
+   "name": "Blanco Encalada Nitrate Works",
+   "alt": [],
+   "intro": "Mentioned in secondary lists of the Central district."
+  },
+  "edwards": {
+   "name": "Edwards Nitrate Works",
+   "alt": [],
+   "intro": "Mentioned in secondary lists of the Central district.",
+   "sections": [
+    {
+     "t": "To be verified",
+     "b": "We found no sources confirming that the Edwards works is the same as “Agustín Edwards” or as “Salar del Carmen”, the first nitrate operation in Antofagasta (1869)."
+    }
+   ]
+  },
+  "chela": {
+   "name": "Chela Nitrate Works",
+   "alt": [],
+   "intro": "The name Chela belongs to an old railway station, to Pique Chela and to a works cited in tourist inventories. We found no documentation of a “Chela works”; the Concepción works stood next to the former Chela station."
+  },
+  "sargento-aldea": {
+   "name": "Sargento Aldea Nitrate Works",
+   "alt": [],
+   "intro": "Appears on the project's preliminary list."
+  },
+  "pampa-union": {
+   "name": "Pampa Unión",
+   "alt": [
+    "Town of Pampa Unión"
+   ],
+   "intro": "Pampa Unión was not a nitrate works but a free town that grew up beside a railway station to provide services, trade and entertainment to the workers of the nearby works.",
+   "sections": [
+    {
+     "t": "A hospital and a station",
+     "b": "Pampa Unión was founded in 1911 on the initiative of Chilean doctor Lautaro Ponce Arellano, who obtained a concession to build a hospital: the Pampa Blanca Sanatorium, which operated from 1911 to 1930. It treated injured or sick workers who would otherwise have had to travel more than a hundred kilometres to Antofagasta. The town's name comes from the Pampa Unión station of the Antofagasta to Bolivia Railway, beside which it grew."
+    },
+    {
+     "t": "Trade and daily life",
+     "b": "Pampa Unión had two long streets and six cross streets, parallel to the railway. It had a printing press, a civil registry, telephones, general stores, bars and brothels, but no church. Workers lived in adobe tenements with dirt floors and corrugated-iron roofs. Its usual population was around two thousand, but at the busiest times its floating population reached between ten and fifteen thousand. Chileans, Bolivians, Peruvians, Croatians and Chinese, among others, lived there."
+    },
+    {
+     "t": "Epidemics and order",
+     "b": "In 1913 epidemics of bubonic plague and yellow fever caused many deaths, especially among children. Near the town lies the so-called Cemetery of the Plague Victims, associated with those outbreaks. A police post was set up in 1921."
+    },
+    {
+     "t": "Decline and ruins",
+     "b": "The 1929 crash and synthetic nitrate reduced demand for Chilean nitrate. Pampa Unión lost its population in the 1930s and by 1940 it was almost empty. In 1954 it was dismantled on the orders of the Antofagasta Governor's Office. Today ruins of buildings remain, along with the layout of its streets and a cemetery with about six hundred graves, many of them children's and several desecrated. It was declared a Historic Monument by Supreme Decree No. 716 of 17 October 1990, and its boundaries were set in 2008."
+    }
+   ],
+   "curiosities": [
+    "Recent archaeological research has studied the history of its businesses, including places of sex work, to understand social life in the pampa.",
+    "Money did not circulate: people used tokens earned by working in the nitrate works."
+   ],
+   "timeline": [
+    {
+     "d": "1911",
+     "t": "Founding and opening of the Pampa Blanca Sanatorium."
+    },
+    {
+     "d": "1913",
+     "t": "Epidemics of bubonic plague and yellow fever."
+    },
+    {
+     "d": "1921",
+     "t": "A police post is set up."
+    },
+    {
+     "d": "1930",
+     "t": "The sanatorium closes."
+    },
+    {
+     "d": "c. 1940",
+     "t": "The town is almost deserted."
+    },
+    {
+     "d": "1954",
+     "t": "Dismantled on the Governor's Office's orders."
+    },
+    {
+     "d": "17-10-1990",
+     "t": "Supreme Decree No. 716: Historic Monument."
+    }
+   ],
+   "visit": {
+    "access": "Ruins visible from Route 25. We have no verified information on management, fences or opening hours. Visit with care, without entering structures and respecting the cemetery.",
+    "how": "On the Salar del Carmen, beside Route 25, about 30 km south-west of Sierra Gorda.",
+    "difficulty": "Uneven ground of earth and rubble."
+   },
+   "safety": [
+    "Unstable adobe walls: keep away from their bases.",
+    "The cemetery is a place of memory: do not disturb the graves.",
+    "Do not take objects: everything is part of the protected site."
+   ]
+  },
+  "cementerio-apestados": {
+   "name": "Cemetery of the Plague Victims",
+   "alt": [
+    "Cementerio de los Apestados"
+   ],
+   "intro": "Near Pampa Unión lies a cemetery associated with the epidemics that struck the nitrate settlements in the early twentieth century.",
+   "sections": [
+    {
+     "t": "Memory of the epidemics",
+     "b": "Popular sources link it to the epidemics that struck Pampa Unión around 1913, and testimonies gathered at Caracoles mention other epidemics in the pampa, such as smallpox in 1905. However, we have found no primary documentation specifying which disease or event gave rise to this cemetery. It is said to lie about five kilometres east of Pampa Unión. The municipal guide lists it among the sites of the district. Please visit it respectfully and without disturbing the graves."
+    }
+   ],
+   "curiosities": [],
+   "visit": {
+    "access": "Memorial site. Access conditions not verified."
+   }
+  },
+  "pique-chela": {
+   "name": "Pique Chela",
+   "alt": [
+    "Pique Chela bathing resort",
+    "Casona Vergara"
+   ],
+   "intro": "In the middle of the pampa, a water well that supplied the trains became a resort with a swimming pool. Today it is an abandoned and dangerous site, best appreciated from a distance.",
+   "sections": [
+    {
+     "t": "Water for the trains",
+     "b": "Pique Chela is a rectangular site of about four thousand square metres, built at the end of the nineteenth century. Its main feature is a shaft or well more than forty metres deep, from which groundwater was drawn to supply the trains. Today the well is dry and dangerous."
+    },
+    {
+     "t": "A resort in the pampa",
+     "b": "According to the collaborative sources consulted, in the 1920s the site was turned into a bathing resort and place of rest. It still has a metal swimming pool of about twelve by six metres, the remains of small cabins and a dining house known as the Casona Vergara. A group of dry trees makes it recognisable from the road."
+    },
+    {
+     "t": "Abandonment",
+     "b": "Between 1950 and 1980 the railway stopped using the well's water, amid a mining crisis, and the site was gradually abandoned. In 2025 a report by the Ministry of Public Works recorded access works and fencing in the Pique Chela area, as part of the Rutas del Loa road concession."
+    },
+    {
+     "t": "Pique Chela and the Chela works?",
+     "b": "They share a name, but for this version we found no sources verifying a direct historical relationship between Pique Chela and the Chela Nitrate Works. That is why we present them on separate pages."
+    },
+    {
+     "t": "Link with the Concepción works",
+     "b": "The municipal heritage study mentions the former Chela station next to the former Concepción works, which has a water well. The reference coordinates of Concepción roughly match the Pique Chela area. The relationship between them needs to be verified; do not confuse it with a “Chela works”, which is not documented."
+    }
+   ],
+   "curiosities": [
+    "It lies about 12 km from the town of Sierra Gorda, beside Route 25."
+   ],
+   "visit": {
+    "access": "Entry is not encouraged. The shaft, more than 40 m deep, is a serious hazard. View it only from outside.",
+    "how": "General reference: near Route 25, west of Sierra Gorda."
+   },
+   "safety": [
+    "Never go near the edge of the shaft.",
+    "Do not enter the pool or the buildings.",
+    "Respect the fences."
+   ]
+  },
+  "sierra-gorda": {
+   "name": "Sierra Gorda",
+   "alt": [
+    "Town of Sierra Gorda"
+   ],
+   "intro": "Sierra Gorda is the town that gives its name to the district. It began as a mining hamlet on the wagon route and is known today for its festival and its link with mining.",
+   "sections": [
+    {
+     "t": "A name from Domeyko",
+     "b": "Several sources attribute the name Sierra Gorda to the scientist Ignacio Domeyko, who is said to have described in this way a stretch of low, successive mountains in this part of the desert. The exact date and the original document of that description are still to be verified."
+    },
+    {
+     "t": "Mining and railway hamlet",
+     "b": "According to the collaborative encyclopaedia, the town began as a mining hamlet, an almost obligatory stop for the wagons travelling to the inland mines, such as Caracoles. Its history is also linked to the railway and to the nitrate works of the Central district."
+    },
+    {
+     "t": "Identity and the present",
+     "b": "Every summer Sierra Gorda holds the Festival del Desierto, which draws thousands of people. Its school is named “Caracoles”, after the old silver mine. According to the 2024 census, the district has 1,472 inhabitants and an area of about 12,886 square kilometres. The municipal guide notes that there is accommodation in the town."
+    },
+    {
+     "t": "Railway, station and district",
+     "b": "According to the Municipality, the settlement formed around 1872, the railway arrived in 1885 and the station was begun in 1889. The heritage study describes the station as a single-storey English neoclassical building made entirely of Oregon pine, in fair condition and unused. Caracoles was called “the California of the South” and Sierra Gorda the “City of the Air”. The district was created in 1980 and the Municipality on 1 June 1981."
+    }
+   ],
+   "curiosities": [
+    "Sierra Gorda's firefighters make a pilgrimage to the Caracoles cemetery every year."
+   ],
+   "timeline": [
+    {
+     "d": "1870",
+     "t": "Silver discovered at Caracoles, east of today's town."
+    },
+    {
+     "d": "c. 1872",
+     "t": "The hamlet forms."
+    },
+    {
+     "d": "1885",
+     "t": "The railway arrives."
+    },
+    {
+     "d": "1889",
+     "t": "The station is built."
+    },
+    {
+     "d": "1980",
+     "t": "The district is created."
+    },
+    {
+     "d": "2008",
+     "t": "The district is a filming location for a James Bond film."
+    },
+    {
+     "d": "2019",
+     "t": "Pilgrimage of firefighters and residents to Caracoles."
+    },
+    {
+     "d": "2024",
+     "t": "Census: 1,472 inhabitants in the district."
+    }
+   ],
+   "visit": {
+    "access": "Inhabited town, open to all.",
+    "contact": "Municipal tourist office: +56 9 8811 1006 / +56 9 6138 9556."
+   },
+   "services": {
+    "nearby": "Accommodation in the town, according to the municipal tourist guide. Other services to be verified."
+   }
+  },
+  "caracoles": {
+   "name": "Former Caracoles Mine",
+   "alt": [
+    "Caracoles silver mine",
+    "Placilla"
+   ],
+   "intro": "In March 1870, on what was then Bolivian territory, a group of prospectors found silver in the Caracoles range. The news set off a mining rush that changed the history of Antofagasta.",
+   "sections": [
+    {
+     "t": "The discovery",
+     "b": "Prospector José Díaz Gana's expedition left Antofagasta in March 1870. According to the archaeological study by García-Albarido, Lorca and Rivera, the group reached the Caracoles range on 23 March and, the next day, found native silver in the La Deseada ravine. The origin of the name “Caracoles” is not explained in the sources consulted."
+    },
+    {
+     "t": "Silver fever",
+     "b": "Within a few years the first huts had become villages. The Bolivian authorities called the First Caracoles the “main settlement”, and by 1872 the mine already had several sectors. Homes went from tents to dry-stone enclosures and then to houses of wood and corrugated iron. Chilean capital was invested heavily in the mine, whose silver was shipped out through the coast."
+    },
+    {
+     "t": "Between Bolivia and Chile",
+     "b": "Caracoles is key to understanding the shared history of Chile and Bolivia. From the mid-1870s its output fell because of poor technology and the distance to the ports. After the War of the Pacific, Chile created the province of Antofagasta and Caracoles became the capital of a department."
+    },
+    {
+     "t": "New lives and abandonment",
+     "b": "In the 1930s a mining development institute built an industrial plant, and in the 1950s the CORFO reoccupied the site. Today Caracoles is an archaeological site with remains of houses, smelters, refuse heaps and three cemeteries. In the 1990s the main cemetery was badly looted."
+    },
+    {
+     "t": "Population and daily life",
+     "b": "According to the 2022 heritage book, the mine had about 1,000 people in 1871, twice that in 1872 and about 5,000 in 1874, spread between the Norte settlement (the Bolivian administrative capital) and Isla, with a church, sub-prefecture, post office, jail, barracks, fire brigade, theatres, hotels and cemeteries. By around 1880 small-scale miners predominated. Later phases: the Mining Development Institute plant (1936–1955), the State Technical University (1970) and Flomax (1976–1989)."
+    }
+   ],
+   "curiosities": [
+    "José Díaz Gana used part of his fortune to commission a Moorish-style palace in Santiago.",
+    "In the mid-1870s a large fire struck the settlement; its firefighters are remembered in a mausoleum."
+   ],
+   "timeline": [
+    {
+     "d": "23–24-03-1870",
+     "t": "Native silver discovered in the La Deseada ravine."
+    },
+    {
+     "d": "1872",
+     "t": "The mine already has several sectors."
+    },
+    {
+     "d": "1874 / 1876",
+     "t": "Great fire in the settlement."
+    },
+    {
+     "d": "1879–1883",
+     "t": "War of the Pacific; Caracoles then becomes a Chilean departmental capital."
+    },
+    {
+     "d": "1892",
+     "t": "Reorganised as a subdelegation."
+    },
+    {
+     "d": "1930s",
+     "t": "Industrial plant for mining development."
+    },
+    {
+     "d": "1950s",
+     "t": "Reoccupied by the CORFO."
+    },
+    {
+     "d": "1990s",
+     "t": "Caracoles Cemetery 1 is looted."
+    }
+   ],
+   "visit": {
+    "access": "Independent visits are not encouraged. A sensitive archaeological site in an area of difficult roads close to mining operations. Discover it virtually.",
+    "how": "General reference: upland area east of Sierra Gorda."
+   },
+   "safety": [
+    "Tracks erased by rain and earthquakes.",
+    "Mining operations and mining property in the area.",
+    "Protected archaeological site: do not remove or move anything."
+   ]
+  },
+  "mausoleo-caracoles": {
+   "name": "Mausoleum of the Caracoles Firefighters",
+   "alt": [
+    "Mausoleum of the former Caracoles Mine",
+    "Caracoles Firefighters' Cemetery No. 1"
+   ],
+   "intro": "The old Caracoles cemetery holds a mausoleum dedicated to the mine's firefighters, linked to the great fire of the mid-1870s. It is the monument shown in the Historias de la Pampa logo.",
+   "sections": [
+    {
+     "t": "The great fire",
+     "b": "In the early hours of 2 August 1876, a great fire struck the settlement of Caracoles. The houses, mostly flimsy, let the flames spread quickly, and the action of the mine's fire companies prevented a greater tragedy. Sources disagree about the victims: historian Ricardo Rabanal points to records of three or four deaths, without specifying whether they were civilians or firefighters, while other sources mention Bolivian firefighters who died."
+    },
+    {
+     "t": "The mausoleum",
+     "b": "The archaeological study by García-Albarido, Lorca and Rivera describes the mausoleum as a semi-underground wooden structure, clad in smooth and corrugated iron with decorative wooden details, about 22 metres north-west of the entrance to the main cemetery. Its construction date is not documented in the sources consulted, and it is not known for certain how many people are buried there."
+    },
+    {
+     "t": "Looting, care and memory",
+     "b": "The cemetery was looted in the 1990s. In September 1999, firefighters from Antofagasta found the mausoleum open: they rearranged the remains, closed the coffins and sealed it. Since then, the firefighters and residents of Sierra Gorda have held pilgrimages. In recent years a draft restoration project for the boundary wall, the portico and the mausoleum was presented to the community."
+    },
+    {
+     "t": "1874 or 1876?",
+     "b": "The 2022 heritage book places the great fire in 1874, with Bolivian firefighters among the dead; another source dates it to 2 August 1876. We keep both dates until primary documentation is available."
+    },
+    {
+     "t": "Architecture",
+     "b": "The same book describes a structure of Oregon pine with double beams, clad in nailed zinc sheets with wooden mouldings at the corners, crowned by a carved wooden tower with room for a bell. The entrance faces south and the inner staircase is fragile. Firefighters installed hardboard panels to protect the graves."
+    }
+   ],
+   "curiosities": [
+    "The shape of the mausoleum in the logo is an artistic representation. The archaeological descriptions consulted mention a semi-underground structure of wood and corrugated iron; both should be compared with current photographs."
+   ],
+   "timeline": [
+    {
+     "d": "1874 / 1876",
+     "t": "Great fire of Caracoles."
+    },
+    {
+     "d": "1990s",
+     "t": "The cemetery is looted."
+    },
+    {
+     "d": "09-1999",
+     "t": "Antofagasta firefighters seal the mausoleum."
+    },
+    {
+     "d": "2019",
+     "t": "Pilgrimage of Sierra Gorda's firefighters and residents."
+    }
+   ],
+   "visit": {
+    "access": "Funerary and archaeological site that is hard to reach. Independent visits are not encouraged; take part in organised community activities if they are held."
+   },
+   "safety": [
+    "Respect the cemetery and the mausoleum: do not enter or touch any remains.",
+    "Do not remove objects: looting has already destroyed part of this history."
+   ]
+  },
+  "carro-medio-cajon": {
+   "name": "Medio cajón wagon",
+   "alt": [
+    "C5Bt-18 wagon"
+   ],
+   "intro": "An open freight wagon with low sides, a metal railing and plate bogies, preserved in the Baquedano ensemble.",
+   "sections": [
+    {
+     "t": "Fact sheet",
+     "b": "According to the Virtual Railway Museum, it is a C5Bt-18 wagon with a metal railing, plate bogies and diamond-pattern buffers. Its tare weight is 11,540 kg, and a mark on one bogie suggests an inspection in 1974. It is protected by Supreme Decree No. 1639 of 1983."
+    }
+   ],
+   "curiosities": [],
+   "visit": {}
+  }
+ },
+ "routes": {
+  "ruta-ferroviaria": {
+   "name": "Railway heritage route of Estación Baquedano",
+   "desc": "A walk around the station, the workshops, the engine shed, the turntable and the rolling stock of the railway ensemble.",
+   "time": "1 to 2 hours (estimate, depending on site access conditions)",
+   "safety": "Check entry conditions in advance. Do not climb onto locomotives or coaches. Tracks may be in use: cross only at authorised points."
+  },
+  "ruta-locomotoras": {
+   "name": "Historic locomotives route",
+   "desc": "Meet the steam engines of the Baquedano ensemble one by one, starting with the 3511, star of the logo.",
+   "time": "About 45 minutes (estimate)",
+   "safety": "Do not climb onto the locomotives: they have metal edges, loose parts and surfaces that get very hot in the sun."
+  },
+  "ruta-salitrera": {
+   "name": "Nitrate heritage route",
+   "desc": "A drive through the former Central district: Chacabuco, the traces of Lastenia, the town of Pampa Unión and the pioneering nitrate works.",
+   "time": "Half a day to a full day (estimate)",
+   "safety": "Travel with water, fuel and someone who knows your itinerary. Works without verified access conditions are explored virtually."
+  },
+  "ruta-chacabuco": {
+   "name": "Chacabuco historical route",
+   "desc": "A suggested walk inside Chacabuco, always within authorised areas: theatre, square, company store, housing, industrial area and memorial spaces. The location of each feature should be confirmed on site.",
+   "time": "1.5 to 2 hours (estimate)",
+   "safety": "Follow the instructions of the staff in charge. Do not enter unstable buildings.",
+   "stops": {
+    "teatro": "Theatre",
+    "plaza": "Square",
+    "pulperia": "Company store (pulpería)",
+    "viviendas": "Workers' housing",
+    "industrial": "Industrial area (viewed from safe areas)",
+    "memoria": "Memorial spaces"
+   }
+  },
+  "ruta-minera": {
+   "name": "Mining heritage route",
+   "desc": "A virtual experience through Sierra Gorda, Pique Chela, the former Caracoles Mine and its firefighters' mausoleum. Physical visits to these places are not encouraged for safety reasons and to protect the heritage.",
+   "time": "30 to 40 minutes of listening",
+   "safety": "Virtual experience: do not try to follow this itinerary on your own."
+  },
+  "ruta-identidad": {
+   "name": "Pampa identity route",
+   "desc": "From Baquedano to Sierra Gorda, by way of Pampa Unión and its cemetery, to Chacabuco: towns, memory and daily life in the desert.",
+   "time": "A full day (estimate)",
+   "safety": "Long distances with no services between towns. Fill up with fuel and carry extra water."
+  }
+ }
+}

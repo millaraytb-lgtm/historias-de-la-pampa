@@ -1,0 +1,10 @@
+{
+  "routes": [
+    { "id": "ruta-ferroviaria", "places": ["baquedano", "estacion-baquedano", "maestranza", "casa-de-maquinas", "tornamesa", "coches-vagones", "otros-elementos-ferroviarios"], "mode": "walk", "difficulty": "low", "access": "grey", "virtual": false },
+    { "id": "ruta-locomotoras", "places": ["locomotora-3511", "locomotora-3501", "locomotora-3518", "locomotora-3525", "locomotora-3573", "locomotora-3223", "locomotora-3530"], "mode": "walk", "difficulty": "low", "access": "grey", "virtual": false },
+    { "id": "ruta-salitrera", "places": ["chacabuco", "lastenia-salinas", "pampa-union", "francisco-puelma", "jose-santos-ossa"], "mode": "car", "difficulty": "medium", "access": "yellow", "virtual": false },
+    { "id": "ruta-chacabuco", "places": ["chacabuco"], "mode": "walk", "difficulty": "medium", "access": "yellow", "virtual": false, "stops": ["teatro", "plaza", "pulperia", "viviendas", "industrial", "memoria"] },
+    { "id": "ruta-minera", "places": ["sierra-gorda", "pique-chela", "caracoles", "mausoleo-caracoles"], "mode": "virtual", "difficulty": "high", "access": "red", "virtual": true },
+    { "id": "ruta-identidad", "places": ["baquedano", "sierra-gorda", "pampa-union", "cementerio-apestados", "chacabuco"], "mode": "car", "difficulty": "medium", "access": "yellow", "virtual": false }
+  ]
+}

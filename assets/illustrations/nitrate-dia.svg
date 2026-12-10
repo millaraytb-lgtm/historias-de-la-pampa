@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Ilustración de ruinas de una oficina salitrera"><defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fc3e0"/><stop offset=".55" stop-color="#cfe3ea"/><stop offset="1" stop-color="#f3e1b8"/></linearGradient></defs>
+<rect width="800" height="500" fill="url(#s)"/>
+<circle cx="250" cy="250" r="70" fill="#fff3c4" opacity=".95"/>
+<path d="M0 300 L120 230 L210 275 L330 205 L450 270 L560 215 L680 262 L800 230 V500 H0Z" fill="#6d3a6e" opacity=".85"/>
+<path d="M0 340 L160 300 L300 330 L470 290 L640 325 L800 300 V500 H0Z" fill="#8c4a5c" opacity=".7"/>
+<path d="M0 380 Q400 345 800 382 V500 H0Z" fill="#d79a5a"/>
+<path d="M0 430 Q400 405 800 432 V500 H0Z" fill="#b8693a"/><g fill="#2b1a17">
+<rect x="90" y="300" width="250" height="95"/><path d="M110 395 v-50 a16 16 0 0 1 32 0 v50z" fill="#e8a65a" opacity=".85"/><path d="M160 395 v-50 a16 16 0 0 1 32 0 v50z" fill="#e8a65a" opacity=".85"/><path d="M210 395 v-50 a16 16 0 0 1 32 0 v50z" fill="#e8a65a" opacity=".85"/><path d="M260 395 v-50 a16 16 0 0 1 32 0 v50z" fill="#e8a65a" opacity=".85"/>
+<rect x="380" y="250" width="40" height="145"/><rect x="430" y="210" width="28" height="185"/>
+<path d="M480 395 v-110 h150 v110z"/><path d="M470 285 l85 -45 l85 45z"/>
+<rect x="660" y="330" width="80" height="65"/><rect x="672" y="340" width="14" height="20" fill="#e8a65a" opacity=".8"/><rect x="700" y="340" width="14" height="20" fill="#e8a65a" opacity=".8"/></g>
+<g fill="#7d5a45" opacity=".9"><ellipse cx="60" cy="402" rx="30" ry="9"/><ellipse cx="360" cy="402" rx="22" ry="9"/><ellipse cx="650" cy="402" rx="26" ry="9"/><ellipse cx="760" cy="402" rx="20" ry="9"/></g></svg>

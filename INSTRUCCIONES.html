@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Instrucciones · Historias de la Pampa</title>
+<style>
+  body { font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif; line-height: 1.65; color: #2a1a14; background: #fbf5ea; margin: 0; }
+  header { background: #5e1a24; color: #fbf0de; padding: 24px 20px; }
+  header h1 { margin: 0; font-family: Georgia, serif; }
+  main { max-width: 880px; margin: 0 auto; padding: 20px 20px 80px; }
+  h2 { font-family: Georgia, serif; color: #5e1a24; border-bottom: 2px solid #ead7b5; padding-bottom: 6px; margin-top: 2.2em; }
+  h3 { color: #7a2431; }
+  code, kbd { background: #f1e3cc; padding: 1px 6px; border-radius: 6px; font-size: .95em; }
+  pre { background: #2a1a14; color: #fbf0de; padding: 14px; border-radius: 10px; overflow: auto; }
+  .tip { background: #fff3d6; border-left: 5px solid #f2b632; padding: 10px 14px; border-radius: 8px; }
+  .warn { background: #fbe4e1; border-left: 5px solid #a3241c; padding: 10px 14px; border-radius: 8px; }
+  nav ol { columns: 2; }
+  @media (max-width: 640px) { nav ol { columns: 1; } }
+  li { margin: .3em 0; }
+</style>
+</head>
+<body>
+<header><h1>Historias de la Pampa – Guía paso a paso</h1><p>Para publicar, usar y actualizar la plataforma sin conocimientos de programación.</p></header>
+<main>
+<nav aria-label="Índice"><ol>
+  <li><a href="#v110"><strong>Actualizar a la v1.1.0 (mismo repositorio)</strong></a></li>
+  <li><a href="#abrir">Abrir y probar la plataforma</a></li>
+  <li><a href="#servidor">Probar con un servidor local</a></li>
+  <li><a href="#repo">Crear un repositorio en GitHub</a></li>
+  <li><a href="#subir">Subir los archivos</a></li>
+  <li><a href="#pages">Activar GitHub Pages</a></li>
+  <li><a href="#url">Obtener la dirección pública</a></li>
+  <li><a href="#qr">Generar el código QR definitivo</a></li>
+  <li><a href="#iphone">Instalar en iPhone</a></li>
+  <li><a href="#android">Instalar en Android</a></li>
+  <li><a href="#pc">Instalar en computadores</a></li>
+  <li><a href="#offline">Usar sin internet</a></li>
+  <li><a href="#actualizar">Actualizar contenidos</a></li>
+  <li><a href="#nuevo">Incorporar nuevos lugares</a></li>
+  <li><a href="#fotos">Modificar fotografías</a></li>
+  <li><a href="#corregir">Corregir información histórica</a></li>
+  <li><a href="#acceso">Actualizar acceso y accesibilidad</a></li>
+  <li><a href="#audio">Reemplazar o incorporar audios</a></li>
+</ol></nav>
+
+<h2 id="v110">Actualizar la plataforma ya publicada (sin crear otro repositorio)</h2>
+<p>Tu plataforma ya está en <code>https://millaraytb-lgtm.github.io/historias-de-la-pampa/</code>. Para instalar la versión 1.1.0 manteniendo la misma dirección y el mismo código QR:</p>
+<ol>
+  <li>Descomprime <code>historias-de-la-pampa-v1.1.0.zip</code> en tu computador.</li>
+  <li>Entra a tu repositorio <code>historias-de-la-pampa</code> en GitHub y presiona <strong>Add file → Upload files</strong>.</li>
+  <li>Abre la carpeta descomprimida, selecciona <strong>todo su contenido</strong> (archivos y carpetas, incluido <code>.nojekyll</code>) y arrástralo a la página. GitHub reemplazará los archivos con el mismo nombre y agregará los nuevos (por ejemplo, la carpeta <code>i18n/narration</code>).</li>
+  <li>Escribe un mensaje como «Versión 1.1.0» y presiona <strong>Commit changes</strong>.</li>
+  <li>Espera uno o dos minutos y abre tu dirección pública. En los teléfonos donde la app ya estaba instalada aparecerá el aviso de nueva versión; basta con recargar.</li>
+</ol>
+<p class="tip">No borres ni renombres el repositorio: así la dirección y el código QR impreso siguen funcionando. No es necesario volver a activar GitHub Pages.</p>
+<h3>Guiones de las audioguías</h3>
+<p>Desde la versión 1.1.0, cada audioguía tiene un guion propio en <code>i18n/narration/es.json</code> (y <code>en</code>, <code>pt</code>, <code>fr</code>). Cada lugar es una lista de párrafos. Puedes editar ahí la narración sin tocar la ficha escrita. Las fuentes se muestran solo en la ficha, nunca en el audio.</p>
+<h3>Fotografías por lugar</h3>
+<p>Para agregar fotos reales a una ficha, súbelas a <code>assets/photos/</code> y en <code>data/places.json</code> agrega al lugar: <code>"photos": [ { "src": "assets/photos/mausoleo-2026.webp", "author": "Millaray Torres Barraza", "date": "2026", "origin": "Archivo personal", "license": "Uso autorizado", "alt": "Mausoleo de los bomberos de Caracoles" } ]</code>. La primera foto reemplazará automáticamente a la ilustración.</p>
+
+<h2 id="abrir">1. Abrir y probar la plataforma</h2>
+<p>Descomprime el archivo ZIP. Verás una carpeta llamada <code>historias-de-la-pampa</code>. Dentro está <code>index.html</code>, que es la página principal.</p>
+<div class="warn">Si haces doble clic en <code>index.html</code>, el navegador bloqueará la carga de los contenidos por seguridad (verás un aviso). Esto es normal: la plataforma necesita abrirse desde un servidor. Usa el método del punto 2 o publícala directamente en GitHub Pages (puntos 3 a 6).</div>
+
+<h2 id="servidor">2. Probar con un servidor local</h2>
+<h3>Opción A – Sin instalar nada (Windows, Mac o Linux con Python)</h3>
+<ol>
+  <li>Abre la carpeta <code>historias-de-la-pampa</code>.</li>
+  <li>En <strong>Windows</strong>: haz clic en la barra de direcciones del Explorador, escribe <code>cmd</code> y presiona Enter. En <strong>Mac</strong>: abre la app Terminal, escribe <code>cd </code> (con espacio), arrastra la carpeta a la ventana y presiona Enter.</li>
+  <li>Escribe este comando y presiona Enter:<pre>python -m http.server 8000</pre>(en Mac puede ser <code>python3 -m http.server 8000</code>). Si Windows dice que no conoce Python, instálalo gratis desde la Microsoft Store buscando «Python».</li>
+  <li>Abre el navegador en <code>http://localhost:8000</code>.</li>
+  <li>Para detener el servidor, vuelve a la ventana negra y presiona <kbd>Ctrl</kbd> + <kbd>C</kbd>.</li>
+</ol>
+<h3>Opción B – Visual Studio Code</h3>
+<p>Instala el editor gratuito Visual Studio Code y su extensión «Live Server». Abre la carpeta, haz clic derecho en <code>index.html</code> y elige «Open with Live Server».</p>
+
+<h2 id="repo">3. Crear un repositorio en GitHub</h2>
+<ol>
+  <li>Crea una cuenta gratuita en <a href="https://github.com">github.com</a> (no requiere tarjeta).</li>
+  <li>Arriba a la derecha, toca <strong>+</strong> → <strong>New repository</strong>.</li>
+  <li>En «Repository name» escribe, por ejemplo, <code>historias-de-la-pampa</code>.</li>
+  <li>Marca <strong>Public</strong> (GitHub Pages gratuito requiere repositorio público).</li>
+  <li>Presiona <strong>Create repository</strong>.</li>
+</ol>
+
+<h2 id="subir">4. Subir los archivos</h2>
+<ol>
+  <li>En la página del repositorio nuevo, toca el enlace <strong>uploading an existing file</strong> (o <strong>Add file → Upload files</strong>).</li>
+  <li>Abre la carpeta descomprimida <code>historias-de-la-pampa</code>, selecciona <strong>todo su contenido</strong> (no la carpeta, sino lo que está dentro) y arrástralo a la página de GitHub.</li>
+  <li>Espera a que termine la carga y presiona <strong>Commit changes</strong>.</li>
+</ol>
+<div class="tip">El archivo <code>.nojekyll</code> está oculto en algunos sistemas. En Mac presiona <kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>.</kbd> para ver archivos ocultos; en Windows, en el Explorador elige Vista → Mostrar → Elementos ocultos. Súbelo también: evita que GitHub ignore carpetas.</div>
+<p>Si GitHub rechaza subir muchos archivos a la vez, súbelos por partes (primero los archivos sueltos, luego cada carpeta). La interfaz web conserva la estructura de carpetas si arrastras las carpetas completas.</p>
+
+<h2 id="pages">5. Activar GitHub Pages</h2>
+<ol>
+  <li>En el repositorio, entra a <strong>Settings</strong> (Configuración).</li>
+  <li>En el menú izquierdo elige <strong>Pages</strong>.</li>
+  <li>En «Build and deployment», en <strong>Source</strong> elige <strong>Deploy from a branch</strong>.</li>
+  <li>En <strong>Branch</strong> elige <code>main</code> y la carpeta <code>/ (root)</code>. Presiona <strong>Save</strong>.</li>
+</ol>
+
+<h2 id="url">6. Obtener la dirección web pública</h2>
+<p>Después de uno o dos minutos, recarga la página <strong>Settings → Pages</strong>. Aparecerá un recuadro «Your site is live at…» con una dirección como:</p>
+<pre>https://TU-USUARIO.github.io/historias-de-la-pampa/</pre>
+<p>Ábrela en el celular y en el computador para comprobar que todo funciona.</p>
+
+<h2 id="qr">7. Generar el código QR definitivo</h2>
+<ol>
+  <li>Abre tu plataforma publicada y entra a <strong>Configuración → Código QR y material de difusión</strong> (o directamente <code>…/qr.html</code>).</li>
+  <li>La dirección pública aparecerá escrita automáticamente. Revísala y presiona <strong>Generar código QR</strong>.</li>
+  <li>Descarga el <strong>PNG</strong> (para documentos e imprenta) o el <strong>SVG</strong> (para diseño profesional, se amplía sin perder calidad).</li>
+  <li>Descarga el <strong>letrero A4</strong> o usa <strong>Imprimir o guardar PDF</strong>.</li>
+  <li>Antes de imprimir en grande, prueba el código con al menos tres teléfonos distintos.</li>
+</ol>
+<div class="warn">No cambies el nombre del repositorio después de imprimir el QR: la dirección cambiaría y el código dejaría de funcionar.</div>
+
+<h2 id="iphone">8. Instalar en iPhone o iPad</h2>
+<ol><li>Abre la dirección en <strong>Safari</strong>.</li><li>Toca el botón <strong>Compartir</strong> (cuadrado con flecha).</li><li>Elige <strong>Agregar a pantalla de inicio</strong> y luego <strong>Agregar</strong>.</li></ol>
+
+<h2 id="android">9. Instalar en Android</h2>
+<ol><li>Abre la dirección en <strong>Chrome</strong>.</li><li>Toca el menú <strong>⋮</strong> y elige <strong>Instalar aplicación</strong> o <strong>Agregar a la pantalla principal</strong>.</li><li>También puede aparecer el botón <strong>Instalar aplicación</strong> en Configuración dentro de la plataforma.</li></ol>
+
+<h2 id="pc">10. Instalar en computadores</h2>
+<p>En <strong>Chrome</strong> o <strong>Edge</strong> (Windows, Mac o Linux), abre la dirección y presiona el ícono de instalar que aparece a la derecha de la barra de direcciones (una pantalla con una flecha). En Safari para Mac (versión 17 o superior): menú Archivo → <strong>Añadir al Dock</strong>.</p>
+
+<h2 id="offline">11. Usar sin internet</h2>
+<ol>
+  <li>Con conexión, abre la plataforma al menos una vez.</li>
+  <li>Entra a <strong>Descargas sin conexión</strong>, elige idiomas, categorías, rutas o lugares, y presiona <strong>Descargar selección</strong>.</li>
+  <li>Sin conexión podrás leer fichas, rutas, transcripciones e ilustraciones, y ver un mapa esquemático propio.</li>
+</ol>
+<p><strong>Límites honestos:</strong> el mapa base de OpenStreetMap requiere internet. Las audioguías usan la voz del dispositivo: funcionan sin internet solo si el teléfono tiene voces instaladas localmente (en iPhone: Ajustes → Accesibilidad → Contenido leído → Voces; en Android: Ajustes → Accesibilidad → Texto a voz → instalar datos de voz).</p>
+
+<h2 id="actualizar">12. Actualizar contenidos</h2>
+<p>Toda la información está en archivos de texto (JSON) que puedes editar directamente en GitHub: abre el archivo, presiona el lápiz ✏️, edita y presiona <strong>Commit changes</strong>.</p>
+<ul>
+  <li><code>data/places.json</code>: lista de lugares, categoría, coordenadas, clasificación de acceso y accesibilidad, fuentes.</li>
+  <li><code>i18n/content/es.json</code> (y <code>en</code>, <code>pt</code>, <code>fr</code>): textos de cada lugar en cada idioma.</li>
+  <li><code>i18n/ui/es.json</code> (y otros idiomas): botones, menús y mensajes.</li>
+  <li><code>data/routes.json</code>: rutas patrimoniales.</li>
+  <li><code>data/sources.json</code>: fuentes históricas.</li>
+  <li><code>data/gallery.json</code>: galería.</li>
+</ul>
+<div class="tip">Después de cualquier cambio, abre <code>sw.js</code> y cambia el número de versión de <code>VERSION</code> (por ejemplo <code>hdlp-v1.1.0</code> → <code>hdlp-v1.1.1</code>). Así los teléfonos que ya instalaron la app reciben la actualización.</div>
+<div class="warn">En JSON cada texto va entre comillas dobles, los elementos se separan con comas y no debe quedar una coma antes de <code>}</code> o <code>]</code>. Si algo falla, pega el archivo en <a href="https://jsonlint.com">jsonlint.com</a> para encontrar el error. También puedes pedirme que haga los cambios por ti.</div>
+
+<h2 id="nuevo">13. Incorporar nuevos lugares</h2>
+<ol>
+  <li>En <code>data/places.json</code>, copia un bloque existente parecido (desde <code>{</code> hasta <code>}</code>) y pégalo dentro de la lista <code>"places"</code>.</li>
+  <li>Cambia el <code>"id"</code> por uno nuevo, en minúsculas y con guiones (ejemplo: <code>"oficina-lina"</code>).</li>
+  <li>Ajusta <code>"cat"</code> (ferroviario, salitrero, minero, localidad o memoria), <code>"group"</code>, <code>"access"</code> (green, yellow, red, grey) y <code>"a11y"</code> (verified, partial, none, unverified).</li>
+  <li>En cada archivo <code>i18n/content/*.json</code>, agrega dentro de <code>"places"</code> un bloque con el mismo id: <code>name</code>, <code>intro</code>, <code>sections</code> (título <code>t</code> y texto <code>b</code>), <code>timeline</code>, <code>visit</code>.</li>
+  <li>La audioguía se crea sola a partir de esos textos.</li>
+</ol>
+<p>Lo más simple: pídeme en una nueva conversación «agrega el lugar X a Historias de la Pampa» y adjunta el ZIP actual; te devolveré los archivos actualizados en los cuatro idiomas.</p>
+
+<h2 id="fotos">14. Modificar fotografías</h2>
+<ol>
+  <li>Usa solo fotos propias, de dominio público o con permiso escrito. Optimízalas a formato WebP o JPG de unos 1600 px de ancho (por ejemplo con <a href="https://squoosh.app">squoosh.app</a>, gratuito).</li>
+  <li>Súbelas a <code>assets/photos/</code> con un nombre simple, por ejemplo <code>chacabuco-teatro-2026.webp</code>.</li>
+  <li>En <code>data/places.json</code>, agrega al lugar: <code>"photo": "assets/photos/chacabuco-teatro-2026.webp"</code>. Esa foto reemplazará a la ilustración.</li>
+  <li>Para la galería, agrega una entrada en <code>data/gallery.json</code> con autor, fecha, procedencia y licencia. Para el comparador antes/después usa <code>"kind": "compare"</code> con <code>"before"</code> y <code>"after"</code>.</li>
+</ol>
+
+<h2 id="corregir">15. Corregir información histórica</h2>
+<p>Edita el texto en <code>i18n/content/es.json</code> y en los otros tres idiomas. Si agregas un dato nuevo, registra su fuente en <code>data/sources.json</code> y añade el identificador de la fuente a la lista <code>"sources"</code> del lugar en <code>data/places.json</code>. Actualiza también <code>INVENTARIO.md</code> si cambia el estado de verificación.</p>
+
+<h2 id="acceso">16. Actualizar condiciones de acceso y accesibilidad</h2>
+<ul>
+  <li>En <code>data/places.json</code> cambia <code>"access"</code> y <code>"a11y"</code>. Usa <code>"verified"</code> solo después de revisar el recorrido completo en terreno.</li>
+  <li>Para los filtros, agrega <code>"filters": { "public": true, "free": true, "parking": true, "accessibleToilet": true, "wheelchair": true, "elderly": true, "lowDifficulty": true }</code> con solo los valores verificados.</li>
+  <li>Escribe los detalles en <code>i18n/content/*.json</code>, dentro de <code>"visit"</code> (<code>access</code>, <code>how</code>, <code>hours</code>, <code>fees</code>, <code>contact</code>, <code>duration</code>, <code>difficulty</code>), en <code>"a11y"</code> (texto) y en <code>"services"</code> (<code>onsite</code>, <code>nearby</code>).</li>
+  <li>Agrega <code>"updated": "AAAA-MM-DD"</code> al lugar para mostrar la fecha de la última verificación.</li>
+</ul>
+
+<h2 id="audio">17. Reemplazar o incorporar archivos de audio</h2>
+<p>Esta versión usa la voz del dispositivo. Si en el futuro grabas o generas archivos MP3 con licencia de uso público:</p>
+<ol>
+  <li>Súbelos a <code>audio/es/</code>, <code>audio/en/</code>, <code>audio/pt/</code> o <code>audio/fr/</code> (ejemplo: <code>audio/es/chacabuco.mp3</code>).</li>
+  <li>En <code>data/places.json</code>, agrega al lugar: <code>"audio": { "es": "audio/es/chacabuco.mp3", "en": "audio/en/chacabuco.mp3" }</code>.</li>
+  <li>El reproductor usará automáticamente el archivo (con barra de tiempo real y botón de descarga) y, para los idiomas sin archivo, seguirá usando la voz del dispositivo.</li>
+</ol>
+<p class="tip">Una iniciativa de Phaxsi Warmi · Creación y dirección: Millaray Torres Barraza.</p>
+</main>
+</body>
+</html>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Ilustración de un recinto con pozo de agua en la pampa"><defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b2a6e"/><stop offset=".55" stop-color="#e0663a"/><stop offset="1" stop-color="#f6c443"/></linearGradient></defs>
+<rect width="800" height="500" fill="url(#s)"/>
+<circle cx="330" cy="250" r="70" fill="#f8d35a" opacity=".95"/>
+<path d="M0 300 L120 230 L210 275 L330 205 L450 270 L560 215 L680 262 L800 230 V500 H0Z" fill="#6d3a6e" opacity=".85"/>
+<path d="M0 340 L160 300 L300 330 L470 290 L640 325 L800 300 V500 H0Z" fill="#8c4a5c" opacity=".7"/>
+<path d="M0 380 Q400 345 800 382 V500 H0Z" fill="#d79a5a"/>
+<path d="M0 430 Q400 405 800 432 V500 H0Z" fill="#b8693a"/><g fill="#2b1a17"><rect x="200" y="330" width="400" height="70"/><rect x="240" y="300" width="90" height="30"/>
+<path d="M470 400 v-120 h40 v120z"/><path d="M455 282 h70 l-35 -40z"/>
+<path d="M130 400 v-90 m0 0 q-30 -20 -40 -50 m40 50 q20 -40 50 -45 m-50 45 q10 -40 -10 -70"/><path d="M680 400 v-90 m0 0 q-30 -20 -40 -50 m40 50 q20 -40 50 -45 m-50 45 q10 -40 -10 -70"/></g>
+<g fill="none" stroke="#2b1a17" stroke-width="7"><path d="M130 400 v-90 q-30 -20 -40 -50 M130 310 q20 -40 50 -45 M130 310 q10 -40 -10 -70"/><path d="M680 400 v-90 q-30 -20 -40 -50 M680 310 q20 -40 50 -45 M680 310 q10 -40 -10 -70"/></g></svg>

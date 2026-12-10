@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 850" font-family="Source Sans 3, Arial, sans-serif"><rect width="1200" height="850" fill="#fbf5ea"/>
+<line x1="0" x2="1200" y1="278.6" y2="278.6" stroke="#3b2418" opacity=".15"/><text x="8" y="273.6" font-size="14" fill="#5c4639">23°S</text>
+<line x1="0" x2="1200" y1="557.1" y2="557.1" stroke="#3b2418" opacity=".15"/><text x="8" y="552.1" font-size="14" fill="#5c4639">23.25°S</text>
+<line y1="0" y2="780" x1="218.2" x2="218.2" stroke="#3b2418" opacity=".15"/><text x="223.2" y="772" font-size="14" fill="#5c4639">69.75°O</text>
+<line y1="0" y2="780" x1="490.9" x2="490.9" stroke="#3b2418" opacity=".15"/><text x="495.9" y="772" font-size="14" fill="#5c4639">69.5°O</text>
+<line y1="0" y2="780" x1="763.6" x2="763.6" stroke="#3b2418" opacity=".15"/><text x="768.6" y="772" font-size="14" fill="#5c4639">69.25°O</text>
+<line y1="0" y2="780" x1="1036.4" x2="1036.4" stroke="#3b2418" opacity=".15"/><text x="1041.4" y="772" font-size="14" fill="#5c4639">69°O</text>
+<circle cx="109.1" cy="649.6" r="11" fill="#2f6f73" stroke="#fff" stroke-width="3"/><text x="125.1" y="655.6" font-size="20" font-weight="700" fill="#2a1a14" paint-order="stroke" stroke="#fbf5ea" stroke-width="5">Localidad de Estación Baquedano</text>
+<circle cx="363.6" cy="442.6" r="11" fill="#b4502f" stroke="#fff" stroke-width="3"/><text x="379.6" y="448.6" font-size="20" font-weight="700" fill="#2a1a14" paint-order="stroke" stroke="#fbf5ea" stroke-width="5">Oficina Salitrera Chacabuco</text>
+<circle cx="488.2" cy="367.4" r="11" fill="#2f6f73" stroke="#fff" stroke-width="3"/><text x="504.2" y="373.4" font-size="20" font-weight="700" fill="#2a1a14" paint-order="stroke" stroke="#fbf5ea" stroke-width="5">Pampa Unión</text>
+<circle cx="600.0" cy="278.6" r="63.9" fill="#5b2a6e" fill-opacity=".12" stroke="#5b2a6e" stroke-dasharray="6 5"/>
+<circle cx="600.0" cy="278.6" r="11" fill="#5b2a6e" stroke="#fff" stroke-width="3"/><text x="616.0" y="284.6" font-size="20" font-weight="700" fill="#2a1a14" paint-order="stroke" stroke="#fbf5ea" stroke-width="5">Pique Chela</text>
+<circle cx="690.5" cy="167.1" r="11" fill="#2f6f73" stroke="#fff" stroke-width="3"/><text x="706.5" y="173.1" font-size="20" font-weight="700" fill="#2a1a14" paint-order="stroke" stroke="#fbf5ea" stroke-width="5">Sierra Gorda</text>
+<circle cx="1036.4" cy="278.6" r="63.9" fill="#5b2a6e" fill-opacity=".12" stroke="#5b2a6e" stroke-dasharray="6 5"/>
+<circle cx="1036.4" cy="278.6" r="11" fill="#5b2a6e" stroke="#fff" stroke-width="3"/><text x="1020.4" text-anchor="end" y="284.6" font-size="20" font-weight="700" fill="#2a1a14" paint-order="stroke" stroke="#fbf5ea" stroke-width="5">Ex Mineral de Caracoles</text>
+<g transform="translate(946.9 30)"><rect width="213.1" height="8" fill="#2a1a14"/><text y="-8" font-size="15">20 km</text></g><text x="1150" y="740" font-size="28" text-anchor="middle">N ↑</text>
+<text x="20" y="810" font-size="18" font-weight="700" fill="#5e1a24">Historias de la Pampa · Mapa esquemático de lugares patrimoniales (comuna de Sierra Gorda)</text><text x="20" y="836" font-size="14" fill="#5c4639">Proyección simple lat/long. No muestra caminos. Círculos punteados = referencia general (sitios peligrosos o sensibles). Ubicaciones aproximadas según fuentes citadas en cada ficha.</text></svg>

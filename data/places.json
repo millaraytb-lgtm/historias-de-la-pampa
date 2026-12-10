@@ -1,0 +1,1151 @@
+{
+ "version": "1.1.0",
+ "updated": "2026-12-10",
+ "categories": [
+  "ferroviario",
+  "salitrero",
+  "minero",
+  "localidad",
+  "memoria"
+ ],
+ "places": [
+  {
+   "id": "baquedano",
+   "cat": "localidad",
+   "group": "baquedano",
+   "illus": "town",
+   "featured": true,
+   "coords": {
+    "lat": -23.333,
+    "lng": -69.85,
+    "precision": "aproximada"
+   },
+   "gmaps": true,
+   "access": "green",
+   "a11y": "unverified",
+   "filters": {
+    "public": true,
+    "free": true
+   },
+   "timeline": true,
+   "sources": [
+    "muniguide",
+    "eswiki_baq",
+    "thomson2000",
+    "citypop_baq",
+    "muni_historia",
+    "muvife_crono",
+    "muvife_mh"
+   ]
+  },
+  {
+   "id": "estacion-baquedano",
+   "cat": "ferroviario",
+   "group": "baquedano",
+   "parent": "baquedano",
+   "illus": "rail",
+   "featured": true,
+   "coords": {
+    "lat": -23.333,
+    "lng": -69.85,
+    "precision": "aproximada"
+   },
+   "gmaps": false,
+   "access": "grey",
+   "a11y": "unverified",
+   "sources": [
+    "muniguide",
+    "eswiki_baq",
+    "thomson2000",
+    "muvife_mh",
+    "prc_patrimonio"
+   ],
+   "condition": "poor"
+  },
+  {
+   "id": "casa-de-maquinas",
+   "cat": "ferroviario",
+   "group": "baquedano",
+   "parent": "baquedano",
+   "illus": "rail",
+   "featured": true,
+   "coords": {
+    "lat": -23.333,
+    "lng": -69.85,
+    "precision": "aproximada"
+   },
+   "gmaps": false,
+   "access": "grey",
+   "a11y": "unverified",
+   "heritage": {
+    "type": "MH",
+    "decree": "D.S. N.º 1639",
+    "date": "1983-12-16"
+   },
+   "timeline": true,
+   "sources": [
+    "thomson2000",
+    "eswiki_baq",
+    "muniguide",
+    "muvife_crono",
+    "muvife_edificios",
+    "muvife_mh"
+   ],
+   "condition": "poor"
+  },
+  {
+   "id": "tornamesa",
+   "cat": "ferroviario",
+   "group": "baquedano",
+   "parent": "baquedano",
+   "illus": "rail",
+   "coords": {
+    "lat": -23.333,
+    "lng": -69.85,
+    "precision": "aproximada"
+   },
+   "gmaps": false,
+   "access": "grey",
+   "a11y": "unverified",
+   "sources": [
+    "thomson2000",
+    "eswiki_baq"
+   ]
+  },
+  {
+   "id": "maestranza",
+   "heritage": {
+    "type": "MH",
+    "decree": "D.S. N.º 1639",
+    "date": "1983-12-16"
+   },
+   "cat": "ferroviario",
+   "group": "baquedano",
+   "parent": "baquedano",
+   "illus": "rail",
+   "coords": {
+    "lat": -23.333,
+    "lng": -69.85,
+    "precision": "aproximada"
+   },
+   "gmaps": false,
+   "access": "grey",
+   "a11y": "unverified",
+   "timeline": true,
+   "sources": [
+    "eswiki_baq",
+    "thomson2000"
+   ]
+  },
+  {
+   "id": "torre-de-agua",
+   "cat": "ferroviario",
+   "group": "baquedano",
+   "parent": "baquedano",
+   "illus": "water",
+   "stub": true,
+   "coords": null,
+   "gmaps": false,
+   "access": "grey",
+   "a11y": "unverified",
+   "sources": []
+  },
+  {
+   "id": "coches-vagones",
+   "heritage": {
+    "type": "MH",
+    "decree": "D.S. N.º 1639",
+    "date": "1983-12-16"
+   },
+   "cat": "ferroviario",
+   "group": "baquedano",
+   "parent": "baquedano",
+   "illus": "rail",
+   "coords": null,
+   "gmaps": false,
+   "access": "grey",
+   "a11y": "unverified",
+   "sources": [
+    "thomson2000",
+    "eswiki_baq",
+    "muvife_edificios",
+    "muvife_mh"
+   ]
+  },
+  {
+   "id": "carro-medio-cajon",
+   "cat": "ferroviario",
+   "group": "baquedano",
+   "parent": "coches-vagones",
+   "illus": "rail",
+   "heritage": {
+    "type": "MH",
+    "decree": "D.S. N.º 1639",
+    "date": "1983-12-16"
+   },
+   "coords": null,
+   "gmaps": false,
+   "access": "grey",
+   "a11y": "unverified",
+   "sources": [
+    "muvife_edificios"
+   ]
+  },
+  {
+   "id": "otros-elementos-ferroviarios",
+   "heritage": {
+    "type": "MH",
+    "decree": "D.S. N.º 1639",
+    "date": "1983-12-16"
+   },
+   "cat": "ferroviario",
+   "group": "baquedano",
+   "parent": "baquedano",
+   "illus": "rail",
+   "coords": null,
+   "gmaps": false,
+   "access": "grey",
+   "a11y": "unverified",
+   "sources": [
+    "muniguide",
+    "thomson2000",
+    "muvife_mh"
+   ]
+  },
+  {
+   "id": "locomotora-3511",
+   "heritage": {
+    "type": "MH",
+    "decree": "D.S. N.º 1639",
+    "date": "1983-12-16"
+   },
+   "cat": "ferroviario",
+   "group": "locomotoras",
+   "parent": "casa-de-maquinas",
+   "illus": "rail",
+   "featured": true,
+   "loco": true,
+   "status": "present",
+   "shared": [
+    "tipoW"
+   ],
+   "tech": {
+    "number": "3511",
+    "class": "Tipo W",
+    "wheel": "2-8-2 (Mikado)",
+    "maker": "Baldwin",
+    "country": "US",
+    "year": null,
+    "power": "steam",
+    "fuel": null,
+    "gauge": "1.000 mm",
+    "dimensions": null
+   },
+   "coords": null,
+   "gmaps": false,
+   "access": "grey",
+   "a11y": "unverified",
+   "timeline": true,
+   "sources": [
+    "thomson2000",
+    "railpic3511",
+    "railpic3525forum",
+    "muvife_mh",
+    "muvife_edificios",
+    "casas_donoso2025"
+   ]
+  },
+  {
+   "id": "locomotora-3501",
+   "heritage": {
+    "type": "MH",
+    "decree": "D.S. N.º 1639",
+    "date": "1983-12-16"
+   },
+   "cat": "ferroviario",
+   "group": "locomotoras",
+   "parent": "casa-de-maquinas",
+   "illus": "rail",
+   "loco": true,
+   "status": "present",
+   "shared": [
+    "tipoW"
+   ],
+   "tech": {
+    "number": "3501",
+    "class": "Tipo W",
+    "wheel": "2-8-2 (Mikado)",
+    "maker": "Baldwin",
+    "country": "US",
+    "year": null,
+    "power": "steam",
+    "fuel": null,
+    "gauge": "1.000 mm",
+    "dimensions": null
+   },
+   "coords": null,
+   "gmaps": false,
+   "access": "grey",
+   "a11y": "unverified",
+   "sources": [
+    "thomson2000",
+    "muvife_edificios"
+   ]
+  },
+  {
+   "id": "locomotora-3518",
+   "heritage": {
+    "type": "MH",
+    "decree": "D.S. N.º 1639",
+    "date": "1983-12-16"
+   },
+   "cat": "ferroviario",
+   "group": "locomotoras",
+   "parent": "casa-de-maquinas",
+   "illus": "rail",
+   "loco": true,
+   "status": "present",
+   "shared": [
+    "tipoW"
+   ],
+   "tech": {
+    "number": "3518",
+    "class": "Tipo W",
+    "wheel": "2-8-2 (Mikado)",
+    "maker": "Baldwin",
+    "country": "US",
+    "year": null,
+    "power": "steam",
+    "fuel": null,
+    "gauge": "1.000 mm",
+    "dimensions": null
+   },
+   "coords": null,
+   "gmaps": false,
+   "access": "grey",
+   "a11y": "unverified",
+   "sources": [
+    "thomson2000",
+    "muvife_edificios"
+   ]
+  },
+  {
+   "id": "locomotora-3525",
+   "heritage": {
+    "type": "MH",
+    "decree": "D.S. N.º 1639",
+    "date": "1983-12-16"
+   },
+   "cat": "ferroviario",
+   "group": "locomotoras",
+   "parent": "casa-de-maquinas",
+   "illus": "rail",
+   "loco": true,
+   "status": "present",
+   "shared": [
+    "tipoW"
+   ],
+   "tech": {
+    "number": "3525",
+    "class": "Tipo W",
+    "wheel": "2-8-2 (Mikado)",
+    "maker": "Baldwin",
+    "country": "US",
+    "year": null,
+    "power": "steam",
+    "fuel": null,
+    "gauge": "1.000 mm",
+    "dimensions": null
+   },
+   "coords": null,
+   "gmaps": false,
+   "access": "grey",
+   "a11y": "unverified",
+   "sources": [
+    "thomson2000",
+    "railpic3525forum",
+    "railpic3525",
+    "muvife_edificios"
+   ]
+  },
+  {
+   "id": "locomotora-3573",
+   "heritage": {
+    "type": "MH",
+    "decree": "D.S. N.º 1639",
+    "date": "1983-12-16"
+   },
+   "cat": "ferroviario",
+   "group": "locomotoras",
+   "parent": "casa-de-maquinas",
+   "illus": "rail",
+   "loco": true,
+   "status": "present",
+   "shared": [
+    "tipoW"
+   ],
+   "tech": {
+    "number": "3573",
+    "class": null,
+    "wheel": "2-8-2 (Mikado)",
+    "maker": "Borsig",
+    "country": "DE",
+    "year": null,
+    "power": "steam",
+    "fuel": null,
+    "gauge": null,
+    "dimensions": null
+   },
+   "coords": null,
+   "gmaps": false,
+   "access": "grey",
+   "a11y": "unverified",
+   "sources": [
+    "thomson2000",
+    "muvife_edificios"
+   ]
+  },
+  {
+   "id": "locomotora-3223",
+   "heritage": {
+    "type": "MH",
+    "decree": "D.S. N.º 1639",
+    "date": "1983-12-16"
+   },
+   "cat": "ferroviario",
+   "group": "locomotoras",
+   "parent": "casa-de-maquinas",
+   "illus": "rail",
+   "loco": true,
+   "status": "present",
+   "tech": {
+    "number": "3223",
+    "class": "Tipo Q",
+    "wheel": "2-6-0",
+    "maker": "Henschel",
+    "country": "DE",
+    "year": null,
+    "power": "steam",
+    "fuel": null,
+    "gauge": null,
+    "dimensions": null
+   },
+   "coords": null,
+   "gmaps": false,
+   "access": "grey",
+   "a11y": "unverified",
+   "sources": [
+    "thomson2000"
+   ]
+  },
+  {
+   "id": "locomotora-3530",
+   "heritage": {
+    "type": "MH",
+    "decree": "D.S. N.º 1639",
+    "date": "1983-12-16"
+   },
+   "cat": "ferroviario",
+   "group": "locomotoras",
+   "parent": "casa-de-maquinas",
+   "illus": "rail",
+   "loco": true,
+   "status": "scrapped",
+   "tech": {
+    "number": "3530",
+    "class": null,
+    "wheel": null,
+    "maker": null,
+    "country": null,
+    "year": null,
+    "power": "steam",
+    "fuel": null,
+    "gauge": null,
+    "dimensions": null
+   },
+   "coords": null,
+   "gmaps": false,
+   "access": "grey",
+   "a11y": "unverified",
+   "sources": [
+    "thomson2000"
+   ]
+  },
+  {
+   "id": "chacabuco",
+   "cat": "salitrero",
+   "group": "chacabuco",
+   "illus": "nitrate",
+   "featured": true,
+   "memory": true,
+   "status": "vestigios",
+   "coords": {
+    "lat": -23.14722,
+    "lng": -69.61667,
+    "precision": "verificada"
+   },
+   "gmaps": true,
+   "access": "yellow",
+   "a11y": "unverified",
+   "heritage": {
+    "type": "MH",
+    "decree": "D.S. N.º 1749",
+    "date": "1971-07-26"
+   },
+   "timeline": true,
+   "sources": [
+    "thomson2000",
+    "albumdesierto_chacabuco",
+    "mercurio2024",
+    "radiouchile2023",
+    "decreto600_2018",
+    "tesche2019",
+    "biobio2013",
+    "enwiki_chacabuco",
+    "prc_patrimonio"
+   ],
+   "commune": "confirmada",
+   "condition": "restored-partial"
+  },
+  {
+   "id": "lastenia-salinas",
+   "cat": "salitrero",
+   "group": "salitreras",
+   "illus": "nitrate",
+   "status": "vestigios",
+   "coords": {
+    "lat": -23.166667,
+    "lng": -69.6,
+    "precision": "aproximada",
+    "note": "gns"
+   },
+   "gmaps": false,
+   "access": "grey",
+   "a11y": "unverified",
+   "heritage": {
+    "type": "MH",
+    "decree": "D.S. N.º 9",
+    "date": "2018-01-15"
+   },
+   "sources": [
+    "decreto600_2018",
+    "albumdesierto_chacabuco",
+    "dialogoandino_ausonia",
+    "prc_patrimonio"
+   ],
+   "salitre": {
+    "workers": [
+     8,
+     9,
+     17
+    ]
+   },
+   "commune": "confirmada"
+  },
+  {
+   "id": "francisco-puelma",
+   "cat": "salitrero",
+   "group": "salitreras",
+   "illus": "nitrate",
+   "status": "vestigios",
+   "coords": {
+    "lat": -23.184007,
+    "lng": -69.662477,
+    "precision": "aproximada",
+    "note": "gns"
+   },
+   "gmaps": false,
+   "access": "grey",
+   "a11y": "unverified",
+   "heritage": {
+    "type": "MH",
+    "decree": "D.S. N.º 281",
+    "date": "1989-05-23"
+   },
+   "sources": [
+    "ecured_sg",
+    "gonzalez_canton",
+    "muniguide",
+    "uantof_aguasblancas",
+    "prc_patrimonio",
+    "albumdesierto_oficina",
+    "gns_lista"
+   ],
+   "salitre": {
+    "workers": [
+     719,
+     528,
+     1247
+    ],
+    "built": "1907 (Shanks)"
+   },
+   "commune": "confirmada",
+   "condition": "ruin"
+  },
+  {
+   "id": "jose-santos-ossa",
+   "cat": "salitrero",
+   "group": "salitreras",
+   "illus": "nitrate",
+   "status": "pendiente",
+   "coords": {
+    "lat": -23.130208,
+    "lng": -69.584115,
+    "precision": "aproximada",
+    "note": "gns"
+   },
+   "gmaps": false,
+   "access": "grey",
+   "a11y": "unverified",
+   "sources": [
+    "gonzalez_canton",
+    "uantof_aguasblancas",
+    "prc_patrimonio",
+    "albumdesierto_oficina",
+    "memoriachilena_salitreras",
+    "gns_lista"
+   ],
+   "salitre": {
+    "workers": [
+     986,
+     679,
+     1665
+    ],
+    "crisis1921": true,
+    "period": "1910–1926"
+   },
+   "commune": "confirmada"
+  },
+  {
+   "id": "anibal-pinto",
+   "cat": "salitrero",
+   "group": "salitreras",
+   "illus": "nitrate",
+   "status": "pendiente",
+   "coords": {
+    "lat": -23.086443,
+    "lng": -69.510422,
+    "precision": "aproximada",
+    "note": "gns"
+   },
+   "gmaps": false,
+   "access": "grey",
+   "a11y": "unverified",
+   "sources": [
+    "uantof_aguasblancas",
+    "lavozdelapampa",
+    "albumdesierto_oficina",
+    "gns_lista",
+    "estudios_csa"
+   ],
+   "salitre": {
+    "workers": [
+     1274,
+     880,
+     2159
+    ],
+    "owner": "Compañía de Salitres de Antofagasta",
+    "prod1918": 58960
+   },
+   "commune": "probable"
+  },
+  {
+   "id": "arturo-prat",
+   "cat": "salitrero",
+   "group": "salitreras",
+   "illus": "nitrate",
+   "status": "pendiente",
+   "coords": {
+    "lat": -23.100142,
+    "lng": -69.505954,
+    "precision": "aproximada",
+    "note": "gns"
+   },
+   "gmaps": false,
+   "access": "grey",
+   "a11y": "unverified",
+   "sources": [
+    "uantof_aguasblancas",
+    "lavozdelapampa",
+    "albumdesierto_oficina",
+    "gns_lista",
+    "estudios_csa"
+   ],
+   "salitre": {
+    "workers": [
+     1186,
+     712,
+     1898
+    ],
+    "owner": "Compañía de Salitres de Antofagasta",
+    "prod1918": 56433
+   },
+   "commune": "probable"
+  },
+  {
+   "id": "lina",
+   "cat": "salitrero",
+   "group": "salitreras",
+   "illus": "nitrate",
+   "status": "pendiente",
+   "coords": {
+    "lat": -22.823529,
+    "lng": -69.312331,
+    "precision": "aproximada",
+    "note": "gns"
+   },
+   "gmaps": false,
+   "access": "grey",
+   "a11y": "unverified",
+   "sources": [
+    "muniguide",
+    "herencia_croata",
+    "fotopatrimonial_lina",
+    "monitoreo_lina",
+    "prc_patrimonio",
+    "albumdesierto_oficina",
+    "gns_lista"
+   ],
+   "salitre": {
+    "workers": [
+     792,
+     408,
+     1200
+    ],
+    "built": "1918",
+    "owner": "Jorge Sabioncello"
+   },
+   "commune": "confirmada",
+   "condition": "ruin"
+  },
+  {
+   "id": "aconcagua",
+   "cat": "salitrero",
+   "group": "salitreras",
+   "illus": "nitrate",
+   "status": "pendiente",
+   "coords": {
+    "lat": -22.950104,
+    "lng": -69.372866,
+    "precision": "aproximada",
+    "note": "gns"
+   },
+   "gmaps": false,
+   "access": "grey",
+   "a11y": "unverified",
+   "sources": [
+    "dialogoandino_ausonia",
+    "uantof_aguasblancas",
+    "albumdesierto_oficina",
+    "prc_patrimonio",
+    "gns_lista"
+   ],
+   "salitre": {
+    "workers": [
+     894,
+     511,
+     1405
+    ],
+    "crisis1921": true,
+    "owner": "Cía. Salitrera Lastenia"
+   },
+   "commune": "confirmada"
+  },
+  {
+   "id": "filomena",
+   "cat": "salitrero",
+   "group": "salitreras",
+   "illus": "nitrate",
+   "status": "pendiente",
+   "coords": {
+    "lat": -23.007874,
+    "lng": -69.408899,
+    "precision": "aproximada",
+    "note": "gns"
+   },
+   "gmaps": false,
+   "access": "grey",
+   "a11y": "unverified",
+   "sources": [
+    "dialogoandino_ausonia",
+    "uantof_aguasblancas",
+    "albumdesierto_oficina",
+    "gns_lista"
+   ],
+   "salitre": {
+    "workers": [
+     930,
+     570,
+     1500
+    ],
+    "crisis1921": true,
+    "owner": "Cía. Salitrera Lastenia"
+   },
+   "commune": "probable"
+  },
+  {
+   "id": "ausonia",
+   "cat": "salitrero",
+   "group": "salitreras",
+   "illus": "nitrate",
+   "status": "pendiente",
+   "coords": {
+    "lat": -23.068968,
+    "lng": -69.542286,
+    "precision": "aproximada",
+    "note": "gns"
+   },
+   "gmaps": false,
+   "access": "grey",
+   "a11y": "unverified",
+   "sources": [
+    "dialogoandino_ausonia",
+    "uantof_aguasblancas",
+    "albumdesierto_oficina",
+    "gns_lista"
+   ],
+   "salitre": {
+    "workers": [
+     1000,
+     534,
+     1534
+    ],
+    "crisis1921": true,
+    "owner": "Cía. Salitrera Lastenia"
+   },
+   "commune": "probable"
+  },
+  {
+   "id": "araucana",
+   "cat": "salitrero",
+   "group": "salitreras",
+   "illus": "nitrate",
+   "status": "pendiente",
+   "coords": {
+    "lat": -23.085246,
+    "lng": -69.450338,
+    "precision": "aproximada",
+    "note": "gns"
+   },
+   "gmaps": false,
+   "access": "grey",
+   "a11y": "unverified",
+   "sources": [
+    "dialogoandino_ausonia",
+    "uantof_aguasblancas",
+    "albumdesierto_oficina",
+    "herencia_croata",
+    "gns_lista",
+    "prc_patrimonio"
+   ],
+   "salitre": {
+    "workers": [
+     594,
+     451,
+     1045
+    ],
+    "crisis1921": true,
+    "owner": "Cía. Salitrera Lastenia",
+    "prod1918": 58172
+   },
+   "commune": "probable"
+  },
+  {
+   "id": "anita",
+   "cat": "salitrero",
+   "group": "salitreras",
+   "illus": "nitrate",
+   "status": "pendiente",
+   "coords": null,
+   "gmaps": false,
+   "access": "grey",
+   "a11y": "unverified",
+   "sources": [
+    "albumdesierto_oficina",
+    "gns_lista"
+   ],
+   "salitre": {
+    "workers": [
+     919,
+     558,
+     1898
+    ]
+   },
+   "commune": "pendiente"
+  },
+  {
+   "id": "blanco-encalada",
+   "cat": "salitrero",
+   "group": "salitreras",
+   "illus": "nitrate",
+   "status": "pendiente",
+   "coords": {
+    "lat": -23.210429,
+    "lng": -69.618437,
+    "precision": "aproximada",
+    "note": "gns"
+   },
+   "gmaps": false,
+   "access": "grey",
+   "a11y": "unverified",
+   "sources": [
+    "albumdesierto_oficina",
+    "gns_lista"
+   ],
+   "salitre": {
+    "workers": [
+     732,
+     423,
+     1115
+    ],
+    "owner": "Carrasco y Zanelli",
+    "prod1918": 0
+   },
+   "commune": "probable"
+  },
+  {
+   "id": "edwards",
+   "cat": "salitrero",
+   "group": "salitreras",
+   "illus": "nitrate",
+   "status": "pendiente",
+   "coords": {
+    "lat": -23.120286,
+    "lng": -69.544241,
+    "precision": "aproximada",
+    "note": "gns"
+   },
+   "gmaps": false,
+   "access": "grey",
+   "a11y": "unverified",
+   "sources": [
+    "albumdesierto_oficina",
+    "gns_lista",
+    "estudios_csa"
+   ],
+   "salitre": {
+    "workers": [
+     413,
+     329,
+     810
+    ]
+   },
+   "commune": "probable"
+  },
+  {
+   "id": "chela",
+   "cat": "salitrero",
+   "group": "salitreras",
+   "illus": "nitrate",
+   "stub": true,
+   "status": "pendiente",
+   "coords": null,
+   "gmaps": false,
+   "access": "grey",
+   "a11y": "unverified",
+   "sources": [
+    "prc_patrimonio",
+    "herencia_croata"
+   ],
+   "commune": "pendiente"
+  },
+  {
+   "id": "sargento-aldea",
+   "cat": "salitrero",
+   "group": "salitreras",
+   "illus": "nitrate",
+   "status": "pendiente",
+   "coords": {
+    "lat": -23.200132,
+    "lng": -69.686464,
+    "precision": "aproximada",
+    "note": "gns"
+   },
+   "gmaps": false,
+   "access": "grey",
+   "a11y": "unverified",
+   "sources": [
+    "albumdesierto_oficina",
+    "gns_lista"
+   ],
+   "salitre": {
+    "workers": [
+     317,
+     194,
+     513
+    ]
+   },
+   "commune": "probable"
+  },
+  {
+   "id": "pampa-union",
+   "cat": "localidad",
+   "group": "pampa-union",
+   "illus": "nitrate",
+   "featured": true,
+   "status": "vestigios",
+   "coords": {
+    "lat": -23.07973,
+    "lng": -69.50244,
+    "precision": "verificada"
+   },
+   "gmaps": true,
+   "access": "grey",
+   "a11y": "unverified",
+   "heritage": {
+    "type": "MH",
+    "decree": "D.S. N.º 716",
+    "date": "1990-10-17"
+   },
+   "timeline": true,
+   "sources": [
+    "eswiki_pampaunion",
+    "estudiosatacamenos2024",
+    "muniguide",
+    "prc_patrimonio"
+   ],
+   "commune": "confirmada",
+   "condition": "ruin"
+  },
+  {
+   "id": "cementerio-apestados",
+   "cat": "memoria",
+   "group": "pampa-union",
+   "parent": "pampa-union",
+   "illus": "memory",
+   "coords": null,
+   "gmaps": false,
+   "access": "grey",
+   "a11y": "unverified",
+   "sources": [
+    "eswiki_pampaunion",
+    "muniguide",
+    "aetheria2024",
+    "caracoles2022"
+   ]
+  },
+  {
+   "id": "pique-chela",
+   "cat": "minero",
+   "group": "sierra-gorda",
+   "illus": "water",
+   "featured": true,
+   "coords": {
+    "lat": -23.0,
+    "lng": -69.4,
+    "precision": "general"
+   },
+   "gmaps": false,
+   "access": "red",
+   "a11y": "none",
+   "sources": [
+    "eswiki_piquechela",
+    "mop2025",
+    "muniguide",
+    "aetheria2024",
+    "prc_patrimonio",
+    "gns_lista"
+   ],
+   "condition": "abandoned"
+  },
+  {
+   "id": "sierra-gorda",
+   "cat": "localidad",
+   "group": "sierra-gorda",
+   "illus": "town",
+   "featured": true,
+   "coords": {
+    "lat": -22.9,
+    "lng": -69.317,
+    "precision": "aproximada"
+   },
+   "gmaps": true,
+   "access": "green",
+   "a11y": "unverified",
+   "filters": {
+    "public": true,
+    "free": true
+   },
+   "timeline": true,
+   "sources": [
+    "ecured_sg",
+    "ucn_libro",
+    "enwiki_sg",
+    "bcn2026",
+    "muniguide",
+    "eswiki_sg",
+    "muni_historia",
+    "prc_patrimonio",
+    "caracoles2022"
+   ]
+  },
+  {
+   "id": "caracoles",
+   "cat": "minero",
+   "group": "caracoles",
+   "illus": "mine",
+   "featured": true,
+   "coords": {
+    "lat": -23.0,
+    "lng": -69.0,
+    "precision": "general"
+   },
+   "gmaps": false,
+   "access": "red",
+   "a11y": "none",
+   "heritage": {
+    "type": "MA",
+    "decree": null,
+    "date": null,
+    "pending": true
+   },
+   "timeline": true,
+   "sources": [
+    "memoriachilena_caracoles",
+    "garcia2010",
+    "bravo2000",
+    "mercurio2020",
+    "doncaliche2025",
+    "calamaenlinea2021",
+    "caracoles2022",
+    "muni_historia",
+    "prc_patrimonio"
+   ],
+   "commune": "confirmada",
+   "condition": "ruin"
+  },
+  {
+   "id": "mausoleo-caracoles",
+   "cat": "memoria",
+   "group": "caracoles",
+   "parent": "caracoles",
+   "illus": "memory",
+   "featured": true,
+   "coords": {
+    "lat": -23.0,
+    "lng": -69.0,
+    "precision": "general"
+   },
+   "gmaps": false,
+   "access": "red",
+   "a11y": "none",
+   "heritage": {
+    "type": "MA",
+    "decree": null,
+    "date": null,
+    "pending": true
+   },
+   "timeline": true,
+   "sources": [
+    "garcia2010",
+    "doncaliche2025",
+    "centinela2019",
+    "calamaenlinea2021",
+    "timeline2021",
+    "caracoles2022"
+   ],
+   "commune": "confirmada",
+   "condition": "damaged"
+  }
+ ]
+}

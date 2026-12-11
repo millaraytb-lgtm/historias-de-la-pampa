@@ -1,5 +1,13 @@
 # Registro de avances – Historias de la Pampa
 
+## Versión 1.2.0 · 10 de diciembre de 2026
+- Fotografías reales por lugar: 38 carpetas en `assets/photos/` con `creditos.txt`. Detección automática en GitHub Pages con una sola consulta pública a la API de GitHub (sin claves), revisión cada 10 min y botón «Buscar fotografías nuevas».
+- Las fotos aparecen en tarjetas, fichas, galería de cada lugar, Galería histórica (filtro actuales/históricas), mapa, rutas, favoritos y reproductor. Sin fotos se mantiene la ilustración.
+- Visor ampliado con deslizamiento, flechas, teclado, contador, créditos, descripciones y etiqueta de época.
+- Descargas sin conexión: todo, todas las fotos, por lugar, por categoría, por ruta, solo información histórica; actualización incremental; eliminación; progreso con porcentaje y archivos; aviso de espacio y de persistencia.
+- Cada versión de una foto tiene su propia dirección (`?v=`), lo que evita mostrar fotos antiguas; el service worker (`hdlp-v1.2.0`) conserva las descargas al actualizarse.
+- Manual `MANUAL-FOTOGRAFIAS.html` y tabla `TABLA-FOTOGRAFIAS.csv`.
+
 ## Versión 1.1.0 · 10 de diciembre de 2026
 - Guiones narrativos independientes para las 38 fichas en 4 idiomas (152 narraciones), sin referencias, fuentes ni notas de investigación. Carpeta nueva: `i18n/narration/`.
 - Investigación ampliada con Municipalidad de Sierra Gorda, Estudio de Patrimonio del PRC, MUVIFE, Álbum del Desierto y libro patrimonial de Caracoles (2022). Correcciones de decretos y fechas (ver `INVENTARIO.md`).

@@ -1,0 +1,39 @@
+﻿n,lugar,categoria,carpeta,foto_principal,fotos_adicionales,ruta_github
+1,"Localidad de Estación Baquedano",Localidades,baquedano,principal.jpg,foto-01.jpg; foto-02.jpg; foto-03.jpg,assets/photos/baquedano/principal.jpg
+2,"Edificio de la Estación Ferroviaria de Baquedano",Ferroviario,estacion-baquedano,principal.jpg,foto-01.jpg; foto-02.jpg; foto-03.jpg,assets/photos/estacion-baquedano/principal.jpg
+3,"Casa de Máquinas de Baquedano",Ferroviario,casa-de-maquinas,principal.jpg,foto-01.jpg; foto-02.jpg; foto-03.jpg,assets/photos/casa-de-maquinas/principal.jpg
+4,"Tornamesa ferroviaria",Ferroviario,tornamesa,principal.jpg,foto-01.jpg; foto-02.jpg; foto-03.jpg,assets/photos/tornamesa/principal.jpg
+5,"Maestranza Ferroviaria de Baquedano",Ferroviario,maestranza,principal.jpg,foto-01.jpg; foto-02.jpg; foto-03.jpg,assets/photos/maestranza/principal.jpg
+6,"Torre de Agua",Ferroviario,torre-de-agua,principal.jpg,foto-01.jpg; foto-02.jpg; foto-03.jpg,assets/photos/torre-de-agua/principal.jpg
+7,"Coches y vagones de interés patrimonial",Ferroviario,coches-vagones,principal.jpg,foto-01.jpg; foto-02.jpg; foto-03.jpg,assets/photos/coches-vagones/principal.jpg
+8,"Carro medio cajón",Ferroviario,carro-medio-cajon,principal.jpg,foto-01.jpg; foto-02.jpg; foto-03.jpg,assets/photos/carro-medio-cajon/principal.jpg
+9,"Otros edificios y elementos del conjunto ferroviario",Ferroviario,otros-elementos-ferroviarios,principal.jpg,foto-01.jpg; foto-02.jpg; foto-03.jpg,assets/photos/otros-elementos-ferroviarios/principal.jpg
+10,"Locomotora N.º 3511",Ferroviario,locomotora-3511,principal.jpg,foto-01.jpg; foto-02.jpg; foto-03.jpg,assets/photos/locomotora-3511/principal.jpg
+11,"Locomotora N.º 3501",Ferroviario,locomotora-3501,principal.jpg,foto-01.jpg; foto-02.jpg; foto-03.jpg,assets/photos/locomotora-3501/principal.jpg
+12,"Locomotora N.º 3518",Ferroviario,locomotora-3518,principal.jpg,foto-01.jpg; foto-02.jpg; foto-03.jpg,assets/photos/locomotora-3518/principal.jpg
+13,"Locomotora N.º 3525",Ferroviario,locomotora-3525,principal.jpg,foto-01.jpg; foto-02.jpg; foto-03.jpg,assets/photos/locomotora-3525/principal.jpg
+14,"Locomotora N.º 3573",Ferroviario,locomotora-3573,principal.jpg,foto-01.jpg; foto-02.jpg; foto-03.jpg,assets/photos/locomotora-3573/principal.jpg
+15,"Locomotora N.º 3223",Ferroviario,locomotora-3223,principal.jpg,foto-01.jpg; foto-02.jpg; foto-03.jpg,assets/photos/locomotora-3223/principal.jpg
+16,"Locomotora N.º 3530 (desaparecida)",Ferroviario,locomotora-3530,principal.jpg,foto-01.jpg; foto-02.jpg; foto-03.jpg,assets/photos/locomotora-3530/principal.jpg
+17,"Oficina Salitrera Chacabuco",Salitrero,chacabuco,principal.jpg,foto-01.jpg; foto-02.jpg; foto-03.jpg,assets/photos/chacabuco/principal.jpg
+18,"Oficina Salitrera Lastenia Salinas",Salitrero,lastenia-salinas,principal.jpg,foto-01.jpg; foto-02.jpg; foto-03.jpg,assets/photos/lastenia-salinas/principal.jpg
+19,"Oficina Salitrera Francisco Puelma",Salitrero,francisco-puelma,principal.jpg,foto-01.jpg; foto-02.jpg; foto-03.jpg,assets/photos/francisco-puelma/principal.jpg
+20,"Oficina Salitrera José Santos Ossa",Salitrero,jose-santos-ossa,principal.jpg,foto-01.jpg; foto-02.jpg; foto-03.jpg,assets/photos/jose-santos-ossa/principal.jpg
+21,"Oficina Salitrera Aníbal Pinto",Salitrero,anibal-pinto,principal.jpg,foto-01.jpg; foto-02.jpg; foto-03.jpg,assets/photos/anibal-pinto/principal.jpg
+22,"Oficina Salitrera Arturo Prat",Salitrero,arturo-prat,principal.jpg,foto-01.jpg; foto-02.jpg; foto-03.jpg,assets/photos/arturo-prat/principal.jpg
+23,"Oficina Salitrera Lina",Salitrero,lina,principal.jpg,foto-01.jpg; foto-02.jpg; foto-03.jpg,assets/photos/lina/principal.jpg
+24,"Oficina Salitrera Aconcagua",Salitrero,aconcagua,principal.jpg,foto-01.jpg; foto-02.jpg; foto-03.jpg,assets/photos/aconcagua/principal.jpg
+25,"Oficina Salitrera Santa Filomena",Salitrero,filomena,principal.jpg,foto-01.jpg; foto-02.jpg; foto-03.jpg,assets/photos/filomena/principal.jpg
+26,"Oficina Salitrera Ausonia",Salitrero,ausonia,principal.jpg,foto-01.jpg; foto-02.jpg; foto-03.jpg,assets/photos/ausonia/principal.jpg
+27,"Oficina Salitrera Concepción o Araucana",Salitrero,araucana,principal.jpg,foto-01.jpg; foto-02.jpg; foto-03.jpg,assets/photos/araucana/principal.jpg
+28,"Oficina Salitrera Anita",Salitrero,anita,principal.jpg,foto-01.jpg; foto-02.jpg; foto-03.jpg,assets/photos/anita/principal.jpg
+29,"Oficina Salitrera Blanco Encalada",Salitrero,blanco-encalada,principal.jpg,foto-01.jpg; foto-02.jpg; foto-03.jpg,assets/photos/blanco-encalada/principal.jpg
+30,"Oficina Salitrera Edwards",Salitrero,edwards,principal.jpg,foto-01.jpg; foto-02.jpg; foto-03.jpg,assets/photos/edwards/principal.jpg
+31,"Oficina Salitrera Chela",Salitrero,chela,principal.jpg,foto-01.jpg; foto-02.jpg; foto-03.jpg,assets/photos/chela/principal.jpg
+32,"Oficina Salitrera Sargento Aldea",Salitrero,sargento-aldea,principal.jpg,foto-01.jpg; foto-02.jpg; foto-03.jpg,assets/photos/sargento-aldea/principal.jpg
+33,"Pampa Unión",Localidades,pampa-union,principal.jpg,foto-01.jpg; foto-02.jpg; foto-03.jpg,assets/photos/pampa-union/principal.jpg
+34,"Cementerio de los Apestados",Memoria,cementerio-apestados,principal.jpg,foto-01.jpg; foto-02.jpg; foto-03.jpg,assets/photos/cementerio-apestados/principal.jpg
+35,"Pique Chela",Minero,pique-chela,principal.jpg,foto-01.jpg; foto-02.jpg; foto-03.jpg,assets/photos/pique-chela/principal.jpg
+36,"Sierra Gorda",Localidades,sierra-gorda,principal.jpg,foto-01.jpg; foto-02.jpg; foto-03.jpg,assets/photos/sierra-gorda/principal.jpg
+37,"Ex Mineral de Caracoles",Minero,caracoles,principal.jpg,foto-01.jpg; foto-02.jpg; foto-03.jpg,assets/photos/caracoles/principal.jpg
+38,"Mausoleo de los Bomberos de Caracoles",Memoria,mausoleo-caracoles,principal.jpg,foto-01.jpg; foto-02.jpg; foto-03.jpg,assets/photos/mausoleo-caracoles/principal.jpg

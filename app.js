@@ -4,7 +4,7 @@
 (() => {
   'use strict';
 
-  const VERSION = '1.1.0';
+  const VERSION = '1.2.0';
   const LANGS = [
     { code: 'es', tag: 'es-CL', flag: '🇨🇱', label: 'Español' },
     { code: 'en', tag: 'en-GB', flag: '🇬🇧', label: 'English' },
@@ -62,7 +62,7 @@
   const t = (k) => (k in S.ui ? S.ui[k] : (k in S.uiEs ? S.uiEs[k] : k));
   const fmtTime = (s) => { s = Math.max(0, Math.round(s)); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); };
   const fmtDate = (iso) => { try { return new Date(iso + 'T12:00:00').toLocaleDateString(langInfo().tag, { year: 'numeric', month: 'long', day: 'numeric' }); } catch { return iso; } };
-  const fmtBytes = (b) => b > 1048576 ? (b / 1048576).toFixed(1).replace('.', ',') + ' MB' : Math.max(1, Math.round(b / 1024)) + ' KB';
+  const fmtBytes = (b) => b > 1073741824 ? (b / 1073741824).toFixed(1).replace('.', ',') + ' GB' : b > 1048576 ? (b / 1048576).toFixed(1).replace('.', ',') + ' MB' : Math.max(1, Math.round(b / 1024)) + ' KB';
   const haversine = (a, b) => { const R = 6371, r = Math.PI / 180; const dLat = (b.lat - a.lat) * r, dLng = (b.lng - a.lng) * r; const x = Math.sin(dLat / 2) ** 2 + Math.cos(a.lat * r) * Math.cos(b.lat * r) * Math.sin(dLng / 2) ** 2; return 2 * R * Math.asin(Math.sqrt(x)); };
   const fmtKm = (k) => (k < 10 ? k.toFixed(1).replace('.', ',') : Math.round(k)) + ' ' + t('common.km');
   async function getJSON(url) { const r = await fetch(url, { cache: 'no-cache' }).catch(() => fetch(url)); if (!r.ok) throw new Error(url + ' ' + r.status); return r.json(); }
@@ -109,9 +109,9 @@
   const C = (id) => (S.content.places && S.content.places[id]) || (S.contentEs.places && S.contentEs.places[id]) || {};
   const name = (id) => C(id).name || id;
   const effCat = (p) => (p.cat === 'memoria' && p.parent && P(p.parent) ? effCat(P(p.parent)) : p.cat);
-  const thumb = (p) => p.photo || (p.photos && p.photos[0] && p.photos[0].src) || `assets/illustrations/${p.illus || 'town'}.svg`;
-  const isIll = (p) => !p.photo && !(p.photos && p.photos.length);
-  const imgAlt = (p) => (isIll(p) ? t('gallery.illustration') + ': ' : '') + name(p.id);
+  const thumb = (p) => Photos.main(p.id) || p.photo || `assets/illustrations/${p.illus || 'town'}.svg`;
+  const isIll = (p) => !Photos.main(p.id) && !p.photo;
+  const imgAlt = (p) => (isIll(p) ? t('gallery.illustration') + ': ' + name(p.id) : t('photo.alt').replace('{name}', name(p.id)));
   const sharedSec = (k) => (S.content.shared && S.content.shared[k]) || (S.contentEs.shared && S.contentEs.shared[k]);
 
   async function loadLang(code) {
@@ -182,7 +182,7 @@
     const c = C(p.id);
     const fav = S.favs.has(p.id) ? `<span class="chip" aria-label="${esc(t('nav.favorites'))}">♥</span>` : '';
     return `<a class="card" href="#/lugar/${p.id}">
-      <div class="thumb"><img src="${thumb(p)}" alt="${esc(imgAlt(p))}" loading="lazy" width="400" height="250"></div>
+      <div class="thumb"><img src="${thumb(p)}" alt="${esc(imgAlt(p))}" loading="lazy" decoding="async" width="400" height="250" ${imgFallback(p)}></div>${isIll(p) ? '' : `<span class="photo-tag" aria-hidden="true">📷 ${Photos.list(p.id).length}</span>`}
       <div class="body"><h3>${esc(c.name || p.id)}</h3>${c.intro ? `<p>${esc(clip(c.intro, 120))}</p>` : ''}
       <div class="meta">${catChip(effCat(p))}${accessBadge(p.access)}${p.stub ? `<span class="chip">${esc(t('status.pendiente'))}</span>` : ''}${fav}</div></div></a>`;
   }
@@ -197,6 +197,149 @@
   }
 
   function sceneSVG() { return $('#sceneTpl').innerHTML; }
+
+  // ---------- fotografías (detección automática) ----------
+  // Las fotos viven en assets/photos/<id-del-lugar>/ (principal.jpg, foto-01.jpg…).
+  // En GitHub Pages se detectan con UNA consulta pública a la API de GitHub (árbol del repositorio),
+  // sin claves. La lista se guarda en el dispositivo y se revisa como máximo cada 10 minutos.
+  const IMG_RE = /\.(jpe?g|png|webp)$/i;
+  const Photos = {
+    m: store.get('photos', null), // { checked, source, branch, files: { id: [{ name, sha, size }] }, credits: { id: sha } }
+    credits: {},
+    busy: null,
+    repo() {
+      const h = location.hostname;
+      if (!/\.github\.io$/i.test(h)) return null;
+      const owner = h.replace(/\.github\.io$/i, '');
+      const seg = location.pathname.split('/').filter(Boolean)[0];
+      return { owner, repo: seg && !/\.html?$/i.test(seg) ? seg : h };
+    },
+    sig(m) { return m ? JSON.stringify(m.files) + JSON.stringify(m.credits) : ''; },
+    async refresh(force) {
+      if (this.busy) return this.busy;
+      if (!navigator.onLine) return false;
+      const now = Date.now();
+      if (!force && this.m && this.m.checked && now - this.m.checked < 10 * 60 * 1000) return false;
+      if (!force && this.m && this.m.backoff && now < this.m.backoff) return false;
+      this.busy = (async () => {
+        const before = this.sig(this.m);
+        let next = null;
+        const local = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
+        if (!this.repo() && !local) return false; // otros servidores: sin detección automática, sin solicitudes
+        try { next = this.repo() ? await this.fromGitHub() : await this.fromListing(); }
+        catch (e) { console.warn('fotos', e); }
+        if (!next) { if (this.m) { this.m.backoff = now + 60 * 60 * 1000; store.set('photos', this.m); } return 'error'; }
+        next.checked = now; this.m = next; store.set('photos', next);
+        return this.sig(next) !== before;
+      })();
+      try { return await this.busy; } finally { this.busy = null; }
+    },
+    async fromGitHub() {
+      const { owner, repo } = this.repo();
+      const api = `https://api.github.com/repos/${owner}/${repo}`;
+      const get = (u) => fetch(u, { headers: { Accept: 'application/vnd.github+json' }, cache: 'no-store' });
+      let branch = (this.m && this.m.branch) || 'main';
+      let r = await get(`${api}/git/trees/${branch}?recursive=1`);
+      if (r.status === 404) { const info = await get(api); if (!info.ok) return null; branch = (await info.json()).default_branch; r = await get(`${api}/git/trees/${branch}?recursive=1`); }
+      if (!r.ok) return null;
+      const tree = (await r.json()).tree || [];
+      const files = {}, credits = {};
+      tree.forEach((e) => {
+        if (e.type !== 'blob' || !e.path.startsWith('assets/photos/')) return;
+        const parts = e.path.split('/'); if (parts.length !== 4) return;
+        const id = parts[2], fname = parts[3];
+        if (IMG_RE.test(fname)) (files[id] = files[id] || []).push({ name: fname, sha: e.sha.slice(0, 10), size: e.size || 0 });
+        else if (fname.toLowerCase() === 'creditos.txt') credits[id] = e.sha.slice(0, 10);
+      });
+      return { source: 'github', branch, files: this.sortAll(files), credits };
+    },
+    async fromListing() {
+      // Solo para pruebas locales (servidores que muestran el contenido de las carpetas).
+      const top = await fetch('assets/photos/', { cache: 'no-store' }).catch(() => null);
+      if (!top || !top.ok || !/text\/html/.test(top.headers.get('content-type') || '')) return null;
+      const html = await top.text();
+      const dirs = [...html.matchAll(/href="([a-z0-9-]+)\/"/gi)].map((m) => m[1]).filter((d) => P(d));
+      const files = {}, credits = {};
+      await Promise.all(dirs.map(async (id) => {
+        const r = await fetch(`assets/photos/${id}/`, { cache: 'no-store' }).catch(() => null); if (!r || !r.ok) return;
+        const h = await r.text();
+        [...h.matchAll(/href="([^"?#\/]+)"/gi)].map((m) => decodeURIComponent(m[1])).forEach((f) => {
+          if (IMG_RE.test(f)) (files[id] = files[id] || []).push({ name: f, sha: '', size: 0 });
+          else if (f.toLowerCase() === 'creditos.txt') credits[id] = 'local';
+        });
+      }));
+      // versión local según fecha y tamaño (para simular el reemplazo de fotos)
+      await Promise.all(Object.entries(files).flatMap(([id, arr]) => arr.map(async (f) => { const h = await fetch(`assets/photos/${id}/${encodeURIComponent(f.name)}`, { method: 'HEAD', cache: 'no-store' }).catch(() => null); if (h && h.ok) { f.size = +h.headers.get('content-length') || 0; f.sha = (Date.parse(h.headers.get('last-modified') || '') / 1000 || 0).toString(36) + f.size.toString(36); } })));
+      return { source: 'listing', files: this.sortAll(files), credits };
+    },
+    sortAll(files) {
+      const rank = (n) => (/^principal\./i.test(n) ? '0' : '1') + n.toLowerCase();
+      Object.values(files).forEach((arr) => arr.sort((a, b) => rank(a.name).localeCompare(rank(b.name), 'es', { numeric: true })));
+      return files;
+    },
+    url(id, f) { return `assets/photos/${id}/${encodeURIComponent(f.name)}${f.sha ? '?v=' + f.sha : ''}`; },
+    list(id) { return ((this.m && this.m.files && this.m.files[id]) || []).map((f) => ({ ...f, src: this.url(id, f) })); },
+    main(id) { const l = this.list(id); return l.length ? l[0].src : null; },
+    creditsURL(id) { const s = this.m && this.m.credits && this.m.credits[id]; return s ? `assets/photos/${id}/creditos.txt${s !== 'local' ? '?v=' + s : ''}` : null; },
+    async loadCredits(id) {
+      const u = this.creditsURL(id); if (!u) return {};
+      if (this.credits[u]) return this.credits[u];
+      try { const r = await fetch(u); if (!r.ok) return {}; this.credits[u] = parseCredits(await r.text()); } catch { return {}; }
+      return this.credits[u];
+    },
+    bytes(ids) { let n = 0; ids.forEach((id) => this.list(id).forEach((f) => n += f.size || 250000)); return n; },
+    count() { return this.m && this.m.files ? Object.values(this.m.files).reduce((n, a) => n + a.length, 0) : 0; }
+  };
+  // creditos.txt: una línea por foto → archivo | autor | fuente | licencia | época | descripción
+  function parseCredits(txt) {
+    const out = {};
+    txt.split(/\r?\n/).forEach((line) => {
+      const l = line.trim(); if (!l || l.startsWith('#')) return;
+      const [file, author = '', source = '', license = '', era = '', desc = ''] = l.split('|').map((x) => x.trim());
+      if (!file) return;
+      out[file.toLowerCase()] = { author, source, license, era: /hist/i.test(era) ? 'historical' : (/actual|current|atual/i.test(era) ? 'current' : ''), desc };
+    });
+    return out;
+  }
+  function creditText(cr) {
+    if (!cr || !cr.author) return t('photo.credit.pending');
+    if (/^propia$/i.test(cr.author)) return t('photo.own');
+    return [t('photo.by') + ' ' + cr.author, cr.source && t('gallery.origin') + ': ' + cr.source, cr.license && t('gallery.license') + ': ' + cr.license].filter(Boolean).join(' · ');
+  }
+  async function fillCredits(root = document) {
+    const els = $$('[data-photo]', root); if (!els.length) return;
+    const ids = [...new Set(els.map((e) => e.dataset.photo.split('|')[0]))];
+    for (const id of ids) {
+      const cr = await Photos.loadCredits(id);
+      els.filter((e) => e.dataset.photo.split('|')[0] === id).forEach((e) => {
+        const f = e.dataset.photo.split('|')[1].toLowerCase(), c = cr[f] || cr['*'];
+        if (e.tagName === 'IMG') { e.alt = (c && c.desc) || t('photo.alt').replace('{name}', name(id)); return; }
+        const era = c && c.era ? `<span class="chip era ${c.era}">${esc(t('photo.' + c.era))}</span> ` : '';
+        e.innerHTML = `${era}${c && c.desc ? esc(c.desc) + '<br>' : ''}<small>${esc(creditText(c))}</small>`;
+        if (e.dataset.lbi !== undefined) { const it = LB.items[+e.dataset.lbi]; if (it) { it.cap = (c && c.desc ? c.desc + ' — ' : '') + creditText(c); it.alt = (c && c.desc) || it.alt; it.era = c && c.era; } }
+      });
+    }
+  }
+
+  // ---------- visor ampliado (lightbox) ----------
+  const LB = {
+    items: [], i: 0,
+    open(items, i = 0) { this.items = items; this.i = i; this.show(); const lb = $('#lightbox'); lb.classList.add('open'); this.last = document.activeElement; $('.close', lb).focus(); },
+    show() {
+      const lb = $('#lightbox'), it = this.items[this.i]; if (!it) return;
+      const img = $('img', lb); img.classList.remove('zoomed'); img.src = it.src; img.alt = it.alt || '';
+      $('p', lb).innerHTML = `${it.era ? `<span class="chip era ${it.era}">${esc(t('photo.' + it.era))}</span> ` : ''}${esc(it.cap || '')}${this.items.length > 1 ? ` <span class="lbcount">${this.i + 1} ${esc(t('lb.of'))} ${this.items.length}</span>` : ''}`;
+      $$('.lbnav', lb).forEach((b) => b.hidden = this.items.length < 2);
+    },
+    go(d) { if (this.items.length < 2) return; this.i = (this.i + d + this.items.length) % this.items.length; this.show(); },
+    close() { $('#lightbox').classList.remove('open'); this.last && this.last.focus && this.last.focus(); }
+  };
+  async function placeGallery(id, start = 0) {
+    const cr = await Photos.loadCredits(id);
+    const items = Photos.list(id).map((f) => { const c = cr[f.name.toLowerCase()] || cr['*']; return { src: f.src, alt: (c && c.desc) || t('photo.alt').replace('{name}', name(id)), cap: name(id) + ' — ' + (c && c.desc ? c.desc + ' — ' : '') + creditText(c), era: c && c.era }; });
+    if (items.length) LB.open(items, start);
+  }
+  const imgFallback = (p) => `onerror="this.onerror=null;this.src='assets/illustrations/${p.illus || 'town'}.svg'"`;
 
   // ---------- vistas ----------
   const views = {};
@@ -286,7 +429,9 @@
     const children = S.places.filter((x) => x.parent === id);
     const sources = (p.sources || []).map((k) => S.sources[k]).filter(Boolean);
     const v = c.visit || {};
-    const hero = `<div class="placehero"><img src="${thumb(p)}" alt="${esc(imgAlt(p))}" width="800" height="350">${isIll(p) ? `<span class="caption">${esc(t('gallery.illustration'))}</span>` : ''}</div>`;
+    const plist = Photos.list(id);
+    const hero = isIll(p) ? `<div class="placehero"><img src="${thumb(p)}" alt="${esc(imgAlt(p))}" width="800" height="350"><span class="caption">${esc(t('gallery.illustration'))}</span></div>`
+      : `<div class="placehero"><button class="herobtn" data-gal="${id}" data-gi="0" aria-label="${esc(t('photo.open'))}: ${esc(name(id))}"><img src="${thumb(p)}" alt="${esc(imgAlt(p))}" data-photo="${id}|${esc(plist[0].name)}" width="800" height="350" ${imgFallback(p)}></button><span class="caption" data-photo="${id}|${esc(plist[0].name)}"></span>${plist.length > 1 ? `<span class="count">📷 ${plist.length}</span>` : ''}</div>`;
     const heritage = p.heritage ? `${esc(t('place.heritage.' + p.heritage.type))}${p.heritage.decree ? ' · ' + esc(p.heritage.decree) : ''}${p.heritage.date ? ' · ' + esc(fmtDate(p.heritage.date)) : ''}${p.heritage.pending ? ` <span class="unv">(${esc(t('place.heritage.pending'))})</span>` : ''}` : null;
     const statusTxt = p.status ? esc(t('status.' + p.status)) : null;
 
@@ -305,8 +450,7 @@
     const historyHTML = history.length ? history.map((s) => `<h3>${esc(s.t)}</h3><p>${esc(s.b)}</p>`).join('') : (script.length ? script.map((b) => `<p>${esc(b)}</p>`).join('') : `<p class="unv">${esc(p.stub ? t('place.stub') : t('notavailable'))}</p>`);
     const sd = p.salitre;
     const salitre = sd ? acc(t('salitre.title'), factsDl([[t('salitre.owner'), sd.owner ? esc(sd.owner) : null], [t('salitre.built'), sd.built ? esc(sd.built) : null], [t('salitre.period'), sd.period ? esc(sd.period) : null], [t('salitre.prod'), sd.prod1918 === 0 ? esc(t('salitre.noprod')) : (sd.prod1918 ? esc(sd.prod1918.toLocaleString(langInfo().tag) + ' ' + t('salitre.tons')) : null)], [t('salitre.workers'), sd.workers ? esc(sd.workers[0].toLocaleString(langInfo().tag) + ' / ' + sd.workers[1].toLocaleString(langInfo().tag)) : null], ...(sd.crisis1921 ? [[t('salitre.crisis'), '✓']] : [])]) + `<p class="muted"><small>${esc(S.sources.albumdesierto_oficina ? S.sources.albumdesierto_oficina.author : '')}</small></p>`, true) : '';
-    const photos = (p.photos || []);
-    const photoHTML = acc(t('place.photos'), photos.length ? `<div class="gal">${photos.map((ph) => `<figure><button data-zoom="${esc(ph.src)}" data-cap="${esc((ph.author || '') + ' ' + (ph.date || ''))}"><img src="${esc(ph.src)}" alt="${esc(ph.alt || name(id))}" loading="lazy"></button><figcaption>${esc(t('gallery.author'))}: ${esc(ph.author || '—')} · ${esc(t('gallery.date'))}: ${esc(ph.date || '—')} · ${esc(t('gallery.origin'))}: ${esc(ph.origin || '—')} · ${esc(t('gallery.license'))}: ${esc(ph.license || '—')}</figcaption></figure>`).join('')}</div>` : `<div class="slot">${esc(t('place.photos.slot'))}</div>`);
+    const photoHTML = acc(t('place.photos') + (plist.length ? ` (${plist.length})` : ''), plist.length ? `<div class="gal">${plist.map((f, k) => `<figure><button data-gal="${id}" data-gi="${k}" aria-label="${esc(t('photo.open'))} ${k + 1}"><img src="${esc(f.src)}" alt="${esc(t('photo.alt').replace('{name}', name(id)))}" data-photo="${id}|${esc(f.name)}" loading="lazy" decoding="async" ${imgFallback(p)}></button><figcaption data-photo="${id}|${esc(f.name)}"></figcaption></figure>`).join('')}</div>` : `<div class="slot">${esc(t('place.photos.slot'))}<br><small>assets/photos/${id}/principal.jpg</small></div>`, plist.length > 0);
     const timeline = (c.timeline && c.timeline.length) ? acc(t('place.timeline'), `<ol class="timeline">${c.timeline.map((e) => `<li><span class="when">${esc(e.d)}</span>${esc(e.t)}</li>`).join('')}</ol>`) : '';
     const curios = (c.curiosities && c.curiosities.length) ? acc(t('place.curiosities'), `<ul>${c.curiosities.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`) : '';
     const vrow = (k, val) => [t('visit.' + k), val ? esc(val) : null];
@@ -400,7 +544,7 @@
   }
   function makeMap(elId, opts = {}) {
     if (!window.L || !navigator.onLine) return null;
-    const m = L.map(elId, { scrollWheelZoom: false, attributionControl: true }).setView(opts.center || [-23.1, -69.45], opts.zoom || 9);
+    const m = L.map(elId, { scrollWheelZoom: false, attributionControl: true, fadeAnimation: false, zoomAnimation: false, markerZoomAnimation: false }).setView(opts.center || [-23.1, -69.45], opts.zoom || 9);
     L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18, attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' }).addTo(m);
     return m;
   }
@@ -428,7 +572,7 @@
   // ---- rutas ----
   function routeCard(r) {
     const c = (S.content.routes || {})[r.id] || (S.contentEs.routes || {})[r.id] || {};
-    return `<a class="card" href="#/ruta/${r.id}"><div class="thumb"><img src="assets/illustrations/${P(r.places[0]) ? P(r.places[0]).illus : 'town'}.svg" alt="" loading="lazy"></div><div class="body"><h3>${esc(c.name || r.id)}</h3><p>${esc(clip(c.desc || '', 120))}</p><div class="meta"><span class="chip">${esc(t('mode.' + r.mode))}</span><span class="chip">${esc(t('visit.difficulty'))}: ${esc(t('difficulty.' + r.difficulty))}</span>${accessBadge(r.access)}</div></div></a>`;
+    return `<a class="card" href="#/ruta/${r.id}"><div class="thumb">${(() => { const fp = r.places.map(P).find((p) => p && Photos.main(p.id)) || P(r.places[0]); return `<img src="${fp ? thumb(fp) : 'assets/illustrations/town.svg'}" alt="" loading="lazy" decoding="async" ${fp ? imgFallback(fp) : ''}>`; })()}</div><div class="body"><h3>${esc(c.name || r.id)}</h3><p>${esc(clip(c.desc || '', 120))}</p><div class="meta"><span class="chip">${esc(t('mode.' + r.mode))}</span><span class="chip">${esc(t('visit.difficulty'))}: ${esc(t('difficulty.' + r.difficulty))}</span>${accessBadge(r.access)}</div></div></a>`;
   }
   views.routes = () => `<h1 tabindex="-1">${esc(t('routes.title'))}</h1><p class="lead">${esc(t('routes.intro'))}</p><div class="grid">${S.routes.map(routeCard).join('')}</div>
     <p class="notice" style="margin-top:20px">${esc(t('routes.accessible.none'))}</p>${footer()}`;
@@ -458,16 +602,33 @@
     const items = S.gallery.items;
     const used = new Set(items.filter((i) => i.kind !== 'compare').map((i) => i.topic));
     const cmp = items.filter((i) => i.kind === 'compare');
+    const withPhotos = S.places.filter((p) => Photos.list(p.id).length);
+    const filter = store.get('galFilter', 'all');
+    let n = 0;
+    const photoFigs = withPhotos.map((p) => Photos.list(p.id).map((f, k) => `<figure data-era-of="${p.id}|${esc(f.name)}"><button data-gal="${p.id}" data-gi="${k}" aria-label="${esc(t('gallery.zoom'))}: ${esc(name(p.id))}"><img src="${esc(f.src)}" alt="${esc(t('photo.alt').replace('{name}', name(p.id)))}" data-photo="${p.id}|${esc(f.name)}" loading="lazy" decoding="async" ${imgFallback(p)}></button>
+      <figcaption><a href="#/lugar/${p.id}"><strong>${esc(name(p.id))}</strong></a><br><span data-photo="${p.id}|${esc(f.name)}"></span></figcaption></figure>`).join('')).join('');
     return `<h1 tabindex="-1">${esc(t('gallery.title'))}</h1><p class="lead">${esc(t('gallery.intro'))}</p>
+    <section class="section"><h2>${esc(t('gallery.photos'))}</h2>
+    ${withPhotos.length ? `<div class="seg" role="group" aria-label="${esc(t('gallery.photos'))}">${['all', 'current', 'historical'].map((k) => `<button data-galfilter="${k}" aria-pressed="${filter === k}">${esc(t('gallery.filter.' + k))}</button>`).join('')}</div>
+      <div class="gal" id="photoGal" data-filter="${filter}" style="margin-top:12px">${photoFigs}</div>` : `<p class="notice">${esc(t('gallery.nophotos'))}</p>`}</section>
+    <section class="section"><h2>${esc(t('gallery.illustrations'))}</h2>
     <div class="gal">${items.filter((i) => i.kind !== 'compare').map((i) => `<figure><button data-zoom="${esc(i.src)}" data-cap="${esc(galCaption(i))}" aria-label="${esc(t('gallery.zoom'))}: ${esc(name(i.place))}"><img src="${esc(i.src)}" alt="${esc(t('gallery.illustration'))}: ${esc(name(i.place))}" loading="lazy"></button>
       <figcaption><strong>${esc(t('gallery.topic.' + i.topic))}</strong> · ${esc(name(i.place))}<br>${esc(t('gallery.illustration'))}<br>${esc(t('gallery.author'))}: ${esc(i.author)} · ${esc(t('gallery.date'))}: ${esc(i.date)} · ${esc(t('gallery.license'))}: ${esc(i.license)}</figcaption></figure>`).join('')}
-    ${S.gallery.slots.filter((s) => !used.has(s)).map((s) => `<div class="slot"><div><strong>${esc(t('gallery.topic.' + s))}</strong><br>${esc(t('gallery.slot'))}</div></div>`).join('')}</div>
-    <section class="section"><h2>${esc(t('gallery.byplace'))}</h2><p class="muted">${esc(t('place.photos.slot'))}</p><div class="gal">${S.places.filter((p) => !p.stub).map((p) => (p.photos && p.photos.length) ? `<figure><img src="${esc(p.photos[0].src)}" alt="${esc(name(p.id))}" loading="lazy"><figcaption><a href="#/lugar/${p.id}">${esc(name(p.id))}</a></figcaption></figure>` : `<a class="slot" href="#/lugar/${p.id}" style="text-decoration:none;color:inherit"><div><strong>${esc(name(p.id))}</strong><br>${esc(t('gallery.slot'))}</div></a>`).join('')}</div></section>
+    ${S.gallery.slots.filter((s) => !used.has(s)).map((s) => `<div class="slot"><div><strong>${esc(t('gallery.topic.' + s))}</strong><br>${esc(t('gallery.slot'))}</div></div>`).join('')}</div></section>
+    <section class="section"><h2>${esc(t('gallery.byplace'))}</h2><p class="muted">${esc(t('place.photos.slot'))}</p><div class="gal">${S.places.filter((p) => !Photos.list(p.id).length).map((p) => `<a class="slot" href="#/lugar/${p.id}" style="text-decoration:none;color:inherit"><div><strong>${esc(name(p.id))}</strong><br><small>assets/photos/${p.id}/</small></div></a>`).join('')}</div></section>
     ${cmp.map((i) => `<section class="section"><h2>${esc(t('gallery.compare'))}</h2>${i.demo ? `<p class="notice">${esc(t('gallery.compare.demo'))}</p>` : ''}
       <div class="compare" data-compare><img src="${esc(i.before)}" alt="${esc(t('gallery.illustration'))} 1"><img class="after" src="${esc(i.after)}" alt="${esc(t('gallery.illustration'))} 2"><div class="handle"></div>
       <input type="range" min="0" max="100" value="50" aria-label="${esc(t('gallery.compare'))}"></div></section>`).join('')}${footer()}`;
   };
   const galCaption = (i) => `${t('gallery.illustration')} · ${name(i.place)} · ${i.author} (${i.date})`;
+  async function initGallery() {
+    await fillCredits($('#main'));
+    // marca la época para el filtro (actual / histórica)
+    for (const fig of $$('[data-era-of]')) {
+      const [id, f] = fig.dataset.eraOf.split('|'); const cr = await Photos.loadCredits(id); const c = cr[f.toLowerCase()] || cr['*'];
+      fig.dataset.era = (c && c.era) || 'unknown';
+    }
+  }
 
   // ---- favoritos ----
   views.favorites = () => {
@@ -482,70 +643,166 @@
   };
 
   // ---- descargas ----
+  const OFFLINE_CACHE = 'hdlp-offline';
+  const CORE_FILES = ['./', 'index.html', 'styles.css', 'app.js', 'manifest.json', 'data/places.json', 'data/routes.json', 'data/sources.json', 'data/gallery.json', 'vendor/leaflet/leaflet.js', 'vendor/leaflet/leaflet.css'];
   views.offline = () => {
     const cats = ['ferroviario', 'salitrero', 'minero', 'localidad'];
-    const ck = (name, val, label, checked) => `<label><input type="checkbox" name="${name}" value="${esc(val)}" ${checked ? 'checked' : ''}>${label}</label>`;
+    const ck = (nm, val, label, checked) => `<label><input type="checkbox" name="${nm}" value="${esc(val)}" ${checked ? 'checked' : ''}>${label}</label>`;
     const sw = 'serviceWorker' in navigator && 'caches' in window;
+    const pc = Photos.count();
     return `<h1 tabindex="-1">${esc(t('dl.title'))}</h1><p class="lead">${esc(t('dl.intro'))}</p>
     ${sw ? '' : `<p class="notice warn">${esc(t('dl.nosw'))}</p>`}
+    <section class="panel" style="margin:14px 0"><h2 style="margin-top:0">${esc(t('dl.quick'))}</h2>
+      <div class="actions" style="margin:0">
+        <button class="btn" type="button" data-dlpreset="all" ${sw ? '' : 'disabled'}>${icon('download')}${esc(t('dl.preset.all'))}</button>
+        <button class="btn secondary" type="button" data-dlpreset="photos" ${sw && pc ? '' : 'disabled'}>${icon('image')}${esc(t('dl.preset.photos'))} (${pc})</button>
+        <button class="btn secondary" type="button" data-dlpreset="text" ${sw ? '' : 'disabled'}>${icon('book')}${esc(t('dl.preset.text'))}</button>
+      </div>
+      <p class="muted" style="margin:.8em 0 0"><small>${esc(t('photos.checked'))}: <span id="phChecked">${Photos.m && Photos.m.checked ? esc(new Date(Photos.m.checked).toLocaleString(langInfo().tag)) : '—'}</span> · ${pc} ${esc(t('photo.count'))}</small> <button class="btn small ghost" type="button" id="phCheck">${esc(t('photos.check'))}</button></p>
+    </section>
     <form id="dlForm">
+      <h2>${esc(t('dl.custom'))}</h2>
       <fieldset><legend>${esc(t('dl.languages'))}</legend><div class="checks">${LANGS.map((l) => ck('lang', l.code, `${l.flag} ${l.label}`, l.code === S.lang)).join('')}</div></fieldset>
       <fieldset><legend>${esc(t('dl.categories'))}</legend><div class="checks">${cats.map((c) => ck('cat', c, esc(t('cat.' + c)), true)).join('')}</div></fieldset>
       <fieldset><legend>${esc(t('dl.routes'))}</legend><div class="checks">${S.routes.map((r) => ck('route', r.id, esc(((S.content.routes || {})[r.id] || {}).name || r.id), false)).join('')}</div></fieldset>
-      <details class="acc"><summary>${esc(t('dl.places'))}</summary><div class="inner"><div class="checks">${S.places.map((p) => ck('place', p.id, esc(name(p.id)), false)).join('')}</div></div></details>
+      <details class="acc"><summary>${esc(t('dl.places'))}</summary><div class="inner"><div class="checks">${S.places.map((p) => ck('place', p.id, esc(name(p.id)) + (Photos.list(p.id).length ? ` <small class="muted">(${Photos.list(p.id).length} 📷)</small>` : ''), false)).join('')}</div></div></details>
+      <fieldset><legend>${esc(t('place.photos'))}</legend><label class="switch"><input type="checkbox" name="photos" value="1" checked>${esc(t('dl.includePhotos'))}</label></fieldset>
       <fieldset><legend>${esc(t('dl.audio'))}</legend><p class="muted">${esc(t('dl.audio.note'))}</p></fieldset>
       <p class="muted">${esc(t('dl.maps'))}</p>
       <p><strong>${esc(t('dl.size'))}:</strong> <span id="dlSize">…</span></p>
       <div class="actions"><button class="btn" type="submit" ${sw ? '' : 'disabled'}>${icon('download')}${esc(t('dl.start'))}</button>
+        <button class="btn secondary" type="button" id="dlUpdate" ${sw ? '' : 'disabled'}>${esc(t('dl.update'))}</button>
         <button class="btn secondary" type="button" id="dlDelete">${esc(t('dl.delete'))}</button>
         ${S.deferredInstall ? `<button class="btn secondary" type="button" data-install>${esc(t('settings.install'))}</button>` : ''}</div>
-      <progress id="dlProg" value="0" max="100" hidden></progress><p id="dlMsg" aria-live="polite"></p>
     </form>
+    <div class="panel" id="dlPanel" hidden aria-live="polite"><progress id="dlProg" value="0" max="100"></progress>
+      <p style="margin:.5em 0 0"><strong id="dlPct">0 %</strong> · <span id="dlFiles"></span></p><p id="dlMsg" style="margin:.3em 0 0"></p></div>
+    <section class="section"><h2>${esc(t('dl.storage'))}</h2><div id="dlQuota" class="muted">…</div></section>
     <section class="section"><h2>${esc(t('dl.stored'))}</h2><div id="dlStored" class="muted">…</div></section>${footer()}`;
   };
 
-  function selectionURLs(form) {
-    const fd = new FormData(form);
-    const langs = fd.getAll('lang'), cats = new Set(fd.getAll('cat')), routes = fd.getAll('route'), placesSel = new Set(fd.getAll('place'));
-    routes.forEach((rid) => { const r = S.routes.find((x) => x.id === rid); r && r.places.forEach((p) => placesSel.add(p)); });
-    S.places.forEach((p) => { if (cats.has(effCat(p))) placesSel.add(p.id); });
-    const urls = new Set(['./', 'index.html', 'styles.css', 'app.js', 'manifest.json', 'data/places.json', 'data/routes.json', 'data/sources.json', 'data/gallery.json', 'vendor/leaflet/leaflet.js', 'vendor/leaflet/leaflet.css']);
-    langs.forEach((l) => { urls.add(`i18n/ui/${l}.json`); urls.add(`i18n/content/${l}.json`); urls.add(`i18n/narration/${l}.json`); });
-    placesSel.forEach((id) => { const p = P(id); if (!p) return; urls.add(thumb(p)); (p.photos || []).forEach((u) => urls.add(u)); if (p.audio) langs.forEach((l) => p.audio[l] && urls.add(p.audio[l])); });
-    return { urls: [...urls], langs, places: [...placesSel], routes };
+  // Construye la lista de archivos de una selección
+  function buildSelection({ langs, cats = [], routes = [], places = [], photos = true }) {
+    const sel = new Set(places);
+    routes.forEach((rid) => { const r = S.routes.find((x) => x.id === rid); r && r.places.forEach((p) => sel.add(p)); });
+    S.places.forEach((p) => { if (cats.includes(effCat(p))) sel.add(p.id); });
+    const text = new Set(CORE_FILES), img = new Set();
+    langs.forEach((l) => { text.add(`i18n/ui/${l}.json`); text.add(`i18n/content/${l}.json`); text.add(`i18n/narration/${l}.json`); });
+    sel.forEach((id) => {
+      const p = P(id); if (!p) return;
+      text.add(`assets/illustrations/${p.illus || 'town'}.svg`);
+      if (photos) { Photos.list(id).forEach((f) => img.add(f.src)); const cu = Photos.creditsURL(id); cu && text.add(cu); }
+      if (p.audio) langs.forEach((l) => p.audio[l] && img.add(p.audio[l]));
+    });
+    return { langs, places: [...sel], routes, photos, text: [...text], img: [...img] };
   }
-  async function estimateSize(urls) {
+  function formSelection(form) {
+    const fd = new FormData(form);
+    return buildSelection({ langs: fd.getAll('lang'), cats: fd.getAll('cat'), routes: fd.getAll('route'), places: fd.getAll('place'), photos: fd.get('photos') === '1' });
+  }
+  function presetSelection(kind) {
+    const all = S.places.map((p) => p.id);
+    if (kind === 'photos') return buildSelection({ langs: [S.lang], places: all, photos: true }); // todos los lugares: así «Actualizar» incorpora las fotos nuevas
+    return buildSelection({ langs: LANGS.map((l) => l.code), places: all, photos: kind === 'all' });
+  }
+  async function estimateSel(sel) {
     let total = 0;
-    await Promise.all(urls.map(async (u) => { try { const r = await fetch(u, { method: 'HEAD', cache: 'no-store' }); const n = +r.headers.get('content-length'); total += n || 20000; } catch { total += 20000; } }));
+    await Promise.all(sel.text.map(async (u) => { try { const r = await fetch(u, { method: 'HEAD', cache: 'no-store' }); total += +r.headers.get('content-length') || 20000; } catch { total += 20000; } }));
+    const sizes = {}; S.places.forEach((p) => Photos.list(p.id).forEach((f) => sizes[f.src] = f.size || 250000));
+    sel.img.forEach((u) => total += sizes[u] || 250000);
     return total;
   }
-  async function downloadURLs(urls, onProg) {
-    const cache = await caches.open('hdlp-offline');
-    let done = 0, errors = 0;
-    for (const u of urls) {
-      try { const r = await fetch(u, { cache: 'no-cache' }); if (r.ok) await cache.put(u, r.clone()); else errors++; } catch { errors++; }
-      onProg && onProg(++done / urls.length);
+  async function quota() {
+    try { if (navigator.storage && navigator.storage.estimate) { const e = await navigator.storage.estimate(); return { usage: e.usage || 0, quota: e.quota || 0 }; } } catch { }
+    return null;
+  }
+  async function renderQuota() {
+    const el = $('#dlQuota'); if (!el) return;
+    const q = await quota(); let persisted = false;
+    try { persisted = navigator.storage && navigator.storage.persisted ? await navigator.storage.persisted() : false; } catch { }
+    el.innerHTML = (q ? `<p>${esc(t('dl.used'))}: <strong>${fmtBytes(q.usage)}</strong> · ${esc(t('dl.free'))}: <strong>${fmtBytes(Math.max(0, q.quota - q.usage))}</strong></p>` : '') +
+      `<p class="notice ${persisted ? '' : 'warn'}">${esc(persisted ? t('dl.persist.ok') : t('dl.persist.no'))}</p>`;
+  }
+  const DL = { running: false };
+  function dlUI(done, total, msg) {
+    const panel = $('#dlPanel'); if (!panel) return; panel.hidden = false;
+    const pct = total ? Math.round(done / total * 100) : 100;
+    $('#dlProg').value = pct; $('#dlPct').textContent = pct + ' %';
+    $('#dlFiles').textContent = t('dl.files').replace('{n}', done).replace('{m}', total);
+    if (msg) $('#dlMsg').textContent = msg;
+  }
+  async function runDownload(sel, opts = {}) {
+    if (DL.running) return; DL.running = true;
+    try {
+      dlUI(0, 0, t('dl.status.preparing'));
+      const need = await estimateSel(sel); const q = await quota();
+      if (q && q.quota && q.quota - q.usage < need * 1.1) { dlUI(0, 0, t('dl.nospace').replace('{size}', fmtBytes(need))); return; }
+      try { navigator.storage && navigator.storage.persist && await navigator.storage.persist(); } catch { }
+      const cache = await caches.open(OFFLINE_CACHE);
+      const list = [...sel.text, ...sel.img]; let done = 0, errors = 0;
+      dlUI(0, list.length, t('dl.status.downloading'));
+      for (const u of list) {
+        try {
+          const isImg = sel.img.includes(u);
+          if (isImg && await cache.match(u)) { done++; dlUI(done, list.length); continue; } // ya descargada (misma versión)
+          const r = await fetch(u, { cache: 'reload' });
+          if (r.ok) await cache.put(u, r.clone()); else errors++;
+        } catch (e) { errors++; if (e && e.name === 'QuotaExceededError') { dlUI(done, list.length, t('dl.nospace').replace('{size}', fmtBytes(need))); break; } }
+        done++; dlUI(done, list.length);
+      }
+      await cleanupOldPhotoVersions();
+      if (!opts.noRecord) await idb.put({ id: Date.now(), date: Date.now(), langs: sel.langs, places: sel.places, routes: sel.routes, photos: sel.photos, bytes: need, files: list.length }).catch(() => { });
+      dlUI(done, list.length, errors ? t('dl.error') : t('dl.done'));
+      renderStored(); renderQuota();
+    } finally { DL.running = false; }
+  }
+  // Elimina versiones antiguas de fotos reemplazadas (mismo nombre, otra versión)
+  async function cleanupOldPhotoVersions() {
+    if (!Photos.m || !Photos.m.checked || Date.now() - Photos.m.checked > 60 * 60 * 1000) return 0; // sin lista reciente: no se borra nada
+    const cache = await caches.open(OFFLINE_CACHE); const keys = await cache.keys();
+    const current = new Set(), paths = new Set();
+    S.places.forEach((p) => Photos.list(p.id).forEach((f) => { const u = new URL(f.src, location.href); current.add(u.href); paths.add(u.pathname); }));
+    let removed = 0;
+    for (const k of keys) {
+      const u = new URL(k.url);
+      if (!/\/assets\/photos\//.test(u.pathname) || !IMG_RE.test(u.pathname) || current.has(u.href)) continue;
+      // versión antigua de una foto reemplazada, o foto eliminada del repositorio
+      await cache.delete(k); removed++;
     }
-    return errors;
+    return removed;
+  }
+  async function updateDownloads() {
+    if (!navigator.onLine) { dlUI(0, 0, t('toast.offline')); return; }
+    const recs = await idb.all().catch(() => []);
+    if (!recs.length) { dlUI(0, 0, t('dl.nothing')); return; }
+    dlUI(0, 0, t('dl.status.updating'));
+    await Photos.refresh(true);
+    const langs = new Set(), places = new Set(); let photos = false;
+    recs.forEach((r) => { (r.langs || []).forEach((l) => langs.add(l)); (r.places || []).forEach((p) => places.add(p)); if (r.photos !== false) photos = true; });
+    const cache = await caches.open(OFFLINE_CACHE);
+    const sel = buildSelection({ langs: [...langs], places: [...places], photos });
+    let before = 0; for (const u of sel.img) if (await cache.match(u)) before++;
+    const removed = await cleanupOldPhotoVersions();
+    await runDownload(sel, { noRecord: true });
+    const added = sel.img.length - before;
+    $('#dlMsg') && ($('#dlMsg').textContent = t('dl.updated').replace('{n}', Math.max(0, added)).replace('{m}', removed));
   }
   async function renderStored() {
     const el = $('#dlStored'); if (!el) return;
     try {
       const recs = await idb.all();
-      el.innerHTML = recs.length ? `<ul>${recs.map((r) => `<li>${esc(new Date(r.date).toLocaleString(langInfo().tag))}: ${esc(r.langs.join(', ').toUpperCase())} · ${r.places.length} ${esc(t('common.places'))} · ${esc(fmtBytes(r.bytes || 0))}</li>`).join('')}</ul>` : esc(t('fav.none'));
+      el.innerHTML = recs.length ? `<ul>${recs.map((r) => `<li>${esc(new Date(r.date).toLocaleString(langInfo().tag))}: ${esc((r.langs || []).join(', ').toUpperCase())} · ${(r.places || []).length} ${esc(t('common.places'))} · ${r.photos === false ? esc(t('dl.preset.text')) : '📷'} · ${esc(fmtBytes(r.bytes || 0))}</li>`).join('')}</ul>` : esc(t('fav.none'));
     } catch { el.textContent = t('fav.none'); }
   }
   function initOffline() {
     const form = $('#dlForm'); if (!form) return;
-    const upd = async () => { $('#dlSize').textContent = '…'; const sel = selectionURLs(form); const b = await estimateSize(sel.urls); $('#dlSize').textContent = fmtBytes(b); form.dataset.bytes = b; };
-    form.addEventListener('change', upd); upd(); renderStored();
-    form.onsubmit = async (e) => {
-      e.preventDefault(); const sel = selectionURLs(form); const pr = $('#dlProg'); pr.hidden = false; $('#dlMsg').textContent = t('dl.progress');
-      const errors = await downloadURLs(sel.urls, (f) => pr.value = Math.round(f * 100));
-      await idb.put({ id: Date.now(), date: Date.now(), langs: sel.langs, places: sel.places, routes: sel.routes, bytes: +form.dataset.bytes || 0 }).catch(() => { });
-      $('#dlMsg').textContent = errors ? t('dl.error') : t('dl.done'); renderStored();
-    };
-    $('#dlDelete').onclick = async () => { await caches.delete('hdlp-offline'); await idb.clear().catch(() => { }); $('#dlMsg').textContent = t('dl.deleted'); renderStored(); };
+    const upd = async () => { $('#dlSize').textContent = '…'; const b = await estimateSel(formSelection(form)); $('#dlSize').textContent = '≈ ' + fmtBytes(b); };
+    form.addEventListener('change', upd); upd(); renderStored(); renderQuota();
+    form.onsubmit = (e) => { e.preventDefault(); runDownload(formSelection(form)); };
+    $$('[data-dlpreset]').forEach((b) => b.onclick = async () => { const sel = presetSelection(b.dataset.dlpreset); const size = await estimateSel(sel); if (confirm(t('dl.confirm').replace('{size}', fmtBytes(size)).replace('{n}', sel.text.length + sel.img.length))) runDownload(sel); });
+    $('#dlUpdate').onclick = updateDownloads;
+    $('#dlDelete').onclick = async () => { if (!confirm(t('dl.delete.confirm'))) return; await caches.delete(OFFLINE_CACHE); await idb.clear().catch(() => { }); dlUI(0, 0, t('dl.deleted')); renderStored(); renderQuota(); };
+    $('#phCheck').onclick = async () => { $('#phCheck').disabled = true; const r = await Photos.refresh(true); toast(r === 'error' ? t('photos.ratelimit') : (r ? t('photos.found') : t('photos.none'))); route(); };
   }
 
   // ---- información, acerca, fuentes, ajustes ----
@@ -608,12 +865,12 @@
       case undefined: html = views.home(); break;
       case 'explorar': html = views.explore(); break;
       case 'categoria': html = views.category(b); break;
-      case 'lugar': html = views.place(b); after = () => initMiniMap(b); break;
+      case 'lugar': html = views.place(b); after = () => { initMiniMap(b); fillCredits($('#main')); }; break;
       case 'mapa': html = views.map(); after = initMapView; break;
       case 'rutas': html = views.routes(); break;
       case 'ruta': html = views.route(b); after = () => initRouteMap(b); break;
       case 'audioguias': html = views.audio(); break;
-      case 'galeria': html = views.gallery(); break;
+      case 'galeria': html = views.gallery(); after = initGallery; break;
       case 'favoritos': html = views.favorites(); break;
       case 'descargas': html = views.offline(); after = initOffline; break;
       case 'visitantes': html = views.visitors(); break;
@@ -687,7 +944,7 @@
     },
     load(id) {
       this.stop(true); this.id = id; const p = P(id), li = langInfo();
-      $('#plTitle').textContent = name(id); $('#plSub').textContent = `${li.flag} ${li.label}`; $('#plArt').src = thumb(p); $('#plArt').alt = '';
+      $('#plTitle').textContent = name(id); $('#plSub').textContent = `${li.flag} ${li.label}`; $('#plArt').src = thumb(p); $('#plArt').alt = ''; $('#plArt').onerror = function () { this.onerror = null; this.src = `assets/illustrations/${p.illus || 'town'}.svg`; };
       $('#player').classList.add('show'); $('#plSpeed').value = String(S.prefs.rate);
       const file = p.audio && p.audio[S.lang];
       const msg = [];
@@ -789,20 +1046,23 @@
     document.addEventListener('click', async (e) => {
       const el = e.target.closest('button, a'); if (!el) return;
       const d = el.dataset;
-      if (el.hasAttribute('data-close')) { closeDrawers(); $('#lightbox').classList.remove('open'); return; }
+      if (el.hasAttribute('data-close')) { if (el.closest('#lightbox')) { LB.close(); return; } closeDrawers(); return; }
+      if (d.gal) { placeGallery(d.gal, +d.gi || 0); return; }
+      if (el.classList.contains('lbnav')) { LB.go(+d.dir); return; }
+      if (d.galfilter) { store.set('galFilter', d.galfilter); $$('[data-galfilter]').forEach((b) => b.setAttribute('aria-pressed', b === el)); const g = $('#photoGal'); if (g) g.dataset.filter = d.galfilter; return; }
       if (d.listen) { Player.load(d.listen); Player.play(); return; }
       if (d.listenRoute) { const r = S.routes.find((x) => x.id === d.listenRoute); if (r) { Player.load(r.places[0]); Player.play(); } return; }
       if (d.fav) { S.favs.has(d.fav) ? S.favs.delete(d.fav) : S.favs.add(d.fav); persist(); route(); return; }
       if (d.visited) { S.visited.has(d.visited) ? S.visited.delete(d.visited) : S.visited.add(d.visited); persist(); route(); return; }
       if (d.share) { share(d.share); return; }
       if (d.saveroute) { S.savedRoutes.has(d.saveroute) ? S.savedRoutes.delete(d.saveroute) : S.savedRoutes.add(d.saveroute); persist(); route(); return; }
-      if (d.dlroute) { const r = S.routes.find((x) => x.id === d.dlroute); const urls = new Set(['i18n/ui/' + S.lang + '.json', 'i18n/content/' + S.lang + '.json', 'i18n/narration/' + S.lang + '.json']); r.places.forEach((p) => P(p) && urls.add(thumb(P(p)))); toast(t('dl.progress')); const er = await downloadURLs([...urls]); await idb.put({ id: Date.now(), date: Date.now(), langs: [S.lang], places: r.places, routes: [r.id], bytes: 0 }).catch(() => { }); toast(er ? t('dl.error') : t('dl.done')); return; }
+      if (d.dlroute) { const r = S.routes.find((x) => x.id === d.dlroute); toast(t('dl.progress')); await runDownload(buildSelection({ langs: [S.lang], places: r.places, photos: true })); toast(t('dl.done')); return; }
       if (d.loco) { store.set('locoFilter', d.loco); route(); return; }
       if (d.setlang) { await setLang(d.setlang); return; }
       if (d.theme && el.closest('.seg')) { S.prefs.theme = d.theme; persist(); applyPrefs(); route(); return; }
       if (d.scale) { S.prefs.scale = +d.scale; persist(); applyPrefs(); route(); return; }
       if (d.install !== undefined && S.deferredInstall) { S.deferredInstall.prompt(); S.deferredInstall = null; return; }
-      if (d.zoom) { const lb = $('#lightbox'); const img = $('img', lb); img.src = d.zoom; img.alt = d.cap; img.classList.remove('zoomed'); $('p', lb).textContent = d.cap; lb.classList.add('open'); $('.close', lb).focus(); return; }
+      if (d.zoom) { LB.open([{ src: d.zoom, alt: d.cap, cap: d.cap }], 0); return; }
       if (d.filterClear !== undefined) { store.set('filters', []); route(); return; }
       if (el.id === 'locateBtn') { locate(); return; }
       if (el.id === 'resetAll') { if (confirm(t('settings.reset.confirm'))) { Object.keys(localStorage).filter((k) => k.startsWith('hdlp.')).forEach((k) => localStorage.removeItem(k)); location.reload(); } return; }
@@ -822,7 +1082,17 @@
     $('#menuBtn').onclick = () => openDrawer('#drawer');
     $('#langBtn').onclick = () => { $('#langList').innerHTML = `<h2>${esc(t('settings.language'))}</h2><div class="seg" style="flex-direction:column;display:flex">${LANGS.map((l) => `<button data-setlang="${l.code}" data-close aria-pressed="${l.code === S.lang}" lang="${l.tag}" style="min-height:54px">${l.flag} ${l.label}</button>`).join('')}</div>`; openDrawer('#langDialog'); };
     $('#langList').addEventListener('click', async (e) => { const b = e.target.closest('[data-setlang]'); if (b) { e.stopPropagation(); closeDrawers(); await setLang(b.dataset.setlang); } });
-    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { closeDrawers(); $('#lightbox').classList.remove('open'); } });
+    document.addEventListener('keydown', (e) => {
+      const lbOpen = $('#lightbox').classList.contains('open');
+      if (e.key === 'Escape') { if (lbOpen) LB.close(); else closeDrawers(); }
+      if (lbOpen && e.key === 'ArrowRight') LB.go(1);
+      if (lbOpen && e.key === 'ArrowLeft') LB.go(-1);
+    });
+    // deslizar con el dedo en el visor
+    (() => { const lb = $('#lightbox'); let x0 = null, y0 = null;
+      lb.addEventListener('touchstart', (e) => { if (e.touches.length === 1) { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; } }, { passive: true });
+      lb.addEventListener('touchend', (e) => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0; if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) LB.go(dx < 0 ? 1 : -1); x0 = null; }, { passive: true });
+      lb.addEventListener('click', (e) => { if (e.target === lb) LB.close(); }); })();
     // reproductor
     $('#plPlay').onclick = () => Player.toggle(); $('#plStop').onclick = () => Player.stop(); $('#plRestart').onclick = () => Player.restart();
     $('#plBack').onclick = () => Player.jump(-1); $('#plFwd').onclick = () => Player.jump(1); $('#plClose').onclick = () => Player.close();
@@ -859,8 +1129,10 @@
     }
     if (!store.get('welcomed', false)) showWelcome();
     route(); registerSW();
+    const checkPhotos = async () => { const had = Photos.count(); const changed = await Photos.refresh(false); if (changed === true && (had || Photos.count()) && !DL.running) { toast(t('photos.found')); const pos = window.scrollY; route(); window.scrollTo(0, pos); } };
+    checkPhotos(); window.addEventListener('online', checkPhotos); document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') checkPhotos(); });
     if (!navigator.onLine) toast(t('toast.offline'));
   }
-  window.HDLP = { S, Player, route, setLang };
+  window.HDLP = { S, Player, route, setLang, Photos, LB };
   document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', init) : init();
 })();

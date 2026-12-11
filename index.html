@@ -77,8 +77,11 @@
   </section>
 
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Imagen ampliada">
-    <button class="iconbtn close" data-close aria-label="Cerrar"><svg class="icon" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
-    <img alt=""><p></p>
+    <button class="iconbtn close" data-close data-i18n-aria="lb.close" aria-label="Cerrar"><svg class="icon" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <button class="iconbtn lbnav prev" data-dir="-1" data-i18n-aria="lb.prev" aria-label="Fotografía anterior" hidden><svg class="icon" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
+    <img alt="">
+    <button class="iconbtn lbnav next" data-dir="1" data-i18n-aria="lb.next" aria-label="Fotografía siguiente" hidden><svg class="icon" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+    <p></p>
   </div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <div id="welcomeRoot"></div>

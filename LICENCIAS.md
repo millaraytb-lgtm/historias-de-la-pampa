@@ -26,4 +26,7 @@
 - Todas las fuentes consultadas, con autor, año, enlace y fecha de consulta, están en `data/sources.json` y en la sección «Fuentes históricas» de la plataforma. Los textos son redacciones propias basadas en esas fuentes; no reproducen fragmentos extensos.
 
 ## Fotografías
-- Esta versión no incluye fotografías. Toda fotografía futura debe registrar autor, procedencia, fecha y licencia o autorización en `data/gallery.json`.
+- El paquete no incluye fotografías: se agregan en `assets/photos/<lugar>/`.
+- Los créditos se registran en `assets/photos/<lugar>/creditos.txt` (`archivo | autor | fuente | licencia | época | descripción`).
+- Solo las fotografías marcadas como `propia` se muestran como «Fotografía: Millaray Torres Barraza | Phaxsi Warmi». Las fotografías de otras personas muestran su autor, procedencia y licencia y nunca se atribuyen automáticamente a Phaxsi Warmi. Si falta el registro aparece «Crédito fotográfico pendiente de registrar».
+- No se usan imágenes generadas artificialmente como fotografías de los lugares.

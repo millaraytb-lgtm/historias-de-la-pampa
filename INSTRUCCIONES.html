@@ -24,6 +24,7 @@
 <header><h1>Historias de la Pampa – Guía paso a paso</h1><p>Para publicar, usar y actualizar la plataforma sin conocimientos de programación.</p></header>
 <main>
 <nav aria-label="Índice"><ol>
+  <li><a href="#v120"><strong>Actualizar a la v1.2.0 (fotografías)</strong></a></li>
   <li><a href="#v110"><strong>Actualizar a la v1.1.0 (mismo repositorio)</strong></a></li>
   <li><a href="#abrir">Abrir y probar la plataforma</a></li>
   <li><a href="#servidor">Probar con un servidor local</a></li>
@@ -44,6 +45,16 @@
   <li><a href="#audio">Reemplazar o incorporar audios</a></li>
 </ol></nav>
 
+<h2 id="v120">Actualizar a la v1.2.0 (mismo repositorio, misma dirección y mismo QR)</h2>
+<ol>
+  <li>Descomprime <code>historias-de-la-pampa-v1.2.0-solo-cambios.zip</code>.</li>
+  <li>En tu repositorio de GitHub presiona <strong>Add file → Upload files</strong>.</li>
+  <li>Selecciona <strong>todo el contenido</strong> de la carpeta descomprimida (incluidas las carpetas <code>assets</code> e <code>i18n</code>) y arrástralo. GitHub reemplaza los archivos existentes y crea las 38 carpetas de fotos.</li>
+  <li>Presiona <strong>Commit changes</strong> y espera el ✓ verde en la pestaña <strong>Actions</strong>.</li>
+  <li>Abre la aplicación: los teléfonos con la app instalada verán el aviso de nueva versión; recarga. Favoritos, idioma, preferencias y audioguías escuchadas se conservan.</li>
+</ol>
+<p class="tip">Si prefieres, puedes subir el ZIP completo (<code>historias-de-la-pampa-v1.2.0.zip</code>) de la misma forma: no borres el repositorio ni lo renombres. Para administrar las fotos, abre <code>MANUAL-FOTOGRAFIAS.html</code>.</p>
+
 <h2 id="v110">Actualizar la plataforma ya publicada (sin crear otro repositorio)</h2>
 <p>Tu plataforma ya está en <code>https://millaraytb-lgtm.github.io/historias-de-la-pampa/</code>. Para instalar la versión 1.1.0 manteniendo la misma dirección y el mismo código QR:</p>
 <ol>
@@ -57,7 +68,7 @@
 <h3>Guiones de las audioguías</h3>
 <p>Desde la versión 1.1.0, cada audioguía tiene un guion propio en <code>i18n/narration/es.json</code> (y <code>en</code>, <code>pt</code>, <code>fr</code>). Cada lugar es una lista de párrafos. Puedes editar ahí la narración sin tocar la ficha escrita. Las fuentes se muestran solo en la ficha, nunca en el audio.</p>
 <h3>Fotografías por lugar</h3>
-<p>Para agregar fotos reales a una ficha, súbelas a <code>assets/photos/</code> y en <code>data/places.json</code> agrega al lugar: <code>"photos": [ { "src": "assets/photos/mausoleo-2026.webp", "author": "Millaray Torres Barraza", "date": "2026", "origin": "Archivo personal", "license": "Uso autorizado", "alt": "Mausoleo de los bomberos de Caracoles" } ]</code>. La primera foto reemplazará automáticamente a la ilustración.</p>
+<p>Para agregar fotos reales a una ficha, súbelas a la carpeta del lugar en <code>assets/photos/&lt;lugar&gt;/</code> con el nombre <code>principal.jpg</code> (y <code>foto-01.jpg</code>, <code>foto-02.jpg</code>… para la galería). La aplicación las detecta sola: no hay que editar código ni archivos JSON. Los créditos se escriben en el <code>creditos.txt</code> de cada carpeta. Todo el detalle está en <a href="MANUAL-FOTOGRAFIAS.html">MANUAL-FOTOGRAFIAS.html</a>.</p>
 
 <h2 id="abrir">1. Abrir y probar la plataforma</h2>
 <p>Descomprime el archivo ZIP. Verás una carpeta llamada <code>historias-de-la-pampa</code>. Dentro está <code>index.html</code>, que es la página principal.</p>
@@ -159,8 +170,8 @@
 <h2 id="fotos">14. Modificar fotografías</h2>
 <ol>
   <li>Usa solo fotos propias, de dominio público o con permiso escrito. Optimízalas a formato WebP o JPG de unos 1600 px de ancho (por ejemplo con <a href="https://squoosh.app">squoosh.app</a>, gratuito).</li>
-  <li>Súbelas a <code>assets/photos/</code> con un nombre simple, por ejemplo <code>chacabuco-teatro-2026.webp</code>.</li>
-  <li>En <code>data/places.json</code>, agrega al lugar: <code>"photo": "assets/photos/chacabuco-teatro-2026.webp"</code>. Esa foto reemplazará a la ilustración.</li>
+  <li>Súbelas a la carpeta del lugar, por ejemplo <code>assets/photos/chacabuco/principal.jpg</code> (ver la tabla en <a href="MANUAL-FOTOGRAFIAS.html#tabla">MANUAL-FOTOGRAFIAS.html</a>).</li>
+  <li>Escribe el crédito en <code>creditos.txt</code> de esa carpeta. La foto reemplazará a la ilustración en pocos minutos, sin editar nada más.</li>
   <li>Para la galería, agrega una entrada en <code>data/gallery.json</code> con autor, fecha, procedencia y licencia. Para el comparador antes/después usa <code>"kind": "compare"</code> con <code>"before"</code> y <code>"after"</code>.</li>
 </ol>
 

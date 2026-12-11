@@ -1,4 +1,4 @@
-# Historias de la Pampa · Audioguía patrimonial (v1.1.0)
+# Historias de la Pampa · Audioguía patrimonial (v1.2.0)
 
 **Escucha el pasado, descubre el territorio.**
 
@@ -23,7 +23,8 @@ Una iniciativa de **Phaxsi Warmi** · Creación y dirección: **Millaray Torres 
 | `assets/logos/` | Logotipos (originales intactos en `originales/` y copias optimizadas). |
 | `assets/icons/`, `favicon.*` | Ícono simplificado de la app (no reemplaza el logotipo). |
 | `assets/illustrations/` | Ilustraciones originales en SVG (identificadas como ilustraciones). |
-| `assets/photos/`, `audio/` | Carpetas preparadas para fotografías y audios futuros. |
+| `assets/photos/<lugar>/` | Fotografías por lugar (`principal.jpg`, `foto-01.jpg`…) y `creditos.txt`. Detección automática; ver `MANUAL-FOTOGRAFIAS.html`. |
+| `audio/` | Carpeta preparada para audios futuros. |
 | `maps/` | Mapa esquemático propio (SVG) para consulta e impresión. |
 | `fonts/`, `vendor/` | Tipografías y bibliotecas libres alojadas localmente. |
 | `material-difusion/` | Propuesta de letrero (sin QR hasta tener la URL definitiva). |

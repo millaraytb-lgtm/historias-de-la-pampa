@@ -1,8 +1,9 @@
-# Carpeta de fotografías
+# Fotografías de Historias de la Pampa
 
-Vacía en la versión 1.0.0. Usa solo fotografías propias, de dominio público, con licencia compatible o con autorización escrita.
-- Formato recomendado: WebP o JPG, 1600 px de ancho, menos de 400 KB.
-- Nombre sugerido: `<lugar>-<detalle>-<año>.webp`.
-- Registra autor, procedencia, fecha y licencia en `data/gallery.json`.
-- Para usarla como imagen principal de una ficha: `"photo": "assets/photos/archivo.webp"` en `data/places.json`.
-- No uses imágenes generadas por inteligencia artificial como si fueran fotografías históricas.
+Cada lugar tiene su propia carpeta (`assets/photos/<carpeta>/`). Sube allí:
+
+- `principal.jpg` – foto principal.
+- `foto-01.jpg`, `foto-02.jpg`… – fotos adicionales.
+- `creditos.txt` – créditos y descripciones (ya está creado en cada carpeta, con instrucciones).
+
+La aplicación detecta las fotos automáticamente en GitHub Pages. Ver `MANUAL-FOTOGRAFIAS.html`.

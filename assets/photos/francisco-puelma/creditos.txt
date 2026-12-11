@@ -1,0 +1,27 @@
+# CRÉDITOS DE LAS FOTOGRAFÍAS – Oficina Salitrera Francisco Puelma
+# Carpeta: assets/photos/francisco-puelma/
+#
+# CÓMO NOMBRAR LAS FOTOS DE ESTA CARPETA
+#   principal.jpg  → foto principal (tarjetas, ficha, mapa, reproductor)
+#   foto-01.jpg, foto-02.jpg, foto-03.jpg… → fotos adicionales de la galería
+#   Formatos admitidos: .jpg .jpeg .png .webp (en minúsculas de preferencia)
+#
+# CÓMO ESCRIBIR LOS CRÉDITOS (una línea por foto, datos separados por | )
+#   archivo | autor | fuente | licencia | época | descripción
+#
+#   autor:  escribe  propia  si la foto es tuya. Se mostrará:
+#           "Fotografía: Millaray Torres Barraza | Phaxsi Warmi"
+#           Si es de otra persona, escribe su nombre completo.
+#   fuente: archivo, museo o sitio de origen (vacío si es propia).
+#   licencia: por ejemplo "Uso autorizado", "Dominio público", "CC BY 4.0".
+#   época:  actual  o  histórica
+#   descripción: frase breve de lo que se ve (la leen los lectores de pantalla).
+#
+#   Puedes escribir * en lugar del nombre del archivo para aplicar
+#   los mismos datos a todas las fotos de esta carpeta.
+#   Las líneas que empiezan con # no se leen. Si una foto no tiene línea,
+#   la aplicación mostrará "Crédito fotográfico pendiente de registrar".
+#
+# EJEMPLOS (borra el # del comienzo para activarlos):
+# principal.jpg | propia | | | actual | Vista general del lugar al atardecer
+# foto-01.jpg | Nombre del autor | Archivo o museo | Uso autorizado | histórica | Trabajadores frente al edificio hacia 1920

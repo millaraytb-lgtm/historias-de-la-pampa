@@ -933,23 +933,6 @@
    "commune": "probable"
   },
   {
-   "id": "chela",
-   "cat": "salitrero",
-   "group": "salitreras",
-   "illus": "nitrate",
-   "stub": true,
-   "status": "pendiente",
-   "coords": null,
-   "gmaps": false,
-   "access": "grey",
-   "a11y": "unverified",
-   "sources": [
-    "prc_patrimonio",
-    "herencia_croata"
-   ],
-   "commune": "pendiente"
-  },
-  {
    "id": "sargento-aldea",
    "cat": "salitrero",
    "group": "salitreras",

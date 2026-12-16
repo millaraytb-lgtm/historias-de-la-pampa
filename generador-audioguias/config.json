@@ -1,0 +1,18 @@
+{
+  "version_proceso": 2,
+  "nota": "Voces aprobadas por Millaray Torres Barraza el 16-12-2026. Si se cambia algo aquí, las audioguías afectadas se regeneran solas.",
+  "voces": {
+    "es": { "motor": "piper", "modelo": "es_MX-claude-high", "velocidad": 1.0, "descripcion": "Claude · Piper · español latinoamericano (México)", "licencia": "Apache-2.0" },
+    "en": { "motor": "kokoro", "modelo": "af_heart", "velocidad": 0.9, "idioma_espeak": "en-us", "descripcion": "Heart · Kokoro-82M · inglés (EE. UU.)", "licencia": "Apache-2.0" },
+    "pt": { "motor": "kokoro", "modelo": "pf_dora", "velocidad": 0.9, "idioma_espeak": "pt-br", "descripcion": "Dora · Kokoro-82M · portugués (Brasil)", "licencia": "Apache-2.0" },
+    "fr": { "motor": "kokoro", "modelo": "ff_siwis", "velocidad": 0.9, "idioma_espeak": "fr-fr", "descripcion": "Siwis · Kokoro-82M · francés", "licencia": "Apache-2.0" }
+  },
+  "pausas": { "inicio": 0.35, "entre_oraciones": 0.45, "entre_parrafos": 1.0, "final": 0.3 },
+  "audio": { "volumen_lufs": -16, "pico_dbtp": -1.5, "rango_lra": 11, "mp3_kbps": 64, "frecuencia_hz": 24000, "canales": 1 },
+  "modelos": {
+    "kokoro-v1.0.onnx": { "url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx", "sha256": "7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5" },
+    "voices-v1.0.bin": { "url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin", "sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d" },
+    "es_MX-claude-high.onnx": { "url": "https://huggingface.co/rhasspy/piper-voices/resolve/58a8b9408e89ae616f72cdef2df05ebce43aa58d/es/es_MX/claude/high/es_MX-claude-high.onnx", "sha256": "3ef40a71ea63852cd8ab7e6fa7d2ecdcfa67a0b47c9c48e3f10e02ee02083ea0" },
+    "es_MX-claude-high.onnx.json": { "url": "https://huggingface.co/rhasspy/piper-voices/resolve/58a8b9408e89ae616f72cdef2df05ebce43aa58d/es/es_MX/claude/high/es_MX-claude-high.onnx.json", "sha256": "1afc81f703c0e4cb3b4d7c0dca096b8b54a98806807f0170cf5eb5557723c12d" }
+  }
+}

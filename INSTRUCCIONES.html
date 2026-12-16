@@ -21,9 +21,11 @@
 </style>
 </head>
 <body>
-<header><h1>Historias de la Pampa – Guía paso a paso</h1><p>Para publicar, usar y actualizar la plataforma sin conocimientos de programación.</p></header>
+<header><h1>Historias de la Pampa – Guía paso a paso (v2.1.0)</h1><p>Para publicar, usar y actualizar la plataforma sin conocimientos de programación.</p></header>
 <main>
 <nav aria-label="Índice"><ol>
+  <li><a href="#v200"><strong>Versión 2.1.0: audioguías narradas y dominio oficial; probar y publicar</strong></a></li>
+  <li><a href="#qr-permanente"><strong>Mantener el dominio siempre activo</strong></a></li>
   <li><a href="#v120"><strong>Actualizar a la v1.2.0 (fotografías)</strong></a></li>
   <li><a href="#v110"><strong>Actualizar a la v1.1.0 (mismo repositorio)</strong></a></li>
   <li><a href="#abrir">Abrir y probar la plataforma</a></li>
@@ -32,7 +34,6 @@
   <li><a href="#subir">Subir los archivos</a></li>
   <li><a href="#pages">Activar GitHub Pages</a></li>
   <li><a href="#url">Obtener la dirección pública</a></li>
-  <li><a href="#qr">Generar el código QR definitivo</a></li>
   <li><a href="#iphone">Instalar en iPhone</a></li>
   <li><a href="#android">Instalar en Android</a></li>
   <li><a href="#pc">Instalar en computadores</a></li>
@@ -45,7 +46,90 @@
   <li><a href="#audio">Reemplazar o incorporar audios</a></li>
 </ol></nav>
 
-<h2 id="v120">Actualizar a la v1.2.0 (mismo repositorio, misma dirección y mismo QR)</h2>
+<h2 id="v200">Versión 2.1.0: audioguías narradas y dominio oficial; probar y publicar sin perder el dominio</h2>
+<p class="tip">La versión 2.1.0 trae las <strong>152 audioguías narradas</strong> en cuatro idiomas, con el texto resaltado mientras se escuchan, y su actualización automática. Incluye además todo lo preparado antes: el nuevo diseño, el panel de administración (<code>admin.html</code>), audios MP3, el Pasaporte con GPS, Memorias, Actividades, el nuevo logotipo e ícono, el botón <strong>«Instalar audioguía»</strong> y la adaptación al dominio oficial <strong>https://historiasdelapampa.cl</strong>. Se publica <strong>en el mismo repositorio</strong> <code>historias-de-la-pampa</code>: el dominio y su configuración no cambian. La plataforma no contiene generadores ni secciones de códigos QR.</p>
+
+<h3>A. Antes de empezar: revisa que el dominio esté bien configurado</h3>
+<ol>
+  <li>En GitHub, abre el repositorio <code>historias-de-la-pampa</code> → <strong>Settings → Pages</strong>. Debe decir <em>«Your site is live at https://historiasdelapampa.cl/»</em>, el campo <strong>Custom domain</strong> debe mostrar <code>historiasdelapampa.cl</code> con un ✓ verde y <strong>Enforce HTTPS</strong> debe estar marcado.</li>
+  <li>En la lista de archivos del repositorio debe existir un archivo llamado <code>CNAME</code>. Ábrelo: su único contenido debe ser <code>historiasdelapampa.cl</code>. <strong>No lo borres ni lo edites nunca.</strong> Es el archivo que une el repositorio con tu dominio.</li>
+  <li>Guarda un respaldo del sitio actual: <strong>Code → Download ZIP</strong> (además del <code>historias-de-la-pampa-v1.2.0-respaldo.zip</code> que te entregué).</li>
+</ol>
+<div class="warn"><strong>Importante:</strong> los paquetes de esta versión <strong>no incluyen</strong> el archivo <code>CNAME</code>, a propósito. Así, al subirlos, GitHub conserva el tuyo tal como está, y el repositorio de pruebas no intenta usar tu dominio (lo que provocaría un conflicto). No agregues un dominio personalizado al repositorio de pruebas.</div>
+
+<h3>Los archivos de esta versión</h3>
+<p>Descomprime <code>historias-de-la-pampa-v2.1.0-para-subir.zip</code>. Contiene carpetas numeradas. GitHub acepta hasta 100 archivos por carga, así que <strong>cada carpeta es una carga</strong> y deben subirse <strong>en este orden</strong>:</p>
+<ol>
+  <li><code>1-audio-parte-1</code>, <code>2-audio-parte-2</code>, <code>3-audio-parte-3</code> y <code>4-audio-parte-4</code>: las 152 audioguías y sus tiempos, en cuatro grupos de lugares.</li>
+  <li><code>5-programa</code>: la aplicación, los textos corregidos, el generador de audioguías y la automatización. <strong>Siempre al final.</strong> Así, cuando la automatización se active por primera vez, encontrará todas las audioguías al día y no regenerará nada.</li>
+</ol>
+<p>En cada carga: abre la carpeta, selecciona <strong>todo su contenido</strong> (la carpeta <code>assets</code> o los archivos y carpetas que haya) y arrástralo a la página de GitHub <strong>Add file → Upload files</strong>. GitHub mantiene las rutas (por ejemplo <code>assets/audio/baquedano/es.mp3</code>).</p>
+<div class="warn">La carpeta <code>5-programa</code> incluye la carpeta oculta <code>.github</code> (la automatización). En Mac se muestra con <strong>Cmd + Mayús + .</strong> en el Finder. En Windows, activa «Elementos ocultos» en la pestaña Vista. Si después de subirla no aparece <code>.github/workflows/audioguias.yml</code> en GitHub, créala a mano: <strong>Add file → Create new file</strong>, escribe como nombre <code>.github/workflows/audioguias.yml</code>, pega el contenido del archivo <code>PEGAR-audioguias.yml.txt</code> (incluido en <code>5-programa</code>) y presiona <strong>Commit changes</strong>.</div>
+
+<h3>B. Probar en un repositorio de pruebas (sin tocar el sitio oficial)</h3>
+<ol>
+  <li>En GitHub, presiona <strong>+ → New repository</strong>. Nombre: <code>historias-de-la-pampa-pruebas</code>. Público. Sin README. <strong>Create repository</strong>.</li>
+  <li>Sube primero, una por una, las cuatro carpetas de audio (sección anterior). Luego descomprime <code>historias-de-la-pampa-v2.1.0.zip</code> (proyecto completo) y sube su contenido en dos cargas: (1) la carpeta <code>assets</code> <strong>sin</strong> la subcarpeta <code>audio</code> (ya subida); (2) todo lo demás, incluidas las carpetas ocultas <code>.github</code> y <code>.nojekyll</code>.</li>
+  <li><strong>Settings → Pages → Branch: main / (root) → Save</strong>. Deja vacío el campo <em>Custom domain</em>. En 1 a 3 minutos tendrás la dirección de prueba: <code>https://millaraytb-lgtm.github.io/historias-de-la-pampa-pruebas/</code>.</li>
+  <li><strong>Settings → Actions → General</strong>: deja permitidas las acciones y, en «Workflow permissions», marca <strong>Read and write permissions</strong> → <strong>Save</strong>.</li>
+  <li>Ábrela en tu celular y computador y revisa la lista de verificación (sección E). Para probar el panel en ese sitio, crea una llave limitada al repositorio de pruebas.</li>
+</ol>
+<p class="warn">No compartas la dirección del sitio de pruebas: es solo para revisar. Cuando termines, puedes eliminar ese repositorio (Settings → Danger Zone → Delete).</p>
+
+<h3>C. Publicar la versión 2.1.0 en el sitio oficial</h3>
+<ol>
+  <li>En el repositorio <code>historias-de-la-pampa</code>: <strong>Settings → Actions → General</strong>. Permite las acciones y, en «Workflow permissions», marca <strong>Read and write permissions</strong> → <strong>Save</strong>.</li>
+  <li>Sube en orden las carpetas <code>1-audio-parte-1</code> a <code>4-audio-parte-4</code>, una carga cada una. Usa <strong>Add file → Upload files</strong> y, como descripción, «Audioguías parte 1», «parte 2», etc. → <strong>Commit changes</strong>.</li>
+  <li>Al final, sube el contenido de <code>5-programa</code> con la descripción «Versión 2.1.0» → <strong>Commit changes</strong>. GitHub reemplaza los archivos y agrega los nuevos. Conserva tus fotografías y el archivo <code>CNAME</code>.</li>
+  <li>Espera el ✓ verde en la pestaña <strong>Actions</strong>: aparecen «pages build and deployment» y «Audioguías». La de audioguías debe terminar indicando <em>Generadas: 0</em>, es decir, todo al día.</li>
+  <li>Vuelve a <strong>Settings → Pages</strong> y confirma que sigue diciendo <code>historiasdelapampa.cl</code> con ✓ y <strong>Enforce HTTPS</strong> marcado. Abre el archivo <code>CNAME</code> y confirma que sigue intacto.</li>
+  <li><strong>Obligatorio:</strong> elimina del repositorio el generador de QR y el material de letreros, que ya no forman parte de la plataforma. Si no los borras, seguirían visibles en la dirección pública. Abre cada uno en GitHub y usa <strong>⋯ → Delete file</strong>: <code>qr.html</code>, <code>vendor/qrcode/qrcode.js</code>, <code>material-difusion/README.md</code> y <code>material-difusion/propuesta-letrero-A4-sin-QR.jpg</code>. Si existe otro archivo dentro de <code>vendor/qrcode/</code> o <code>material-difusion/</code>, bórralo también. Comprueba que <code>https://historiasdelapampa.cl/qr.html</code> ya no muestra el generador: debe llevarte al inicio.</li>
+  <li>Opcional: elimina los demás archivos que esta versión ya no usa (ver las listas en <code>AVANCES.md</code>). Si no lo haces, no pasa nada: solo ocupan espacio. <strong>Nunca borres <code>CNAME</code>, <code>index.html</code>, <code>404.html</code> ni <code>.nojekyll</code>.</strong></li>
+</ol>
+
+<h3>D. Cloudflare: que todos vean la versión nueva de inmediato</h3>
+<ol>
+  <li>Entra a <strong>dash.cloudflare.com</strong> → tu dominio <code>historiasdelapampa.cl</code>.</li>
+  <li>Si los registros DNS del dominio tienen la <strong>nube naranja</strong> (Proxied), Cloudflare guarda copias de los archivos. Después de cada publicación ve a <strong>Caching → Configuration → Purge Everything</strong> y confirma. Si la nube está gris (DNS only), este paso no es necesario.</li>
+  <li>Verifica que esté <strong>desactivado</strong> <em>Rocket Loader</em> (en <strong>Speed → Optimization</strong>): modifica los scripts y puede impedir que la aplicación funcione sin conexión.</li>
+  <li>No cambies los registros DNS, los servidores de nombres ni el modo SSL/TLS que ya están funcionando.</li>
+</ol>
+<p>No hace falta que nadie reinstale la aplicación: los teléfonos que ya la tienen cargan la versión nueva solos al abrirla (se recarga una vez). Favoritos, idioma, preferencias, audioguías escuchadas y descargas se conservan.</p>
+
+<h3>E. Lista de verificación (en el sitio de pruebas y, al final, en historiasdelapampa.cl)</h3>
+<ul>
+  <li><strong>Dominio:</strong> abre https://historiasdelapampa.cl en al menos tres teléfonos (Android y iPhone). Debe abrir la audioguía con el candado de HTTPS. Si tu código QR externo apunta a esta dirección, pruébalo también.</li>
+  <li><strong>Dirección antigua:</strong> abre <code>https://millaraytb-lgtm.github.io/historias-de-la-pampa/</code>. GitHub debe llevarte solo a https://historiasdelapampa.cl.</li>
+  <li><strong>Instalación en Android</strong> (Chrome): en la bienvenida o en el inicio toca <strong>«Instalar audioguía»</strong>. Debe aparecer la ventana de instalación del sistema; confirma con «Instalar». El ícono nuevo debe aparecer en la pantalla de inicio y la app debe abrirse sin la barra del navegador. Después, la invitación a instalar ya no debe aparecer.</li>
+  <li><strong>Instalación en iPhone</strong> (Safari): toca <strong>«Instalar audioguía»</strong>. Se muestran los 3 pasos con dibujos; síguelos (Compartir → Agregar a pantalla de inicio → Agregar, con «Abrir como app web» activado). Abre la app desde el ícono: no debe mostrar la barra de Safari ni la invitación a instalar, y debe sugerir descargar los contenidos para usarlos sin conexión.</li>
+  <li><strong>Audioguías:</strong> en varios lugares y en los cuatro idiomas, presiona «Escuchar». Debe decir «Narración con voz sintética»; al abrir el reproductor, el párrafo que se escucha se resalta. Toca otro párrafo: la narración salta ahí. Prueba pausar, retroceder y avanzar.</li>
+  <li><strong>Actualización automática:</strong> en el panel, cambia una palabra de la narración en español de un lugar y guarda. En <strong>Actions → Audioguías</strong> verás que se genera solo esa audioguía (<em>Generadas: 1</em>). Unos minutos después, la audioguía del sitio dice el texto nuevo.</li>
+  <li><strong>Sin conexión:</strong> en la app instalada, <strong>Sin conexión → Descargar</strong>. Luego activa el modo avión y recorre fichas, fotos, audios y mapa esquemático.</li>
+  <li><strong>Compartir:</strong> envía https://historiasdelapampa.cl por WhatsApp o publícalo en Facebook: debe aparecer la vista previa con el logotipo. Si Facebook muestra una vista antigua, usa <a href="https://developers.facebook.com/tools/debug/">developers.facebook.com/tools/debug</a> → «Scrape Again».</li>
+  <li><strong>Fotografías y audios:</strong> en <strong>Sin conexión → Buscar fotografías nuevas</strong>. Deben aparecer las fotos y los MP3 que hayas subido. Antes, en el dominio propio la detección automática no funcionaba; desde esta versión sí.</li>
+  <li><strong>Inicio, fichas, reproductor, Pasaporte, Actividades, Memorias:</strong> como en la versión 2.0 (validar visita, respaldo, trivia, memoria, reproductor que se abre y se cierra).</li>
+  <li><strong>Panel:</strong> <code>https://historiasdelapampa.cl/admin.html</code> con tu llave. Edita un texto de prueba, guarda, revisa en el sitio y luego revierte en «Historial».</li>
+  <li><strong>Dirección inexistente:</strong> abre <code>https://historiasdelapampa.cl/cualquier-cosa</code>. Debe llevarte al inicio de la audioguía.</li>
+</ul>
+
+<h3>F. Volver a la versión anterior si algo falla</h3>
+<p>En GitHub, abre <strong>Commits</strong>, entra al cambio «Versión 2.1.0» y usa <strong>Revert</strong> si está disponible. O sube de la misma forma el contenido de <code>historias-de-la-pampa-v1.2.0-respaldo.zip</code>. En ambos casos el archivo <code>CNAME</code> no se toca y el dominio sigue funcionando. Después, en Cloudflare, <strong>Purge Everything</strong>.</p>
+
+<h3 id="qr-permanente">G. Mantener el dominio siempre activo</h3>
+<p>La dirección <code>https://historiasdelapampa.cl</code> es permanente: ninguna actualización de la plataforma la cambia, así que todo lo que apunte a ella (tus placas, tu material gráfico, enlaces compartidos) sigue funcionando. Para que funcione durante años:</p>
+<ul>
+  <li><strong>Renueva el dominio en NIC Chile antes de su vencimiento.</strong> Se puede renovar en cualquier momento antes de vencer, sumando hasta un máximo de 10 años de vigencia. Mantén al día el correo de contacto del dominio, para recibir los avisos. Si vence, hay 30 días para restaurarlo pagando la tarifa de restauración; después se elimina y otra persona podría inscribirlo.</li>
+  <li>No borres el archivo <code>CNAME</code>, no quites el dominio en <strong>Settings → Pages</strong> y no elimines el repositorio. Puedes actualizar cuantas veces quieras subiendo archivos.</li>
+  <li>Mantén <code>index.html</code> en la raíz del repositorio (es la página de inicio del dominio).</li>
+  <li>No cambies los servidores de nombres ni borres los registros DNS de GitHub en Cloudflare, y conserva el acceso a tu cuenta de Cloudflare.</li>
+  <li>Si algún día cambiaras de servicio de alojamiento, basta con que historiasdelapampa.cl siga apuntando a la plataforma: el material impreso no se tiene que cambiar.</li>
+</ul>
+
+<h3>H. Personas que usaban la dirección antigua (github.io)</h3>
+<p>GitHub redirige automáticamente la dirección antigua al dominio oficial, así que los enlaces viejos siguen funcionando. Los navegadores guardan los datos de cada dirección por separado. Por eso, quien marcó favoritos en la versión 1.2 desde la dirección antigua no los verá en el dominio nuevo. El Pasaporte con sellos es nuevo en la versión 2.0, así que no se pierden sellos. Quien instaló la app desde la dirección antigua puede borrarla e instalarla de nuevo desde historiasdelapampa.cl con el botón «Instalar audioguía».</p>
+<p>El manual completo del panel está en <a href="MANUAL-ADMINISTRACION.html">MANUAL-ADMINISTRACION.html</a>.</p>
+
+<h2 id="v120">Actualizar a la v1.2.0 (mismo repositorio y misma dirección)</h2>
 <ol>
   <li>Descomprime <code>historias-de-la-pampa-v1.2.0-solo-cambios.zip</code>.</li>
   <li>En tu repositorio de GitHub presiona <strong>Add file → Upload files</strong>.</li>
@@ -64,7 +148,7 @@
   <li>Escribe un mensaje como «Versión 1.1.0» y presiona <strong>Commit changes</strong>.</li>
   <li>Espera uno o dos minutos y abre tu dirección pública. En los teléfonos donde la app ya estaba instalada aparecerá el aviso de nueva versión; basta con recargar.</li>
 </ol>
-<p class="tip">No borres ni renombres el repositorio: así la dirección y el código QR impreso siguen funcionando. No es necesario volver a activar GitHub Pages.</p>
+<p class="tip">No borres ni renombres el repositorio: así la dirección sigue funcionando. No es necesario volver a activar GitHub Pages.</p>
 <h3>Guiones de las audioguías</h3>
 <p>Desde la versión 1.1.0, cada audioguía tiene un guion propio en <code>i18n/narration/es.json</code> (y <code>en</code>, <code>pt</code>, <code>fr</code>). Cada lugar es una lista de párrafos. Puedes editar ahí la narración sin tocar la ficha escrita. Las fuentes se muestran solo en la ficha, nunca en el audio.</p>
 <h3>Fotografías por lugar</h3>
@@ -115,23 +199,16 @@
 <h2 id="url">6. Obtener la dirección web pública</h2>
 <p>Después de uno o dos minutos, recarga la página <strong>Settings → Pages</strong>. Aparecerá un recuadro «Your site is live at…» con una dirección como:</p>
 <pre>https://TU-USUARIO.github.io/historias-de-la-pampa/</pre>
+<p>En este proyecto la dirección oficial es el dominio propio <strong>https://historiasdelapampa.cl</strong>, configurado en <strong>Settings → Pages → Custom domain</strong> (ver la sección <a href="#v200">Versión 2.1.0</a>).</p>
 <p>Ábrela en el celular y en el computador para comprobar que todo funciona.</p>
 
-<h2 id="qr">7. Generar el código QR definitivo</h2>
-<ol>
-  <li>Abre tu plataforma publicada y entra a <strong>Configuración → Código QR y material de difusión</strong> (o directamente <code>…/qr.html</code>).</li>
-  <li>La dirección pública aparecerá escrita automáticamente. Revísala y presiona <strong>Generar código QR</strong>.</li>
-  <li>Descarga el <strong>PNG</strong> (para documentos e imprenta) o el <strong>SVG</strong> (para diseño profesional, se amplía sin perder calidad).</li>
-  <li>Descarga el <strong>letrero A4</strong> o usa <strong>Imprimir o guardar PDF</strong>.</li>
-  <li>Antes de imprimir en grande, prueba el código con al menos tres teléfonos distintos.</li>
-</ol>
-<div class="warn">No cambies el nombre del repositorio después de imprimir el QR: la dirección cambiaría y el código dejaría de funcionar.</div>
-
 <h2 id="iphone">8. Instalar en iPhone o iPad</h2>
-<ol><li>Abre la dirección en <strong>Safari</strong>.</li><li>Toca el botón <strong>Compartir</strong> (cuadrado con flecha).</li><li>Elige <strong>Agregar a pantalla de inicio</strong> y luego <strong>Agregar</strong>.</li></ol>
+<ol><li>Abre <code>historiasdelapampa.cl</code> en <strong>Safari</strong>.</li><li>Toca <strong>«Instalar audioguía»</strong> en la bienvenida, en el inicio o en el menú: la aplicación muestra los pasos con dibujos.</li><li>Toca <strong>Compartir</strong> (cuadrado con flecha; en iOS 26 primero toca <strong>⋯</strong> junto a la barra de dirección), elige <strong>Agregar a pantalla de inicio</strong>, deja activado <strong>Abrir como app web</strong> y toca <strong>Agregar</strong>.</li></ol>
+<p class="muted">Si la página se abrió dentro de Instagram, Facebook u otra aplicación, primero hay que abrir la página en Safari: la propia audioguía lo indica.</p>
 
 <h2 id="android">9. Instalar en Android</h2>
-<ol><li>Abre la dirección en <strong>Chrome</strong>.</li><li>Toca el menú <strong>⋮</strong> y elige <strong>Instalar aplicación</strong> o <strong>Agregar a la pantalla principal</strong>.</li><li>También puede aparecer el botón <strong>Instalar aplicación</strong> en Configuración dentro de la plataforma.</li></ol>
+<ol><li>Abre <code>historiasdelapampa.cl</code> en <strong>Chrome</strong>, Edge o Samsung Internet.</li><li>Toca <strong>«Instalar audioguía»</strong> y confirma con <strong>Instalar</strong> en la ventana del sistema.</li><li>Si el navegador no muestra esa ventana, la audioguía indica los pasos manuales: menú <strong>⋮</strong> → <strong>Instalar app</strong> o <strong>Agregar a la pantalla principal</strong>.</li></ol>
+<p>La instalación es gratuita y opcional, no necesita cuenta ni tienda de aplicaciones, y la app se actualiza sola.</p>
 
 <h2 id="pc">10. Instalar en computadores</h2>
 <p>En <strong>Chrome</strong> o <strong>Edge</strong> (Windows, Mac o Linux), abre la dirección y presiona el ícono de instalar que aparece a la derecha de la barra de direcciones (una pantalla con una flecha). En Safari para Mac (versión 17 o superior): menú Archivo → <strong>Añadir al Dock</strong>.</p>
@@ -145,6 +222,7 @@
 <p><strong>Límites honestos:</strong> el mapa base de OpenStreetMap requiere internet. Las audioguías usan la voz del dispositivo: funcionan sin internet solo si el teléfono tiene voces instaladas localmente (en iPhone: Ajustes → Accesibilidad → Contenido leído → Voces; en Android: Ajustes → Accesibilidad → Texto a voz → instalar datos de voz).</p>
 
 <h2 id="actualizar">12. Actualizar contenidos</h2>
+<p class="tip">Desde la versión 2.0, la forma recomendada es el panel de administración (<code>admin.html</code>), sin editar archivos: ver <a href="MANUAL-ADMINISTRACION.html">MANUAL-ADMINISTRACION.html</a>. Lo que sigue explica cómo hacerlo directamente en GitHub.</p>
 <p>Toda la información está en archivos de texto (JSON) que puedes editar directamente en GitHub: abre el archivo, presiona el lápiz ✏️, edita y presiona <strong>Commit changes</strong>.</p>
 <ul>
   <li><code>data/places.json</code>: lista de lugares, categoría, coordenadas, clasificación de acceso y accesibilidad, fuentes.</li>
@@ -187,6 +265,7 @@
 </ul>
 
 <h2 id="audio">17. Reemplazar o incorporar archivos de audio</h2>
+<p class="tip">Versión 2.0: sube los MP3 desde el panel (Audioguías) o a <code>assets/audio/&lt;lugar&gt;/&lt;idioma&gt;.mp3</code> (por ejemplo <code>assets/audio/chacabuco/es.mp3</code>). La aplicación los detecta sola y deja de usar la voz del dispositivo para ese idioma.</p>
 <p>Esta versión usa la voz del dispositivo. Si en el futuro grabas o generas archivos MP3 con licencia de uso público:</p>
 <ol>
   <li>Súbelos a <code>audio/es/</code>, <code>audio/en/</code>, <code>audio/pt/</code> o <code>audio/fr/</code> (ejemplo: <code>audio/es/chacabuco.mp3</code>).</li>

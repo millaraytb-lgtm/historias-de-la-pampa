@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es-CL" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://api.github.com; img-src 'self' data: blob: https://raw.githubusercontent.com https://*.tile.openstreetmap.org https://tile.openstreetmap.org; media-src 'self' blob: https://raw.githubusercontent.com; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <title>Panel de administración · Historias de la Pampa</title>
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="assets/icons/icon-32.png" type="image/png" sizes="32x32">
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="admin/admin.css">
+</head>
+<body class="admin">
+  <a class="skip" href="#adm-main">Saltar al contenido</a>
+  <div id="app" aria-live="polite"><p style="padding:40px">Cargando el panel…</p></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <noscript><p style="padding:20px">El panel de administración necesita JavaScript.</p></noscript>
+  <script src="vendor/leaflet/leaflet.js"></script>
+  <script src="stamps.js"></script>
+  <script src="admin/admin.js"></script>
+</body>
+</html>

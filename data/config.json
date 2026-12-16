@@ -1,0 +1,23 @@
+{
+  "version": "2.0.0",
+  "cover": {
+    "alt": {
+      "es": "",
+      "en": "",
+      "pt": "",
+      "fr": ""
+    }
+  },
+  "gps": {
+    "radius": 300,
+    "radiusGeneral": 2000,
+    "maxAccuracy": 150,
+    "nearbyKm": 15
+  },
+  "memorias": {
+    "formUrl": ""
+  },
+  "home": {
+    "featured": 5
+  }
+}

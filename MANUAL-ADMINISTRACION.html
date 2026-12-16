@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manual del panel de administración · Historias de la Pampa 2.0</title>
+<style>
+  @font-face { font-family: "Inter"; src: url("fonts/inter-latin-400-normal.woff2") format("woff2"); font-weight: 400; }
+  @font-face { font-family: "Inter"; src: url("fonts/inter-latin-600-normal.woff2") format("woff2"); font-weight: 600; }
+  @font-face { font-family: "Playfair Display"; src: url("fonts/playfair-display-latin-600-normal.woff2") format("woff2"); font-weight: 600; }
+  body { font-family: Inter, "Segoe UI", system-ui, Arial, sans-serif; line-height: 1.65; color: #25211D; background: #F5EFE4; margin: 0; }
+  header { background: #25211D; color: #F5EFE4; padding: 30px 20px; }
+  header .in, main { max-width: 900px; margin: 0 auto; }
+  header h1 { margin: 0; font-family: "Playfair Display", Georgia, serif; font-weight: 600; font-size: 2.1rem; }
+  header p { margin: .4em 0 0; color: #CFC3B2; }
+  main { padding: 20px 20px 80px; }
+  h2 { font-family: "Playfair Display", Georgia, serif; font-weight: 600; color: #733F30; border-bottom: 1px solid #D6C3A8; padding-bottom: 6px; margin-top: 2.4em; }
+  h3 { color: #5E554C; margin-bottom: .3em; }
+  a { color: #8C4A2B; }
+  code { background: #EFE3CF; padding: 1px 6px; border-radius: 6px; font-size: .92em; }
+  .tip { background: #FFFDF9; border-left: 4px solid #C9962B; padding: 10px 14px; border-radius: 10px; margin: 12px 0; }
+  .warn { background: #fbe4e1; border-left: 4px solid #A33A2C; padding: 10px 14px; border-radius: 10px; margin: 12px 0; }
+  .ok { background: #e7f1e4; border-left: 4px solid #3F7D4E; padding: 10px 14px; border-radius: 10px; margin: 12px 0; }
+  .step { display: flex; gap: 14px; background: #FFFDF9; border: 1px solid #E6DACA; border-radius: 14px; padding: 12px 16px; margin: 10px 0; }
+  .n { flex: none; width: 32px; height: 32px; border-radius: 50%; background: #9A5432; color: #fff; display: grid; place-items: center; font-weight: 700; }
+  table { border-collapse: collapse; width: 100%; background: #FFFDF9; font-size: .92rem; }
+  th, td { border: 1px solid #E6DACA; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #25211D; color: #F5EFE4; }
+  nav ol { columns: 2; } @media (max-width: 640px) { nav ol { columns: 1; } }
+</style>
+</head>
+<body>
+<header><div class="in"><h1>Manual del panel de administración</h1><p>Historias de la Pampa 2.0 · Una iniciativa de Phaxsi Warmi · Para administrar la plataforma sin modificar el código.</p></div></header>
+<main>
+<nav aria-label="Índice"><ol>
+  <li><a href="#que">Qué es el panel y cómo funciona</a></li>
+  <li><a href="#llave">Crear tu llave de acceso (una vez)</a></li>
+  <li><a href="#entrar">Entrar y salir del panel</a></li>
+  <li><a href="#guardar">Guardar y publicar los cambios</a></li>
+  <li><a href="#lugares">Lugares patrimoniales</a></li>
+  <li><a href="#fotos">Fotografías y portada</a></li>
+  <li><a href="#audio">Audioguías MP3</a></li>
+  <li><a href="#rutas">Rutas y categorías</a></li>
+  <li><a href="#pasaporte">Pasaporte, sellos y GPS</a></li>
+  <li><a href="#memorias">Memorias de la comunidad</a></li>
+  <li><a href="#documentos">Documentos históricos</a></li>
+  <li><a href="#actividades">Actividades educativas</a></li>
+  <li><a href="#fuentes">Fuentes, créditos y traducciones</a></li>
+  <li><a href="#historial">Historial y cómo deshacer</a></li>
+  <li><a href="#seguridad">Seguridad</a></li>
+  <li><a href="#limites">Límites gratuitos y problemas frecuentes</a></li>
+</ol></nav>
+
+<h2 id="que">1. Qué es el panel y cómo funciona</h2>
+<p>El panel está en <code>admin.html</code>, dentro de la misma plataforma: <a href="https://historiasdelapampa.cl/admin.html">historiasdelapampa.cl/admin.html</a>. No aparece en los menús de la aplicación y los buscadores no lo indexan.</p>
+<p>Todo el contenido vive en archivos del repositorio de GitHub (carpetas <code>data/</code>, <code>i18n/</code> y <code>assets/</code>). Cuando guardas, el panel escribe esos archivos directamente en GitHub con tu llave personal, y GitHub Pages actualiza el sitio público en <strong>1 a 3 minutos</strong>. No hay servidores, bases de datos externas ni costos.</p>
+<div class="ok">Cada guardado queda registrado en el historial de GitHub con fecha, autor y descripción, y se puede revertir.</div>
+
+<h2 id="llave">2. Crear tu llave de acceso (una sola vez)</h2>
+<div class="step"><span class="n">1</span><div>Inicia sesión en GitHub y abre <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">github.com/settings/personal-access-tokens/new</a> (Settings → Developer settings → Personal access tokens → <em>Fine-grained tokens</em> → Generate new token).</div></div>
+<div class="step"><span class="n">2</span><div><strong>Token name:</strong> «Panel Historias de la Pampa». <strong>Expiration:</strong> por ejemplo 1 año (anota la fecha para renovarla).</div></div>
+<div class="step"><span class="n">3</span><div><strong>Repository access → Only select repositories</strong> y elige <code>historias-de-la-pampa</code>. Si usas también el repositorio de pruebas, puedes crear otra llave para él.</div></div>
+<div class="step"><span class="n">4</span><div><strong>Permissions → Repository permissions → Contents → Read and write</strong>. No marques ningún otro permiso.</div></div>
+<div class="step"><span class="n">5</span><div>Presiona <strong>Generate token</strong> y copia la llave (empieza con <code>github_pat_</code>). GitHub no la vuelve a mostrar: guárdala en un gestor de contraseñas.</div></div>
+<div class="warn">La llave equivale a una contraseña para modificar el sitio. No la compartas, no la envíes por chat ni la pegues en documentos. Si crees que alguien la vio, elimínala en GitHub y crea otra.</div>
+
+<h2 id="entrar">3. Entrar y salir del panel</h2>
+<p>Abre <code>admin.html</code>. Los campos «Usuario», «Repositorio» y «Rama» se completan solos cuando abres el panel desde GitHub Pages. Pega tu llave y presiona <strong>Entrar al panel</strong>.</p>
+<ul><li>Por defecto, la llave se olvida al cerrar la pestaña. Marca «Recordar en este dispositivo» solo en tu equipo personal.</li>
+<li>Presiona <strong>Salir</strong> al terminar.</li>
+<li>Si la llave expiró, el panel lo indicará: crea una nueva (paso 2).</li></ul>
+
+<h2 id="guardar">4. Guardar y publicar los cambios</h2>
+<p>Los cambios se acumulan y aparece abajo una barra con la cantidad de archivos modificados. Escribe una descripción breve (por ejemplo «Fotos de Chacabuco») y presiona <strong>Guardar y publicar</strong>. Todo se guarda en un solo cambio. <strong>Descartar</strong> deshace lo que no has guardado.</p>
+<div class="tip">Si cierras la pestaña con cambios sin guardar, el navegador te avisará.</div>
+
+<h2 id="lugares">5. Lugares patrimoniales</h2>
+<p>En <strong>Lugares patrimoniales</strong> verás los 38 lugares, con sus fotos, audios y traducciones. Presiona <strong>Editar</strong>. Cada ficha tiene pestañas:</p>
+<table><thead><tr><th>Pestaña</th><th>Qué se edita</th></tr></thead><tbody>
+<tr><td>Datos generales</td><td>Categoría, grupo, lugar contenedor, estado, conservación, pertenencia a la comuna, destacado en la portada, ficha en preparación, declaratoria (Monumento Histórico, decreto y fecha), datos técnicos de locomotoras.</td></tr>
+<tr><td>Textos e historia</td><td>Por idioma: nombre, otros nombres, introducción, secciones de historia, línea de tiempo, datos curiosos y recomendaciones de seguridad. En inglés, portugués y francés se muestra el texto en español como referencia.</td></tr>
+<tr><td>Visita y accesibilidad</td><td>Clasificación de acceso (🟢🟡🔴⚪), accesibilidad, filtros de búsqueda e información de visita por idioma (cómo llegar, horarios, valores, caminos, baños, contacto, duración, dificultad…). Deja en blanco lo no verificado.</td></tr>
+<tr><td>Ubicación</td><td>Coordenadas (escribiéndolas o haciendo clic en el mapa), precisión y botón de Google Maps. Usa solo coordenadas verificadas.</td></tr>
+<tr><td>Narración</td><td>Guion de la audioguía por idioma (párrafos). Es lo que lee la voz del dispositivo y la transcripción del reproductor. Sin referencias bibliográficas.</td></tr>
+<tr><td>Fuentes</td><td>Fuentes que respaldan la ficha.</td></tr>
+<tr><td>Eliminar</td><td>Elimina el lugar en todos los idiomas, sus fotos y audios, y lo quita de rutas y pasaporte (hay que escribir su identificador para confirmar).</td></tr></tbody></table>
+<p><strong>Nuevo lugar:</strong> botón «+ Nuevo lugar». Indica el nombre (el identificador se propone solo), la categoría y, si corresponde, el lugar contenedor. Se crea su carpeta de fotos. Mientras no tenga textos, la aplicación lo muestra «en preparación».</p>
+<div class="warn">No inventes información. Si un dato no está verificado, déjalo en blanco y agrega la fuente cuando lo esté.</div>
+
+<h2 id="fotos">6. Fotografías y portada</h2>
+<div class="step"><span class="n">1</span><div>Abre <strong>Fotografías y portada</strong> y elige el lugar (o «Portada de inicio»).</div></div>
+<div class="step"><span class="n">2</span><div>Indica si la foto es <strong>propia</strong> o de <strong>otra persona</strong> y su <strong>época</strong> (actual o histórica). Arrastra las fotos o presiona «Elegir fotografías».</div></div>
+<div class="step"><span class="n">3</span><div>El panel las optimiza solo (máximo 2000 px por lado, alrededor de 500 KB) y las nombra: la primera es <code>principal.jpg</code> y las siguientes <code>foto-01.jpg</code>, <code>foto-02.jpg</code>…</div></div>
+<div class="step"><span class="n">4</span><div>Completa en cada foto el autor, la fuente, la licencia y la descripción (texto alternativo). Si escribes «propia», la aplicación muestra «Fotografía: Millaray Torres Barraza | Phaxsi Warmi». Las fotos de otras personas nunca se atribuyen a Phaxsi Warmi.</div></div>
+<div class="step"><span class="n">5</span><div>Puedes <strong>Usar como principal</strong>, <strong>Reemplazar</strong> o <strong>Eliminar</strong> cada foto. Luego <strong>Guardar y publicar</strong>.</div></div>
+<p><strong>Portada de inicio:</strong> usa una fotografía horizontal (ideal 2400 × 1350 px) y escribe su descripción en los cuatro idiomas. Si no hay portada, la aplicación usa la foto de un lugar destacado o la ilustración identificada como tal.</p>
+<div class="tip">También puedes seguir subiendo fotos directamente en GitHub, como explica <a href="MANUAL-FOTOGRAFIAS.html">MANUAL-FOTOGRAFIAS.html</a>. Ambas formas son compatibles.</div>
+
+<h2 id="audio">7. Audioguías narradas (MP3)</h2>
+<p>Las 38 audioguías ya están narradas en los cuatro idiomas con las voces aprobadas: Claude (Piper) en español, y Heart, Dora y Siwis (Kokoro) en inglés, portugués y francés. Mientras se escuchan, la aplicación resalta cada párrafo del texto.</p>
+<h3>Actualizar una audioguía: solo cambia el texto</h3>
+<div class="step"><span class="n">1</span><div>Entra a <strong>Lugares</strong>, abre el lugar y la pestaña de la <strong>narración</strong> del idioma que quieres cambiar. Corrige o amplía el texto y presiona <strong>Guardar y publicar</strong>.</div></div>
+<div class="step"><span class="n">2</span><div>GitHub vuelve a generar automáticamente <strong>solo esa audioguía</strong>, con la misma voz y configuración. Puedes seguir el avance en el repositorio, pestaña <strong>Actions → Audioguías</strong>; tarda entre 5 y 15 minutos. Al terminar se publica sola.</div></div>
+<div class="step"><span class="n">3</span><div>Para un <strong>lugar nuevo</strong>, basta con escribir sus narraciones: sus cuatro audioguías se crean solas.</div></div>
+<div class="tip">Separa el texto en párrafos breves: cada párrafo es un punto de la audioguía al que el visitante puede saltar tocándolo.</div>
+<h3>Rehacer una audioguía a mano</h3>
+<p>En GitHub: <strong>Actions → Audioguías → Run workflow</strong>. En «lugar» escribe el identificador (por ejemplo <code>pique-chela</code>) y, si quieres, el idioma (<code>es</code>, <code>en</code>, <code>pt</code> o <code>fr</code>). Presiona <strong>Run workflow</strong>.</p>
+<h3>Nombres que se pronuncian mal</h3>
+<p>Edita en GitHub <code>generador-audioguias/pronunciacion.json</code>. Para que un nombre chileno se lea en español también en los otros idiomas, agrégalo a <code>nombres_en_espanol</code>. Al guardar, se rehacen solo las audioguías que contienen ese nombre. Para casos especiales, en <code>fonemas</code> se escribe la pronunciación exacta; pide ayuda si lo necesitas.</p>
+<h3>Grabaciones propias</h3>
+<ul><li>En <strong>Audioguías (MP3)</strong>, cada celda indica si el audio es <em>sintético</em> o <em>grabado</em>. Con <strong>Reemplazar</strong> puedes subir una narración grabada por una persona. Se recomienda MP3 de 64 a 128 kbps y menos de 8 MB.</li>
+<li>El generador nunca reemplaza una grabación propia. En ese caso el texto se muestra completo, sin resaltado por párrafos.</li>
+<li>Para volver a la voz sintética: usa <strong>Quitar</strong>, guarda y luego ejecuta <strong>Run workflow</strong> con ese lugar.</li></ul>
+<h3>Si la automatización no funciona</h3>
+<p>En el repositorio: <strong>Settings → Actions → General</strong>. Debe estar permitido ejecutar acciones, y en «Workflow permissions» debe estar marcado <strong>Read and write permissions</strong>. Si una ejecución aparece en rojo en <strong>Actions</strong>, ábrela: el mensaje indica el problema. Las audioguías existentes siguen funcionando.</p>
+
+<h2 id="rutas">8. Rutas y categorías</h2>
+<p><strong>Rutas turísticas:</strong> crea o edita rutas: modalidad (a pie, en vehículo, virtual), dificultad, acceso, lugares en orden (con flechas para reordenar) y textos en cuatro idiomas (nombre, descripción, tiempo estimado y seguridad).</p>
+<p><strong>Categorías:</strong> nombre y descripción en cuatro idiomas, color, ilustración y si es principal. Solo se pueden eliminar categorías que no use ningún lugar.</p>
+
+<h2 id="pasaporte">9. Pasaporte, sellos y GPS</h2>
+<p>Los visitantes obtienen el sello de un lugar presionando <strong>«Estuve aquí»</strong> en su ficha, o «Validar visita» en el pasaporte. La aplicación consulta la ubicación <strong>una sola vez</strong>, compara la distancia y, si está dentro del radio, agrega el sello. La ubicación no se guarda ni se envía a ningún servidor, y no hay seguimiento permanente.</p>
+<table><thead><tr><th>Ajuste</th><th>Para qué sirve</th><th>Valor inicial</th></tr></thead><tbody>
+<tr><td>Radio de validación</td><td>Distancia máxima al lugar para obtener el sello.</td><td>300 m</td></tr>
+<tr><td>Radio para zona general</td><td>Para lugares con coordenadas de «zona general».</td><td>2000 m</td></tr>
+<tr><td>Precisión mínima exigida</td><td>Si el GPS es menos preciso que esto, se pide intentar al aire libre.</td><td>150 m</td></tr>
+<tr><td>Distancia «Cerca de ti»</td><td>Radio para sugerir lugares cercanos al abrir la aplicación (solo si el visitante lo autoriza).</td><td>15 km</td></tr></tbody></table>
+<p>Al presionar un sello puedes cambiar su forma, ícono, tinta, texto y año, ver una vista previa y definir un radio propio para ese lugar.</p>
+<h3>Puntos de validación seguros</h3>
+<p>Los lugares de <strong>acceso restringido</strong> (🔴) o sin coordenadas no se validan en el lugar mismo. Para ellos agrega uno o más <strong>puntos de validación</strong> en un sitio seguro y autorizado (un mirador, la oficina de turismo, un punto del camino), con su nombre, coordenadas y radio. En el panel, cada sello indica «✓ validable» o «✗ sin punto de validación».</p>
+<div class="tip">Sin conexión, el GPS del teléfono funciona igual: el sello se registra en el dispositivo. Los visitantes pueden descargar un respaldo, recuperar su progreso en otro dispositivo y descargar su pasaporte como imagen de recuerdo.</div>
+
+<h2 id="memorias">10. Memorias de la comunidad (con aprobación previa)</h2>
+<h3>Crear el formulario (gratis)</h3>
+<div class="step"><span class="n">1</span><div>Entra a <a href="https://forms.google.com" target="_blank" rel="noopener">forms.google.com</a> con tu cuenta de Google y crea un formulario en blanco: «Comparte tu memoria de la pampa».</div></div>
+<div class="step"><span class="n">2</span><div>Agrega estas preguntas: <em>Nombre o seudónimo</em> · <em>Contacto</em> (opcional; solo para ti) · <em>Tipo de aporte</em> (Fotografía / Testimonio / Recuerdo) · <em>Año</em> · <em>Lugar</em> · <em>Título</em> · <em>Descripción o testimonio</em> · <em>Archivo</em> (pregunta «Subir archivo», opcional) · <em>Autorización</em> (casilla obligatoria: «Autorizo la publicación en Historias de la Pampa y declaro tener derecho a compartir este material»).</div></div>
+<div class="step"><span class="n">3</span><div>En la pestaña <strong>Respuestas</strong>, vincula una hoja de cálculo. Copia el enlace del formulario («Enviar» → 🔗) y pégalo en el panel, en <strong>Memorias → Formulario</strong>. Aparecerá el botón «Abrir el formulario» en la aplicación.</div></div>
+<div class="tip">Para subir archivos, Google exige que la persona tenga una cuenta de Google. Quien no la tenga puede enviar solo el texto y compartir la foto por otro medio.</div>
+<h3>Revisar y aprobar</h3>
+<div class="step"><span class="n">1</span><div>En tu hoja de respuestas: <strong>Archivo → Descargar → Valores separados por comas (.csv)</strong>.</div></div>
+<div class="step"><span class="n">2</span><div>En el panel, <strong>Memorias → Cargar respuestas (.csv)</strong>. Se listan los aportes pendientes (los datos quedan solo en tu navegador).</div></div>
+<div class="step"><span class="n">3</span><div>Presiona <strong>Aprobar…</strong>: se crea la ficha del aporte con los datos. Revísala, descarga la foto desde Drive (enlace «Ver archivo») y adjúntala, elige la época y confirma la casilla de autorización. <strong>Descartar</strong> lo oculta de la lista.</div></div>
+<div class="step"><span class="n">4</span><div><strong>Guardar y publicar</strong>. Solo se muestran aportes con la autorización marcada y estado «Publicado». Puedes ocultarlos o eliminarlos cuando quieras.</div></div>
+<div class="warn">No publiques datos de contacto ni información sensible de terceros. Publica solo con autorización expresa y nunca contenido ficticio.</div>
+
+<h2 id="documentos">11. Documentos históricos</h2>
+<p>Agrega documentos digitalizados (PDF o imágenes, hasta 25 MB) o enlaces a archivos externos, con título en hasta cuatro idiomas, año, autor, procedencia, licencia y descripción. Aparecen en <em>Memorias → Documentos</em>.</p>
+
+<h2 id="actividades">12. Actividades educativas</h2>
+<p>La aplicación genera automáticamente <strong>trivia</strong> (10 preguntas por partida) y <strong>memoria</strong> (pares) con los datos verificados de las fichas, en el idioma del visitante:</p>
+<ul><li><strong>Fácil:</strong> categoría de cada lugar y lugares de cada ruta.</li><li><strong>Medio:</strong> años de los hitos de la línea de tiempo.</li><li><strong>Difícil:</strong> a qué lugar corresponde un hito y qué decreto protege cada monumento.</li></ul>
+<p>Al completar fichas y líneas de tiempo, las preguntas crecen solas. En <strong>Actividades educativas</strong> puedes agregar preguntas propias por nivel, con hasta cuatro opciones en cada idioma, la respuesta correcta y una explicación.</p>
+
+<h2 id="fuentes">13. Fuentes, créditos y traducciones</h2>
+<p><strong>Fuentes y créditos:</strong> agrega, edita o elimina fuentes (título, autor, año, enlace y qué respaldan). Si eliminas una fuente usada, se quita de las fichas.</p>
+<p><strong>Traducciones:</strong> todos los textos de la interfaz en los cuatro idiomas, con buscador y filtro «Solo faltantes». También se listan las fichas que aún no tienen traducción, con enlace directo a su pestaña de textos.</p>
+
+<h2 id="historial">14. Historial y cómo deshacer</h2>
+<p>En <strong>Historial de cambios</strong> verás los últimos cambios. <strong>Revertir</strong> crea un nuevo cambio que devuelve los archivos afectados a su estado anterior (incluidas fotos y audios). También puedes ver cada cambio en GitHub.</p>
+
+<h2 id="seguridad">15. Seguridad</h2>
+<ul>
+<li>Solo quien tenga una llave con permiso de escritura en el repositorio puede modificar el sitio. Los visitantes no pueden.</li>
+<li>Usa una llave «fine-grained» limitada a este repositorio, con el permiso <em>Contents: Read and write</em> y fecha de expiración.</li>
+<li>El panel no guarda la llave en el repositorio ni la envía a ningún otro sitio: solo se comunica con <code>api.github.com</code>.</li>
+<li>Activa la verificación en dos pasos (2FA) en tu cuenta de GitHub.</li>
+<li>Para que otra persona colabore, invítala como colaboradora del repositorio y que cree su propia llave. No compartas la tuya.</li>
+</ul>
+
+<h2 id="limites">16. Límites gratuitos y problemas frecuentes</h2>
+<table><thead><tr><th>Situación</th><th>Qué hacer</th></tr></thead><tbody>
+<tr><td>«La llave de acceso no es válida o expiró»</td><td>Crea una llave nueva (sección 2).</td></tr>
+<tr><td>«No se encontró el repositorio»</td><td>Revisa usuario, repositorio y rama, y que la llave incluya ese repositorio.</td></tr>
+<tr><td>Guardé, pero el sitio no cambia</td><td>Espera 1 a 3 minutos (pestaña <em>Actions</em> de GitHub: ✓ verde) y recarga la aplicación. Las fotos nuevas se detectan en hasta 10 minutos o con «Buscar fotografías nuevas».</td></tr>
+<tr><td>Archivos grandes</td><td>GitHub no acepta archivos de más de 100 MB; el panel limita audios y documentos a 25 MB. Se recomienda que el repositorio completo no supere 1 GB.</td></tr>
+<tr><td>Dos personas editando a la vez</td><td>El panel combina los cambios si tocan archivos distintos. Si editan el mismo archivo, prevalece el último guardado: coordinen o recarguen el panel antes de editar.</td></tr>
+</tbody></table>
+<p style="margin-top:30px"><small>Una iniciativa de Phaxsi Warmi · Creación y dirección: Millaray Torres Barraza.</small></p>
+</main>
+</body>
+</html>

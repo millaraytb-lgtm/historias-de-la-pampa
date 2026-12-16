@@ -62,7 +62,7 @@
     "Te presento a la locomotora número tres mil quinientos once, la protagonista del logotipo de Historias de la Pampa.",
     "Es una locomotora a vapor del tipo W, fabricada por la empresa estadounidense Baldwin. Sus ruedas siguen la disposición dos, ocho, dos, conocida como Mikado: dos ruedas pequeñas adelante, ocho grandes ruedas motrices y dos ruedas pequeñas atrás. Esta configuración le daba fuerza para arrastrar trenes pesados por vías de trocha métrica, es decir, con rieles separados por un metro.",
     "La tres mil quinientos once tuvo una vida ferroviaria intensa. Prestó servicios en el Ferrocarril Trasandino, que unía Chile con Argentina a través de la cordillera de los Andes. Y a comienzos de los años cincuenta, durante la visita oficial del presidente argentino Juan Domingo Perón a Chile, arrastró un tren de su comitiva.",
-    "Años después llegó al norte. En 1990 todavía recorría el desierto de Atacama llevando excursiones turísticas desde Baquedano. En 1996 dejó de funcionar.",
+    "Años después llegó al norte. En 1990 todavía recorría el desierto de Atacama llevando excursiones turísticas desde Baquedano. En 1996 fue declarada inoperativa, aunque en febrero de 2002 volvió a correr una vez, en una actividad que recordaba el patrimonio ferroviario de Baquedano.",
     "Hoy descansa en la cochera del conjunto ferroviario, protegida como Monumento Histórico. Al mirarla, piensa en todos los paisajes que recorrió: la alta cordillera, los valles y la pampa. Es una viajera incansable que merece seguir contando su historia."
   ],
   "locomotora-3501": [
@@ -172,7 +172,10 @@
     "La oficina Edwards formó parte del antiguo Cantón Central. A comienzos de los años veinte figuraba con varios cientos de trabajadores, hombres y mujeres.",
     "Su nombre coincide con el de Agustín Edwards Ossandón, uno de los inversionistas chilenos de los inicios de la industria salitrera de Antofagasta. Su historia todavía guarda preguntas por responder."
   ],
- 
+  "chela": [
+    "El nombre Chela aparece varias veces en el mapa de la pampa: una antigua estación ferroviaria, un pozo de agua conocido como Pique Chela y una oficina salitrera mencionada en inventarios turísticos.",
+    "Cerca de la antigua estación Chela existió también la oficina Concepción. Cada uno de estos lugares tiene su propia historia, y por eso los presentamos por separado."
+  ],
   "sargento-aldea": [
     "La oficina Sargento Aldea formó parte del Cantón Central, y su nombre recuerda a Juan de Dios Aldea, héroe naval del combate de Iquique.",
     "A comienzos de los años veinte figuraba con unas quinientas personas entre hombres y mujeres. Como muchas oficinas, su historia quedó marcada por los cambios de propietarios y la reorganización de la industria del salitre."
@@ -207,7 +210,7 @@
   ],
   "caracoles": [
     "Te invitamos a viajar al antiguo mineral de Caracoles, uno de los grandes descubrimientos de plata del siglo diecinueve.",
-    "En marzo de 1870, una expedición encabezada por el cateador José Díaz Gana salió desde Antofagasta y encontró plata nativa en la sierra de Caracoles. En ese tiempo, este territorio pertenecía a Bolivia. La noticia corrió rápido y miles de personas llegaron en busca de fortuna. Tan grande fue la fiebre, que Caracoles fue llamado la California del Sur.",
+    "En marzo de 1870, una expedición organizada por el cateador José Díaz Gana salió desde Antofagasta y encontró plata nativa en la sierra de Caracoles. En ese tiempo, este territorio pertenecía a Bolivia. La noticia corrió rápido y miles de personas llegaron en busca de fortuna. Tan grande fue la fiebre, que Caracoles fue llamado la California del Sur.",
     "En 1871 vivían aquí unas mil personas; al año siguiente, el doble; y en 1874 ya eran alrededor de cinco mil. Se formaron dos placillas principales, Norte e Isla, con calles, iglesia, correo, cárcel, cuartel, bomberos, teatros, hoteles, tiendas y cementerios. Muchos migrantes llegaron desde Copiapó y Coquimbo.",
     "La vida de los pirquineros, los mineros independientes, era dura. Construían sus casas con piedras junto a la veta que trabajaban, las techaban con sacos o ponchos y dormían sobre poyos de piedra y tierra. En las noches frías se calentaban con té, café o agua hervida, y marcaban sus pertenencias con pequeños montículos de piedra.",
     "Desde mediados de la década de 1870, la caída del precio de la plata y el agotamiento de las vetas más ricas trajeron pobreza y desempleo. Luego, la Guerra del Pacífico cambió el mapa, y el territorio pasó a manos de Chile. En el siglo veinte hubo nuevos intentos de explotación, pero el mineral se fue despoblando, también por la escasez de agua.",

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Historias de la Pampa</title>
+<script>
+/* Cualquier dirección que no exista vuelve al inicio de la audioguía (conserva la sección tras #).
+   En el dominio oficial el inicio es "/"; en un repositorio de pruebas (usuario.github.io/repositorio/) es "/repositorio/". */
+(function () {
+  var base = '/';
+  if (/\.github\.io$/i.test(location.hostname)) { var seg = location.pathname.split('/').filter(Boolean)[0]; if (seg) base = '/' + seg + '/'; }
+  location.replace(base + (location.hash || ''));
+})();
+</script>
+</head>
+<body style="font-family:system-ui,sans-serif;background:#F5EFE4;color:#25211D;text-align:center;padding:3em 1em">
+<p>Esta página no existe. <a href="/">Ir a Historias de la Pampa</a></p>
+</body>
+</html>

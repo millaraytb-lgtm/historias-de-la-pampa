@@ -62,7 +62,7 @@
     "Apresento a você a locomotiva número três mil quinhentos e onze, a protagonista do logotipo de Historias de la Pampa.",
     "É uma locomotiva a vapor do tipo W, fabricada pela empresa norte-americana Baldwin. Suas rodas seguem a disposição dois, oito, dois, conhecida como Mikado: duas rodas pequenas na frente, oito grandes rodas motrizes e duas rodas pequenas atrás. Essa configuração lhe dava força para puxar trens pesados em bitola métrica, ou seja, com trilhos separados por um metro.",
     "A três mil quinhentos e onze teve uma intensa vida ferroviária. Prestou serviços na Ferrovia Transandina, que unia o Chile à Argentina através da cordilheira dos Andes. E, no início dos anos cinquenta, durante a visita oficial do presidente argentino Juan Domingo Perón ao Chile, puxou um trem de sua comitiva.",
-    "Anos depois, chegou ao norte. Em 1990 ainda percorria o deserto do Atacama levando excursões turísticas a partir de Baquedano. Em 1996 deixou de funcionar.",
+    "Anos depois, chegou ao norte. Em 1990 ainda percorria o deserto do Atacama levando excursões turísticas a partir de Baquedano. Em 1996 foi declarada inoperante, mas em fevereiro de 2002 voltou a circular uma vez, em uma atividade que lembrava o patrimônio ferroviário de Baquedano.",
     "Hoje descansa na garagem do conjunto ferroviário, protegida como Monumento Histórico. Ao olhar para ela, pense em todas as paisagens que percorreu: a alta cordilheira, os vales e o pampa. É uma viajante incansável que merece continuar contando sua história."
   ],
   "locomotora-3501": [
@@ -172,7 +172,10 @@
     "A salitreira Edwards fez parte do antigo Cantão Central. No início dos anos vinte aparecia com várias centenas de trabalhadores, homens e mulheres.",
     "Seu nome coincide com o de Agustín Edwards Ossandón, um dos investidores chilenos dos primórdios da indústria salitreira de Antofagasta. Sua história ainda guarda perguntas sem resposta."
   ],
-  
+  "chela": [
+    "O nome Chela aparece várias vezes no mapa do pampa: uma antiga estação ferroviária, um poço de água conhecido como Pique Chela e uma salitreira mencionada em inventários turísticos.",
+    "Perto da antiga estação Chela existiu também a salitreira Concepción. Cada um desses lugares tem sua própria história, e por isso os apresentamos separadamente."
+  ],
   "sargento-aldea": [
     "A salitreira Sargento Aldea fez parte do Cantão Central, e seu nome lembra Juan de Dios Aldea, herói naval do combate de Iquique.",
     "No início dos anos vinte aparecia com cerca de quinhentas pessoas, entre homens e mulheres. Como muitas salitreiras, sua história foi marcada pelas mudanças de proprietários e pela reorganização da indústria do salitre."
@@ -207,7 +210,7 @@
   ],
   "caracoles": [
     "Convidamos você a viajar até a antiga mina de Caracoles, uma das grandes descobertas de prata do século dezenove.",
-    "Em março de 1870, uma expedição liderada pelo cateador José Díaz Gana partiu de Antofagasta e encontrou prata nativa na serra de Caracoles. Naquela época, este território pertencia à Bolívia. A notícia correu depressa e milhares de pessoas chegaram em busca de fortuna. A febre foi tão grande que Caracoles foi chamada de Califórnia do Sul.",
+    "Em março de 1870, uma expedição organizada pelo cateador José Díaz Gana partiu de Antofagasta e encontrou prata nativa na serra de Caracoles. Naquela época, este território pertencia à Bolívia. A notícia correu depressa e milhares de pessoas chegaram em busca de fortuna. A febre foi tão grande que Caracoles foi chamada de Califórnia do Sul.",
     "Em 1871 viviam aqui cerca de mil pessoas; no ano seguinte, o dobro; e em 1874 já eram umas cinco mil. Formaram-se dois povoados principais, Norte e Isla, com ruas, igreja, correio, cadeia, quartel, bombeiros, teatros, hotéis, lojas e cemitérios. Muitos migrantes vieram de Copiapó e Coquimbo.",
     "A vida dos pirquineiros, os mineiros independentes, era dura. Construíam suas casas com pedras junto ao filão que trabalhavam, cobriam-nas com sacos ou ponchos e dormiam sobre plataformas de pedra e terra. Nas noites frias se aqueciam com chá, café ou água fervida, e marcavam seus lotes com pequenos montes de pedras.",
     "A partir de meados da década de 1870, a queda do preço da prata e o esgotamento dos filões mais ricos trouxeram pobreza e desemprego. Depois, a Guerra do Pacífico mudou o mapa, e o território passou para o Chile. No século vinte houve novas tentativas de exploração, mas a mina foi se despovoando, também pela falta de água.",

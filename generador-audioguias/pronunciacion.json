@@ -1,0 +1,20 @@
+{
+  "nota": "Diccionario de pronunciación. «nombres_en_espanol»: nombres que se leen siempre con pronunciación del español latinoamericano, también en las narraciones en inglés, portugués y francés (los más largos primero). «fonemas»: pronunciación exacta (alfabeto fonético IPA) para nombres que la voz lee mal; se aplica en los cuatro idiomas. Al agregar o cambiar una entrada, solo se regeneran las audioguías que contienen ese nombre.",
+  "nombres_en_espanol": [
+    "Casa de Máquinas de Baquedano", "Estación Baquedano", "Manuel Baquedano", "Baquedano",
+    "Lautaro Ponce Arellano", "Agustín Edwards Ossandón", "Juan Domingo Perón", "Juan de Dios Aldea", "José Santos Ossa", "José Díaz Gana", "Ignacio Domeyko", "Pascual Baburizza", "Jorge Sabioncello",
+    "Historias de la Pampa", "Monumento Histórico", "Festival del Desierto", "Guerra del Pacífico", "Longitudinal Norte", "Presidente Ríos", "Carrasco y Zanelli",
+    "Lastenia Salinas", "Francisco Puelma", "Aníbal Pinto", "Arturo Prat", "Blanco Encalada", "Sargento Aldea", "Santa Filomena", "Pampa Unión", "Pampa Blanca", "Pique Chela", "Casona Vergara",
+    "Salar del Carmen", "Carmen Alto", "Pueblo Hundido", "Diego de Almagro", "La Calera", "La Salinas", "Sierra Gorda",
+    "Antofagasta", "Iquique", "Caracoles", "Chacabuco", "Lastenia", "Filomena", "Ausonia", "Aconcagua", "Araucana", "Concepción", "Anita", "Lina", "Chela", "Longino", "Pintados",
+    "Copiapó", "Coquimbo", "Atacama", "Arica", "Estación", "Unión"
+  ],
+  "fonemas": {
+    "Brač": "bɾˈatʃ",
+    "Sabioncello": "sˌaβjontʃˈelo",
+    "Zanelli": "sanˈeli",
+    "Henschel": "xˈenʃel",
+    "Baburizza": "bˌaβuɾˈisa",
+    "Ossandón": "ˌosandˈon"
+  }
+}

@@ -278,7 +278,7 @@
     },
     {
      "t": "De la vía al monumento",
-     "b": "En 1996 la 3511 fue declarada inoperativa. En septiembre de 1999, Ferronor anunció que sería reparada. No encontramos fuentes posteriores que confirmen si esa reparación se concretó, ni su estado de conservación actual; ambos datos quedan pendientes de verificación."
+     "b": "En 1996 la 3511 fue declarada inoperativa. En septiembre de 1999, Ferronor anunció que sería reparada. Según un informe de Ian Thomson de enero de 2003, la locomotora seguía apenas en condiciones de operar y corrió una sola vez en 2002, en febrero, en una actividad promovida por la alcaldesa de Sierra Gorda para recordar el patrimonio ferroviario de Baquedano. No encontramos fuentes posteriores sobre su estado de conservación actual, que queda pendiente de verificación."
     },
     {
      "t": "Trasandino y visita de Perón",
@@ -308,6 +308,10 @@
     {
      "d": "09-1999",
      "t": "Ferronor anuncia su reparación."
+    },
+    {
+     "d": "02-2002",
+     "t": "Corre una vez en una actividad municipal sobre el patrimonio ferroviario."
     }
    ],
    "visit": {}

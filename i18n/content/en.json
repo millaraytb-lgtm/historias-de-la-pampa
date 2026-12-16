@@ -278,7 +278,7 @@
     },
     {
      "t": "From the tracks to the monument",
-     "b": "In 1996 the 3511 was declared out of service. In September 1999, Ferronor announced that it would be repaired. We found no later sources confirming whether that repair took place, nor its current condition; both points remain to be verified."
+     "b": "In 1996 the 3511 was declared out of service. In September 1999, Ferronor announced that it would be repaired. According to a report by Ian Thomson from January 2003, the locomotive was still barely operational and ran only once in 2002, in February, at an event promoted by the mayor of Sierra Gorda to recall Baquedano's railway heritage. We found no later sources on its current condition, which remains to be verified."
     },
     {
      "t": "The Transandine and Perón's visit",
@@ -308,6 +308,10 @@
     {
      "d": "09-1999",
      "t": "Ferronor announces its repair."
+    },
+    {
+     "d": "02-2002",
+     "t": "Runs once at a municipal event on railway heritage."
     }
    ],
    "visit": {}

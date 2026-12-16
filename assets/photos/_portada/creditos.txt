@@ -1,0 +1,5 @@
+# Portada de la página de inicio (fotografía horizontal, ideal 2400 × 1350 px).
+# Sube aquí «portada.jpg» (o desde el panel de administración → Fotografías y portada).
+# Formato: archivo | autor | fuente | licencia | época | descripción
+# Ejemplo (borra el # para usarlo):
+# portada.jpg | propia | | | actual | Vista de la pampa al atardecer desde …

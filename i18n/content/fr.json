@@ -278,7 +278,7 @@
     },
     {
      "t": "Des rails au monument",
-     "b": "En 1996, la 3511 a été déclarée hors service. En septembre 1999, Ferronor a annoncé qu'elle serait réparée. Nous n'avons trouvé aucune source ultérieure confirmant cette réparation ni son état de conservation actuel ; ces deux points restent à vérifier."
+     "b": "En 1996, la 3511 a été déclarée hors service. En septembre 1999, Ferronor a annoncé qu'elle serait réparée. Selon un rapport d'Ian Thomson de janvier 2003, la locomotive était encore à peine en état de marche et n'a roulé qu'une seule fois en 2002, en février, lors d'un événement organisé à l'initiative de la maire de Sierra Gorda pour rappeler le patrimoine ferroviaire de Baquedano. Nous n'avons trouvé aucune source ultérieure sur son état de conservation actuel, qui reste à vérifier."
     },
     {
      "t": "Le Transandin et la visite de Perón",
@@ -308,6 +308,10 @@
     {
      "d": "09-1999",
      "t": "Ferronor annonce sa réparation."
+    },
+    {
+     "d": "02-2002",
+     "t": "Roule une fois lors d'un événement municipal sur le patrimoine ferroviaire."
     }
    ],
    "visit": {}

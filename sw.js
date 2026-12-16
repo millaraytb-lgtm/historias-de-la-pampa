@@ -1,25 +1,29 @@
-/* Historias de la Pampa – Service Worker v1.2.0
+/* Historias de la Pampa – Service Worker v2.1.0
    - Precarga la aplicación (funciona sin conexión).
-   - Fotografías: cada versión tiene su propia dirección (?v=…), así nunca se muestra una foto antigua
-     cuando hay conexión; sin conexión se usa la versión guardada más reciente.
-   - Las teselas de OpenStreetMap NO se guardan (respeto a su política de uso). */
-const VERSION = 'hdlp-v1.2.0';
+   - Fotografías y audios MP3: cada versión tiene su propia dirección (?v=…), así nunca se muestra
+     una versión antigua cuando hay conexión; sin conexión se usa la versión guardada más reciente.
+   - Audios: responde solicitudes parciales (Range) desde el caché para reproducir sin conexión.
+   - Las teselas de OpenStreetMap NO se guardan (respeto a su política de uso).
+   - El panel de administración (admin.html) nunca se guarda en caché. */
+const VERSION = 'hdlp-v2.1.0';
 const PHOTO_CACHE = 'hdlp-photos-runtime';
 const SHELL = [
-  './', 'index.html', 'styles.css', 'app.js', 'manifest.json', 'favicon.svg', 'favicon.ico', 'qr.html',
+  './', 'index.html', 'styles.css', 'app.js', 'stamps.js', 'manifest.json', 'favicon.svg', 'favicon.ico',
   'data/places.json', 'data/routes.json', 'data/sources.json', 'data/gallery.json',
+  'data/config.json', 'data/passport.json', 'data/memorias.json', 'data/documents.json', 'data/activities.json',
   'i18n/ui/es.json', 'i18n/ui/en.json', 'i18n/ui/pt.json', 'i18n/ui/fr.json', 'i18n/content/es.json', 'i18n/narration/es.json',
-  'vendor/leaflet/leaflet.js', 'vendor/leaflet/leaflet.css', 'vendor/qrcode/qrcode.js',
-  'fonts/playfair-display-latin-400-normal.woff2', 'fonts/playfair-display-latin-700-normal.woff2', 'fonts/playfair-display-latin-400-italic.woff2',
-  'fonts/source-sans-3-latin-400-normal.woff2', 'fonts/source-sans-3-latin-600-normal.woff2', 'fonts/source-sans-3-latin-700-normal.woff2',
-  'assets/logos/historias-de-la-pampa-640.webp', 'assets/logos/phaxsi-warmi-600.webp',
-  'assets/icons/icon-192.png', 'assets/icons/icon-512.png', 'assets/icons/icon.svg',
+  'vendor/leaflet/leaflet.js', 'vendor/leaflet/leaflet.css',
+  'fonts/inter-latin-400-normal.woff2', 'fonts/inter-latin-500-normal.woff2', 'fonts/inter-latin-600-normal.woff2', 'fonts/inter-latin-700-normal.woff2',
+  'fonts/playfair-display-latin-400-normal.woff2', 'fonts/playfair-display-latin-600-normal.woff2', 'fonts/playfair-display-latin-700-normal.woff2', 'fonts/playfair-display-latin-400-italic.woff2',
+  'assets/logos/hdlp-logo-400.webp', 'assets/logos/hdlp-logo-800.webp', 'assets/logos/phaxsi-warmi-600.webp',
+  'assets/icons/icon-32.png', 'assets/icons/icon-192.png', 'assets/icons/icon-512.png', 'assets/icons/apple-touch-icon-180.png', 'assets/icons/icon-maskable-192.png', 'assets/icons/icon-maskable-512.png',
+  'assets/textures/topo-light.svg', 'assets/textures/topo-dark.svg',
   'assets/illustrations/rail.svg', 'assets/illustrations/nitrate.svg', 'assets/illustrations/nitrate-dia.svg', 'assets/illustrations/mine.svg',
   'assets/illustrations/town.svg', 'assets/illustrations/memory.svg', 'assets/illustrations/water.svg'
 ];
 
 self.addEventListener('install', (e) => {
-  e.waitUntil(caches.open(VERSION).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(VERSION).then((c) => c.addAll(SHELL.map((u) => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', (e) => {
@@ -29,6 +33,8 @@ self.addEventListener('activate', (e) => {
 });
 
 const isPhoto = (url) => /\/assets\/photos\//.test(url.pathname) && /\.(jpe?g|png|webp)$/i.test(url.pathname);
+const isAudio = (url) => /\/assets\/audio\//.test(url.pathname) && /\.mp3$/i.test(url.pathname);
+const isMemory = (url) => /\/assets\/(memorias|docs)\//.test(url.pathname);
 
 async function photoResponse(req, url) {
   const exact = await caches.match(req); // misma foto y misma versión
@@ -50,14 +56,35 @@ async function photoResponse(req, url) {
   }
 }
 
+// Audios: desde el caché (descargas) con soporte de solicitudes parciales; si no, red.
+async function audioResponse(req) {
+  const cached = await caches.match(req.url); // misma versión descargada
+  if (cached) return rangeOf(req, cached);
+  try { return await fetch(req); }
+  catch (e) { const any = await caches.match(req.url, { ignoreSearch: true }); return any ? rangeOf(req, any) : new Response('', { status: 504 }); }
+}
+async function rangeOf(req, res) {
+  const range = req.headers.get('range');
+  if (!range) return res;
+  const buf = await res.arrayBuffer();
+  const m = /bytes=(\d*)-(\d*)/.exec(range) || [];
+  const size = buf.byteLength;
+  let start = m[1] ? parseInt(m[1], 10) : 0, end = m[2] ? parseInt(m[2], 10) : size - 1;
+  if (!m[1] && m[2]) { start = size - parseInt(m[2], 10); end = size - 1; }
+  end = Math.min(end, size - 1);
+  return new Response(buf.slice(start, end + 1), { status: 206, statusText: 'Partial Content', headers: { 'Content-Type': res.headers.get('Content-Type') || 'audio/mpeg', 'Content-Range': `bytes ${start}-${end}/${size}`, 'Content-Length': String(end - start + 1), 'Accept-Ranges': 'bytes' } });
+}
+
 self.addEventListener('fetch', (e) => {
   const req = e.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return; // API de GitHub y mapas: solo red
+  if (/\/admin(\.html|\.js|\.css)?$/.test(url.pathname) || /\/admin\//.test(url.pathname)) return; // panel: siempre de la red
   if (isPhoto(url)) { e.respondWith(photoResponse(req, url)); return; }
-  if (/\/assets\/photos\//.test(url.pathname)) { // creditos.txt y listados
-    e.respondWith(fetch(req).then((res) => { if (res.ok) { const copy = res.clone(); caches.open(PHOTO_CACHE).then((c) => c.put(req, copy)); } return res; })
+  if (isAudio(url)) { e.respondWith(audioResponse(req)); return; }
+  if (/\/assets\/photos\//.test(url.pathname) || /\/assets\/audio\//.test(url.pathname) || isMemory(url)) { // creditos.txt, listados, aportes
+    e.respondWith(fetch(req).then((res) => { if (res.ok && res.status === 200) { const copy = res.clone(); caches.open(PHOTO_CACHE).then((c) => c.put(req, copy)); } return res; })
       .catch(() => caches.match(req).then((r) => r || caches.match(req, { ignoreSearch: true })).then((r) => r || new Response('', { status: 504 }))));
     return;
   }
@@ -69,8 +96,12 @@ self.addEventListener('fetch', (e) => {
     }).catch(() => caches.match(req, { ignoreSearch: true }).then((r) => r || caches.match('index.html'))));
     return;
   }
-  e.respondWith(caches.match(req, { ignoreSearch: true }).then((r) => r || fetch(req).then((res) => {
-    if (res.ok && res.type === 'basic') { const copy = res.clone(); caches.open(VERSION).then((c) => c.put(req, copy)); }
-    return res;
-  })));
+  // Archivos de la aplicación: primero los de ESTA versión, luego la red, y sin conexión cualquier copia guardada.
+  e.respondWith((async () => {
+    const c = await caches.open(VERSION);
+    const hit = await c.match(req, { ignoreSearch: true });
+    if (hit) return hit;
+    try { const res = await fetch(req); if (res.ok && res.type === 'basic') c.put(req, res.clone()); return res; }
+    catch (err) { const any = await caches.match(req, { ignoreSearch: true }); return any || Response.error(); }
+  })());
 });

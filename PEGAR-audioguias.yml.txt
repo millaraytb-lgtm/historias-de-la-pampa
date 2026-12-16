@@ -1,0 +1,87 @@
+# Historias de la Pampa – generación automática de audioguías
+# Cada vez que cambia un texto de narración (i18n/narration) o la configuración de voces,
+# se regeneran SOLO las audioguías afectadas, se guardan en assets/audio y se vuelve a publicar el sitio.
+# También se puede ejecutar a mano: pestaña Actions → «Audioguías» → «Run workflow».
+name: Audioguías
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'i18n/narration/**'
+      - 'generador-audioguias/config.json'
+      - 'generador-audioguias/pronunciacion.json'
+      - 'generador-audioguias/generar.py'
+  workflow_dispatch:
+    inputs:
+      lugar:
+        description: 'Identificador del lugar (ej. baquedano). Vacío = solo las audioguías nuevas o con texto modificado'
+        required: false
+        default: ''
+      idioma:
+        description: 'Idioma: es, en, pt o fr. Vacío = los cuatro'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: audioguias
+  cancel-in-progress: false
+
+jobs:
+  generar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+          cache: pip
+          cache-dependency-path: generador-audioguias/requirements.txt
+
+      - name: Instalar ffmpeg
+        run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+
+      - name: Instalar el generador
+        run: pip install -r generador-audioguias/requirements.txt
+
+      - name: Recuperar modelos de voz guardados
+        uses: actions/cache@v4
+        with:
+          path: generador-audioguias/modelos
+          key: modelos-${{ hashFiles('generador-audioguias/config.json') }}
+          restore-keys: modelos-
+
+      - name: Generar audioguías
+        id: gen
+        env:
+          LUGAR: ${{ github.event.inputs.lugar }}
+          IDIOMA: ${{ github.event.inputs.idioma }}
+        run: |
+          ARGS=""
+          if [ -n "$LUGAR" ]; then ARGS="$ARGS --lugar $LUGAR"; fi
+          if [ -n "$IDIOMA" ]; then ARGS="$ARGS --idioma $IDIOMA"; fi
+          python generador-audioguias/generar.py $ARGS
+
+      - name: Guardar las audioguías en el repositorio
+        if: steps.gen.outputs.generadas != '0'
+        run: |
+          git config user.name "Audioguías (automático)"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/audio
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git commit -m "Audioguías actualizadas: ${{ steps.gen.outputs.lista }}"
+          git pull --rebase origin main
+          git push
+
+      - name: Volver a publicar el sitio
+        if: steps.gen.outputs.generadas != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "Aviso - no se pudo solicitar la publicación; se publicará con el próximo cambio."

@@ -21,12 +21,15 @@ tr:nth-child(even) td{background:#fdf9f2}
 nav ol{columns:2} @media(max-width:640px){nav ol{columns:1}}
 @media print{th{position:static}}
 </style></head><body>
-<header><h1>📷 Manual de administración de fotografías</h1><p>Historias de la Pampa · v1.2.0 · Una iniciativa de Phaxsi Warmi</p></header>
+<header><h1>📷 Manual de administración de fotografías</h1><p>Historias de la Pampa · v2.0.0 · Una iniciativa de Phaxsi Warmi</p></header>
 <main>
 <nav aria-label="Índice"><ol>
 <li><a href="#como">Cómo funciona</a></li><li><a href="#preparar">Preparar una fotografía</a></li><li><a href="#nombrar">Nombrar correctamente</a></li><li><a href="#subir">Subir a GitHub</a></li><li><a href="#adicionales">Agregar fotografías adicionales</a></li><li><a href="#reemplazar">Reemplazar una fotografía</a></li><li><a href="#eliminar">Eliminar una fotografía</a></li><li><a href="#creditos">Créditos y descripciones</a></li><li><a href="#comprobar">Comprobar que aparece</a></li><li><a href="#offline">Verificar sin conexión</a></li><li><a href="#problemas">Problemas frecuentes</a></li><li><a href="#tabla">Tabla de los lugares</a></li>
 </ol></nav>
 
+<div class="ok"><strong>Novedad de la versión 2.0:</strong> ahora puedes subir, ordenar, reemplazar y acreditar fotografías desde el <strong>panel de administración</strong> (<code>admin.html</code> → Fotografías y portada), que además las optimiza automáticamente. Ver <a href="MANUAL-ADMINISTRACION.html">MANUAL-ADMINISTRACION.html</a>. Este manual sigue sirviendo para hacerlo directamente en GitHub.
+<br><strong>Portada de inicio:</strong> carpeta <code>assets/photos/_portada/</code> (archivo <code>portada.jpg</code>, horizontal, ideal 2400 × 1350 px, con su línea en <code>creditos.txt</code>).
+<br><strong>Audios MP3:</strong> carpeta <code>assets/audio/&lt;lugar&gt;/</code> con <code>es.mp3</code>, <code>en.mp3</code>, <code>pt.mp3</code> y <code>fr.mp3</code>.</div>
 <h2 id="como">1. Cómo funciona</h2>
 <p>Cada lugar patrimonial tiene <strong>su propia carpeta</strong> dentro de <code>assets/photos/</code>. Cuando subes una foto a esa carpeta con el nombre correcto, la aplicación la detecta sola: <strong>no necesitas tocar código, HTML ni JSON</strong>.</p>
 <div class="tree">assets/photos/
@@ -97,7 +100,7 @@ foto-02.jpg | Juan Pérez | Archivo Histórico de Antofagasta | Uso autorizado |
 
 <h2 id="comprobar">9. Comprobar que aparece en la aplicación</h2>
 <div class="step"><span class="num">1</span><div>Espera a que GitHub termine de publicar (✓ verde en <strong>Actions</strong>).</div></div>
-<div class="step"><span class="num">2</span><div>Abre <a href="https://millaraytb-lgtm.github.io/historias-de-la-pampa/" target="_blank" rel="noopener">la aplicación</a> → <strong>Descargas sin conexión</strong> → <strong>Buscar fotografías nuevas</strong>.</div></div>
+<div class="step"><span class="num">2</span><div>Abre <a href="https://historiasdelapampa.cl/" target="_blank" rel="noopener">la aplicación</a> → <strong>Descargas sin conexión</strong> → <strong>Buscar fotografías nuevas</strong>.</div></div>
 <div class="step"><span class="num">3</span><div>Abre la ficha del lugar: la foto debe aparecer arriba, en «Fotografías» y en las tarjetas, el mapa, las rutas, los favoritos y el reproductor.</div></div>
 <div class="ok">Si no presionas el botón, la aplicación revisará sola en los próximos minutos (cada 10 minutos como máximo, o al volver a abrirla).</div>
 

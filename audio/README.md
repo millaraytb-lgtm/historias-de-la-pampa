@@ -7,3 +7,7 @@ Para incorporar audios (MP3 u OGG) con licencia de uso público:
 2. En `data/places.json`, agrega al lugar: `"audio": { "es": "audio/es/chacabuco.mp3" }`.
 3. Cambia la versión en `sw.js`.
 El reproductor mostrará la duración real y un botón de descarga.
+
+> **Desde la versión 2.0** la forma recomendada es `assets/audio/<lugar>/<idioma>.mp3`
+> (por ejemplo `assets/audio/chacabuco/es.mp3`), que la aplicación detecta automáticamente
+> sin editar ningún archivo. La forma anterior (esta carpeta + `data/places.json`) sigue funcionando.

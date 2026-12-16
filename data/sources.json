@@ -1,5 +1,5 @@
 {
- "consulted": "2026-12-10",
+ "consulted": "2026-12-16",
  "sources": {
   "thomson2000": {
    "title": "El autofinanciamiento del patrimonio ferroviario: dos estudios (Cuadernos del Consejo de Monumentos Nacionales, 2.ª serie, N.º 32)",
@@ -357,6 +357,104 @@
    "year": "2003",
    "url": "https://www.internationalsteam.co.uk/trains/chile04.htm",
    "supports": "Locomotora 3511: apenas operativa a inicios de 2003; corrió una vez en febrero de 2002 en una actividad promovida por la Municipalidad de Sierra Gorda."
+  },
+  "muvife_fototeca": {
+   "title": "Fototeca: libros y documentos",
+   "author": "Museo Virtual Ferroviario de Baquedano (MUVIFE)",
+   "year": "s. f.",
+   "url": "https://it.muvife.cl/libros-y-documentos",
+   "supports": "Descripciones de las locomotoras 3501, 3518, 3525, 3573, 3223 y 3530, ténderes, coches, carros y estanques de agua del conjunto de Baquedano."
+  },
+  "bcn_dfl1980": {
+   "title": "D.F.L. N.º 1-2868 de 1980: crea nuevas comunas (Sierra Gorda)",
+   "author": "Biblioteca del Congreso Nacional (Ley Chile)",
+   "year": "1980",
+   "url": "https://www.bcn.cl/leychile/navegar?idNorma=3391",
+   "supports": "Creación de la comuna de Sierra Gorda, con Baquedano como capital."
+  },
+  "bermudez1967": {
+   "title": "Las oficinas salitreras adyacentes a la línea del Ferrocarril de Antofagasta a Bolivia (Boletín de la Asociación de Geógrafos de Chile, N.º 3)",
+   "author": "Óscar Bermúdez Miral",
+   "year": "1967",
+   "url": "https://obtienearchivo.bcn.cl/obtienearchivo?id=documentos%2F10221.1%2F92022%2F1%2F182503.pdf&origen=BDigital",
+   "supports": "Población y tamaño de las oficinas del Cantón Central, Chacabuco, fusión de 1925 con The Lautaro Nitrate, cierre de las oficinas Shanks tras la crisis de 1930."
+  },
+  "gonzalezpizarro2005": {
+   "title": "Una visión de las oficinas salitreras del sistema Shanks. Nota sobre el aporte del periódico «El Abecé» (Revista de Ciencias Sociales, N.º 15)",
+   "author": "José Antonio González Pizarro",
+   "year": "2005",
+   "url": "https://www.redalyc.org/pdf/708/70801503.pdf",
+   "supports": "Descripción de las oficinas Francisco Puelma, Aconcagua, Filomena y Sargento Aldea en 1923; cierre de Puelma en 1932."
+  },
+  "boletinminero2018": {
+   "title": "Oficina salitrera Ausonia (Boletín Minero, N.º 1.324)",
+   "author": "María Celia Baros M. – Sociedad Nacional de Minería",
+   "year": "2018",
+   "url": "https://www.bibliotecanacionaldigital.gob.cl/colecciones/BND/00/RE/RE0000545_0350.pdf",
+   "supports": "Construcción de Ausonia, Aconcagua y Filomena por Eduardo Cavallero; propietarios; servicios; planta de yodo de 1911."
+  },
+  "torres2003": {
+   "title": "Historia de un croata: Pascual Baburizza Soletic",
+   "author": "Isabel Torres Dujisin – Ediciones Universidad de Playa Ancha (Memoria Chilena)",
+   "year": "2003",
+   "url": "https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0037189.pdf",
+   "supports": "Compra de Ausonia, Filomena y Aconcagua en 1913; Compañía Salitrera Lastenia; fusión con The Lautaro Nitrate; parroquia de Chacabuco (1925)."
+  },
+  "ea2018_csa": {
+   "title": "La Compañía de Salitres de Antofagasta, Chile. El desafío de su modernización empresarial e innovación estratégica (Estudios Atacameños, N.º 60)",
+   "author": "Estudios Atacameños (UCN)",
+   "year": "2018",
+   "url": "https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0718-10432018000400133",
+   "supports": "Inicio de las oficinas Aníbal Pinto y Arturo Prat (1912); cambio de nombre de Carmen Alto a Francisco Puelma (1907)."
+  },
+  "vilches2008": {
+   "title": "Arqueología de asentamientos salitreros en la región de Antofagasta (1880-1930) (Chungara, vol. 40, n.º 1)",
+   "author": "Flora Vilches, Charles Rees y Claudia Silva",
+   "year": "2008",
+   "url": "https://www.chungara.cl/Vols/2008/Vol40-1/Arqueologia_de_asentamientos_salitreros.pdf",
+   "supports": "Oficinas del Cantón Central entre los km 122 y 170 del FCAB; excavaciones en José Santos Ossa; registro de Lina (2004)."
+  },
+  "britanicos_antofagasta": {
+   "title": "Británicos en la región de Antofagasta. Los negocios concomitantes con la minería del desierto de Atacama y sus redes sociales (1880-1930) (Estudios Atacameños)",
+   "author": "José Antonio González Pizarro",
+   "year": "2011",
+   "url": "https://www.redalyc.org/pdf/315/31532681012.pdf",
+   "supports": "Ubicación de las oficinas Aníbal Pinto y Arturo Prat respecto del paradero Maipú; traspaso a The Lautaro Nitrate."
+  },
+  "gonzalez_arce": {
+   "title": "Artículo de Diálogo Andino sobre las crónicas de Isaac Arce en las oficinas salitreras",
+   "author": "Diálogo Andino (Universidad de Tarapacá)",
+   "year": "s. f.",
+   "url": "https://www.redalyc.org/pdf/3713/371336235002.pdf",
+   "supports": "Descripción de Isaac Arce de la oficina Ausonia: pulpería de piedra, administración y escuela."
+  },
+  "museoantofagasta_pulperias": {
+   "title": "Pulperías y alimentación desde la basura pampina: lo que muestra la Colección Histórica del Museo de Antofagasta",
+   "author": "Museo de Antofagasta",
+   "year": "2021",
+   "url": "https://www.museodeantofagasta.gob.cl/sites/www.museodeantofagasta.gob.cl/files/2021-07/Pulper%C3%ADas%20y%20alimentaci%C3%B3n%20desde%20la%20basura%20pampina.%20Lo%20que%20muestra%20la%20Colecci%C3%B3n%20Hist%C3%B3rica%20del%20Museo%20de%20Antofagasta.pdf",
+   "supports": "Ubicación de la pulpería en el centro cívico-administrativo de la oficina Aníbal Pinto."
+  },
+  "fundacionfuturo": {
+   "title": "Patrimonio industrial",
+   "author": "Fundación Futuro (a partir de datos del Consejo de Monumentos Nacionales)",
+   "year": "2017",
+   "url": "https://www.fundacionfuturo.cl/wp-content/themes/fund_futuro_theme/img/pdf/patrimonio_industrial.pdf",
+   "supports": "Chacabuco como el primer bien de patrimonio industrial declarado Monumento Nacional (1971)."
+  },
+  "ine_censo2024": {
+   "title": "Censo de Población y Vivienda 2024: resultados de la Región de Antofagasta",
+   "author": "Instituto Nacional de Estadísticas (INE)",
+   "year": "2025",
+   "url": "https://censo2024.ine.gob.cl/wp-content/uploads/2025/03/02_PRESENTACION-R_REGIONAL-ANTOFAGASTA.pdf",
+   "supports": "Población de la comuna de Sierra Gorda (1.472 personas) y cambio a censo de derecho en 2024."
+  },
+  "bcn_reporte2025": {
+   "title": "Reportes Estadísticos Comunales 2025: Sierra Gorda",
+   "author": "Biblioteca del Congreso Nacional (a partir de datos del INE)",
+   "year": "2025",
+   "url": "https://www.bcn.cl/siit/reportescomunales/comunas_v.html?anno=2025&idcom=2103",
+   "supports": "Población por sexo de la comuna de Sierra Gorda en los censos de 2017 y 2024."
   }
  }
 }

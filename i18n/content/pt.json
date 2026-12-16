@@ -2,665 +2,1428 @@
  "shared": {
   "tipoW": {
    "t": "As locomotivas tipo W",
-   "b": "Segundo o estudo de Ian Thomson publicado pelo Conselho de Monumentos Nacionais do Chile, as locomotivas 3501, 3511, 3518 e 3525 de Baquedano são máquinas a vapor Baldwin, dos Estados Unidos, do tipo W e com disposição de rodas 2-8-2, conhecida como «Mikado». Pertenceram à antiga Rede Norte das Ferrovias do Estado e circulavam em via de bitola métrica, ou seja, com trilhos separados por um metro. O mesmo estudo indica que a 3573, construída pela alemã Borsig, foi fabricada com os mesmos projetos das Baldwin."
+   "b": "As tipo W, conhecidas como «Mikado» por sua disposição de rodas 2-8-2, foram um dos modelos de maior sucesso da Rede Norte das Ferrovias do Estado: a série ia da 3501 à 3563 e da 3570 à 3575, e foi fabricada principalmente pela norte-americana Baldwin e pela alemã Borsig. Circulavam em bitola métrica. Nos anos 1940 quase monopolizaram o tráfego entre La Calera e Pueblo Hundido, hoje Diego de Almagro. Quando as locomotivas a diesel as substituíram nesse trecho, por volta de 1957 ampliaram seu raio até Pintados e Iquique. Muitas foram adaptadas para queimar óleo."
   }
  },
  "places": {
   "baquedano": {
-   "name": "Localidade de Estación Baquedano",
-   "alt": [
-    "Baquedano",
-    "Estación Baquedano"
-   ],
-   "intro": "Baquedano nasceu da ferrovia. Fundada em 1910 como entroncamento ferroviário do Norte Grande, esta pequena localidade em pleno deserto é hoje a sede da Prefeitura de Sierra Gorda e guarda um dos conjuntos ferroviários mais evocativos do Chile.",
+   "name": "Estação Baquedano",
+   "alt": [],
+   "intro": "No quilômetro 72 a partir de Antofagasta, a ferrovia que subia rumo à Bolívia encontrou a que percorria o norte do Chile. Nesse cruzamento nasceu Baquedano, um povoado de ferroviários e famílias do pampa que hoje é a capital da comuna de Sierra Gorda.",
    "sections": [
     {
-     "t": "Um cruzamento de trilhos",
-     "b": "Baquedano fica onde se cruzam duas grandes linhas: a Ferrovia de Antofagasta à Bolívia, que subia da costa rumo ao altiplano, e a rede longitudinal que percorria o norte do Chile de sul a norte. A linha para a Bolívia começou a ser construída em Antofagasta em 1873 e chegou a Salinas em 1879. Por volta de 1889, um estudo do governo já apontava a necessidade de uma estação com oficinas no ponto onde as duas rotas se encontravam."
+     "t": "Onde dois caminhos de ferro se cruzam",
+     "b": "A Ferrovia de Antofagasta à Bolívia avançava da costa rumo ao altiplano. Em 1889, as Ferrovias do Estado começaram a estudar uma linha longitudinal que uniria o norte ao centro do país. As duas rotas se encontraram a 72 quilômetros de Antofagasta, e em 1910 esse ponto recebeu o nome de Estação Baquedano, em homenagem ao general Manuel Baquedano González. Antes da chegada do Longitudinal, havia aqui pouco mais que um desvio de cruzamento de uns 450 metros e um tanque de água para as locomotivas."
     },
     {
-     "t": "A fundação de 1910",
-     "b": "A construção da estação e das oficinas começou em 1910, o mesmo ano que a Prefeitura de Sierra Gorda reconhece como data de fundação de Baquedano. Em torno dos trilhos cresceram as casas dos ferroviários e de suas famílias, e o povoado tornou-se um dos principais entroncamentos do norte. Seu auge coincidiu com o boom do salitre; mais tarde, a prata e o cobre sustentaram sua importância."
+     "t": "A chegada do Longino",
+     "b": "A Rede Norte da Ferrovia Longitudinal foi entregue em 23 de novembro de 1913, e em 10 de janeiro de 1914 começou a circular o trem que o povo batizou de «Longino». Baquedano tornou-se o lugar onde esse trem se unia à linha para a Bolívia: aqui se trocava de trem, abastecia-se água e combustível e revisavam-se as máquinas. As viagens eram longas: em 1929, ir de trem a vapor de Iquique a La Calera levava cerca de três dias e meio."
     },
     {
-     "t": "O fim dos trens de passageiros",
-     "b": "Em 1967, um estudo de rentabilidade recomendou encerrar o serviço de passageiros entre Iquique e Baquedano. O serviço regular parou em julho de 1975 e, por volta de 1978, já não circulavam trens de passageiros. A rede foi privatizada na década de 1990. As locomotivas a vapor deixaram de trabalhar por volta de 1978, e várias delas ficaram na casa de máquinas, onde hoje são patrimônio protegido."
+     "t": "«El Pueblo» e suas famílias",
+     "b": "Junto ao pátio ferroviário cresceu um vilarejo que os moradores chamaram simplesmente de «El Pueblo», fundado em junho de 1926. O primeiro acampamento de trabalhadores foi erguido com casas de adobe, como as das oficinas salitreiras. Seus habitantes viviam da ferrovia: atendiam os passageiros e as cargas que cruzavam o deserto. Quando as oficinas salitreiras fecharam, muitas famílias do pampa vieram morar aqui, e o povoado cresceu com elas."
     },
     {
-     "t": "Baquedano hoje",
-     "b": "Baquedano é a sede municipal da comuna de Sierra Gorda. Segundo os censos, tinha 514 habitantes em 1992, 825 em 2002 e 858 em 2017. Sua economia atual está ligada à mineração da região. Em 2008, o povoado foi cenário das filmagens de um filme da saga de James Bond. O guia turístico municipal destaca o Museu Ferroviário, a estação, a casa de máquinas, os acampamentos ferroviários e a primeira estação do «Longino»."
+     "t": "Tempos difíceis e novo impulso",
+     "b": "Nos anos 1970, os passageiros e as cargas diminuíram, e muitos moradores foram embora. Em 13 de junho de 1975 saiu de Iquique o último trem de passageiros do Longitudinal Norte. Quem ficou continuou trabalhando para a ferrovia ou atendendo os viajantes da rodovia Pan-Americana. Por volta de 1997, os grandes projetos de mineração da região trouxeram de volta o movimento: Baquedano virou parada de serviços, os jovens deixaram de emigrar e chegaram novas famílias."
     },
     {
-     "t": "Datas que divergem",
-     "b": "A Prefeitura indica que o entroncamento situado a 72 km de Antofagasta recebeu o nome de Estación Baquedano em 1910. O Museu Virtual Ferroviário situa a fundação do povoado em junho de 1926. Para o último trem de passageiros do Longitudinal Norte, uma fonte indica julho de 1975 e outra 13 de junho de 1975. A comuna de Sierra Gorda foi criada em 1980, com Baquedano como capital, e a Prefeitura em 1981."
+     "t": "Marcos administrativos",
+     "b": "A fundação do povoado e a criação da comuna são fatos distintos. A comuna de Sierra Gorda foi criada em 1980 pelo D.F.L. n.º 1-2868, com Baquedano como capital. Em 1983, a estação, parte de seu material rodante e alguns edifícios foram declarados Monumento Histórico, o que deteve o desmanche das locomotivas a vapor. Os censos registram 514 habitantes em 1992, 825 em 2002 e 858 em 2017."
     }
    ],
    "curiosities": [
-    "Segundo a Prefeitura de Sierra Gorda, o nome homenageia o general Manuel Baquedano González.",
-    "Baquedano está no cruzamento da linha principal da Ferrovia de Antofagasta à Bolívia com a linha hoje operada pela Ferronor."
+    "Em 2008, parte do pátio ferroviário serviu de locação para o filme de James Bond «Quantum of Solace».",
+    "Em 2017, o Dia do Patrimônio Cultural foi celebrado pela primeira vez na comuna de Sierra Gorda."
    ],
    "timeline": [
     {
-     "d": "1873",
-     "t": "Começa em Antofagasta a construção da ferrovia rumo ao interior."
-    },
-    {
-     "d": "1879",
-     "t": "A linha chega a Salinas."
-    },
-    {
      "d": "1889",
-     "t": "Um estudo do governo confirma a necessidade de uma estação com oficinas no entroncamento."
+     "t": "As Ferrovias do Estado começam a estudar a linha longitudinal do norte."
     },
     {
      "d": "1910",
-     "t": "Começa a construção da estação e das oficinas; fundação de Baquedano."
+     "t": "O entroncamento recebe o nome de Estação Baquedano."
+    },
+    {
+     "d": "23-11-1913",
+     "t": "É entregue a Rede Norte da Ferrovia Longitudinal."
+    },
+    {
+     "d": "10-01-1914",
+     "t": "O Longino começa a circular."
     },
     {
      "d": "06-1926",
-     "t": "Fundação do povoado segundo o MUVIFE."
+     "t": "Fundação de «El Pueblo» junto ao pátio ferroviário."
     },
     {
-     "d": "1975",
-     "t": "Em julho, o serviço regular de passageiros é interrompido."
+     "d": "13-06-1975",
+     "t": "Sai de Iquique o último trem de passageiros do Longitudinal Norte."
     },
     {
-     "d": "1983",
-     "t": "A casa de máquinas e suas locomotivas são declaradas Monumento Histórico."
-    },
-    {
-     "d": "2008",
-     "t": "Filmagem de um filme de James Bond no povoado."
-    }
-   ],
-   "visit": {
-    "access": "Localidade habitada, com livre circulação por suas ruas públicas. Os recintos ferroviários têm proprietários e condições próprias (veja cada ficha).",
-    "how": "Baquedano fica no deserto do Atacama, a cerca de 90 km de Antofagasta, segundo as fontes consultadas.",
-    "contact": "Escritório de turismo municipal: +56 9 8811 1006 / +56 9 6138 9556. Jaime Guzmán #119, Baquedano (segundo o guia turístico municipal de 2026)."
-   }
-  },
-  "estacion-baquedano": {
-   "name": "Edifício da Estação Ferroviária de Baquedano",
-   "alt": [
-    "Estación Baquedano"
-   ],
-   "intro": "A estação era o coração cotidiano do povoado: ali se vendiam passagens, esperavam-se os viajantes e circulavam as notícias do pampa.",
-   "sections": [
-    {
-     "t": "A estação do entroncamento",
-     "b": "A estação pertence à história da Ferrovia de Antofagasta à Bolívia e se conecta com a rede Longitudinal Norte, hoje operada pela Ferronor. As fontes descrevem edifícios de estação com bilheterias como parte do conjunto ferroviário preservado. O guia turístico municipal menciona ainda «a primeira estação do Longino», nome popular do trem longitudinal do norte."
-    },
-    {
-     "t": "O que falta pesquisar",
-     "b": "Para esta versão não encontramos fontes verificáveis sobre a data exata de construção do edifício, seus materiais nem seu estado de conservação atual. Essa informação será incorporada quando puder ser comparada com arquivos ferroviários ou com o Conselho de Monumentos Nacionais."
-    },
-    {
-     "t": "Estado atual",
-     "b": "O estudo de patrimônio do Plano Regulador Comunal descreve as estruturas de madeira, galpões e a estação de Baquedano em péssimo estado e com necessidade urgente de restauração. O Museu Virtual Ferroviário menciona a antiga estação da Ferrovia Longitudinal e o primeiro acampamento de trabalhadores, com casas de adobe."
-    }
-   ],
-   "curiosities": [],
-   "visit": {}
-  },
-  "casa-de-maquinas": {
-   "name": "Casa de Máquinas de Baquedano",
-   "alt": [
-    "Museu Ferroviário de Baquedano",
-    "Antiga casa de máquinas do FCN"
-   ],
-   "intro": "Neste grande galpão ferroviário repousam locomotivas a vapor que percorreram o deserto durante décadas. Desde 1983 o conjunto é Monumento Histórico.",
-   "sections": [
-    {
-     "t": "Origem",
-     "b": "A casa de máquinas pertence à Ferronor. O historiador ferroviário Ian Thomson a atribui à empresa britânica que construiu a linha longitudinal entre Pueblo Hundido, hoje Diego de Almagro, e Pintados, e estima que foi erguida por volta de 1912 ou 1913. Thomson observa que o edifício não corresponde ao estilo da Ferrovia de Antofagasta à Bolívia e que é maior do que essa empresa teria precisado. Já a casa de força contígua pode ter sido construída pela Ferrovia de Antofagasta à Bolívia."
-    },
-    {
-     "t": "Um monumento cheio de máquinas",
-     "b": "O Decreto Supremo nº 1639, de 16 de dezembro de 1983, declarou o conjunto Monumento Histórico, a pedido do então prefeito Carlos Cantero. Naquele ano foi interrompido o sucateamento do material rodante. A declaração abrange a casa de máquinas, seis locomotivas a vapor, a maioria com seu tênder, vários vagões de passageiros, a casa de força, parte da oficina e outros veículos, entre eles dois vagões salitreiros."
-    },
-    {
-     "t": "Restaurações e abandono",
-     "b": "Em 1985, a Universidade de Antofagasta realizou uma restauração financiada pela prefeitura. No entanto, segundo Thomson, seguiram-se roubos e perda da sinalização, e por volta de 1990 o lugar havia perdido sua condição de museu. Hoje o guia municipal volta a apresentá-lo como Museu Ferroviário de Baquedano. Seu estado de conservação atual e seus horários de visita devem ser confirmados antes da viagem."
-    },
-    {
-     "t": "Data de construção",
-     "b": "A cronologia do Museu Virtual Ferroviário data de 1913 o início da construção da casa de máquinas, o que coincide com a estimativa de Thomson. As locomotivas conservadas usavam óleo bunker, por isso seus tênderes foram adaptados."
-    }
-   ],
-   "curiosities": [
-    "As locomotivas a vapor deixaram de trabalhar nesta região por volta de 1978.",
-    "Uma sétima locomotiva, a 3530, também estava incluída no decreto, mas foi sucateada."
-   ],
-   "timeline": [
-    {
-     "d": "c. 1912–1913",
-     "t": "Construção estimada da casa de máquinas (Thomson)."
-    },
-    {
-     "d": "1913",
-     "t": "Início da construção (MUVIFE)."
-    },
-    {
-     "d": "c. 1978",
-     "t": "Fim da tração a vapor."
+     "d": "1980",
+     "t": "Criação da comuna de Sierra Gorda, com Baquedano como capital (marco administrativo)."
     },
     {
      "d": "16-12-1983",
-     "t": "O D.S. nº 1639 a declara Monumento Histórico."
+     "t": "O conjunto ferroviário é declarado Monumento Histórico."
     },
     {
-     "d": "1985",
-     "t": "Restauração da Universidade de Antofagasta."
-    },
-    {
-     "d": "c. 1990",
-     "t": "Perde a condição de museu após roubos e deterioração."
+     "d": "c. 1997",
+     "t": "Os projetos de mineração reativam a economia local."
     }
    ],
    "visit": {
-    "access": "Recinto de propriedade da Ferronor, apresentado pela prefeitura como Museu Ferroviário. Condições de entrada, horários e valores pendentes de verificação: consulte o escritório de turismo municipal antes de ir.",
-    "contact": "Escritório de turismo municipal: +56 9 8811 1006 / +56 9 6138 9556."
-   }
+    "access": "Localidade habitada, com livre circulação por suas ruas públicas. Os recintos ferroviários são de propriedade privada: consulte antes de visitá-los.",
+    "how": "Junto à Rodovia 5 Norte, a cerca de 72 km de Antofagasta pela ferrovia.",
+    "contact": "Escritório municipal de turismo de Sierra Gorda: +56 9 8811 1006 ou +56 9 6138 9556, Jaime Guzmán 119, Baquedano."
+   },
+   "safety": [
+    "Há trilhos em uso junto ao pátio: atravesse só pelas passagens autorizadas e não caminhe sobre os trilhos."
+   ]
+  },
+  "estacion-baquedano": {
+   "name": "Estação Ferroviária de Baquedano",
+   "alt": [],
+   "intro": "Por esta plataforma passaram viajantes, correspondência e notícias de todo o pampa. A estação era o ponto onde o trem do Longitudinal Norte se unia à linha de Antofagasta à Bolívia, e o guia turístico municipal a lembra como «a primeira estação do Longino».",
+   "sections": [
+    {
+     "t": "O coração do entroncamento",
+     "b": "Aqui terminava uma viagem e começava outra. Os trens do Longitudinal, que desde 1914 percorriam o norte de sul a norte, encontravam-se em Baquedano com os da linha que unia Antofagasta à Bolívia. Na estação compravam-se as passagens, esperava-se a conexão e despachavam-se as cargas e a correspondência para os povoados e oficinas do deserto."
+    },
+    {
+     "t": "Um ofício para todo o povoado",
+     "b": "Durante décadas, a vida de Baquedano girou em torno deste edifício. Seus habitantes trabalhavam para a ferrovia e atendiam os passageiros e as cargas que passavam pelo entroncamento. Junto à estação ergueu-se o primeiro acampamento de trabalhadores, com casas de adobe como as das oficinas salitreiras."
+    },
+    {
+     "t": "Patrimônio protegido",
+     "b": "Em 1983, a estação de Baquedano, parte de seu material rodante e alguns edifícios do pátio foram declarados Monumento Histórico. Suas estruturas de madeira precisam de restauração em breve, e sua recuperação é uma tarefa que envolve a comunidade e as instituições."
+    }
+   ],
+   "curiosities": [],
+   "visit": {
+    "access": "Edifício patrimonial dentro do pátio ferroviário. Observe-o pelo lado de fora.",
+    "contact": "Escritório municipal de turismo de Sierra Gorda: +56 9 8811 1006 ou +56 9 6138 9556, Jaime Guzmán 119, Baquedano."
+   },
+   "safety": [
+    "O edifício está deteriorado: não entre nem se apoie em suas estruturas.",
+    "Há trilhos em uso junto ao pátio: atravesse só pelas passagens autorizadas e não caminhe sobre os trilhos."
+   ]
+  },
+  "casa-de-maquinas": {
+   "name": "Casa de Máquinas de Baquedano",
+   "alt": [],
+   "intro": "Nesta grande nave dormiam, eram limpas e consertadas as locomotivas que cruzavam o deserto. Hoje abriga cinco máquinas a vapor e é o coração do Monumento Histórico de Baquedano.",
+   "sections": [
+    {
+     "t": "Um refúgio para as locomotivas",
+     "b": "Sua construção começou em 1913, o mesmo ano em que se completou a Rede Norte da Ferrovia Longitudinal. Foi erguida pela companhia britânica que construiu o trecho entre Pueblo Hundido, hoje Diego de Almagro, e Pintados. Ao longo daquelas centenas de quilômetros não havia nenhuma cidade onde instalar uma oficina, e Baquedano passou a ser o lugar onde as máquinas eram guardadas, abasteciam-se de água e combustível e recebiam manutenção. Ao lado dela fica a casa de força."
+    },
+    {
+     "t": "Máquinas da Rede Norte",
+     "b": "As locomotivas conservadas aqui trabalharam na Rede Norte da Ferrovia Longitudinal do Estado. Foram adaptadas para queimar óleo bunker, e seus tênderes, os vagões que levam o combustível e a água, foram modificados para esse combustível. A casa de máquinas continuou em uso até cerca de 1978, quando terminou a tração a vapor no Longitudinal Norte."
+    },
+    {
+     "t": "Salvas do desmanche",
+     "b": "Depois de 1978 começou o desmanche das locomotivas a vapor para vendê-las como sucata. O processo parou em 1983: a pedido do então prefeito Carlos Cantero, o Decreto Supremo n.º 1639, de 16 de dezembro de 1983, declarou Monumento Histórico a casa de máquinas, seis locomotivas a vapor com seus tênderes, vários carros, a casa de força, parte das oficinas e outros veículos, entre eles dois vagões para o transporte de salitre."
+    },
+    {
+     "t": "O primeiro museu",
+     "b": "Em 1985, com financiamento da Municipalidade de Sierra Gorda, a Universidade de Antofagasta restaurou o local: cinco locomotivas ficaram como peças de exposição e a 3511 voltou a funcionar. Um carro foi adaptado como escritório, publicou-se um folheto e instalaram-se placas na rodovia para convidar os viajantes. Hoje o guia turístico municipal apresenta o lugar como Museu Ferroviário de Baquedano."
+    }
+   ],
+   "curiosities": [
+    "O carro adaptado como escritório em 1985 era originalmente um carro-dormitório de madeira. Ainda conserva a cor amarela e as letras «Ferrocarriles del Estado»."
+   ],
+   "timeline": [
+    {
+     "d": "1913",
+     "t": "Começa a construção da casa de máquinas."
+    },
+    {
+     "d": "c. 1978",
+     "t": "Fim da tração a vapor e de seu uso regular."
+    },
+    {
+     "d": "16-12-1983",
+     "t": "D.S. n.º 1639: Monumento Histórico."
+    },
+    {
+     "d": "1985",
+     "t": "Restauração da Universidade de Antofagasta e abertura como museu."
+    }
+   ],
+   "visit": {
+    "access": "Faz parte do pátio ferroviário de Baquedano, que é propriedade privada. A entrada e as visitas guiadas são combinadas com o escritório municipal de turismo.",
+    "contact": "Escritório municipal de turismo de Sierra Gorda: +56 9 8811 1006 ou +56 9 6138 9556, Jaime Guzmán 119, Baquedano."
+   },
+   "safety": [
+    "Não suba nas locomotivas nem nos vagões: eles têm peças soltas, bordas cortantes e superfícies instáveis.",
+    "Pátio ferroviário com trilhos no chão: caminhe com atenção e use calçado fechado.",
+    "Há trilhos em uso junto ao pátio: atravesse só pelas passagens autorizadas e não caminhe sobre os trilhos."
+   ]
   },
   "tornamesa": {
    "name": "Girador ferroviário",
    "alt": [
-    "Mesa giratória"
+    "Plataforma giratória"
    ],
-   "intro": "O girador é uma plataforma giratória que permitia orientar as locomotivas e distribuí-las pelas vias da casa de máquinas.",
+   "intro": "Uma plataforma de aço que girava sobre si mesma permitia virar locomotivas de muitas toneladas e levá-las ao trilho de que precisavam. É uma das peças mais engenhosas do conjunto de Baquedano.",
    "sections": [
     {
      "t": "Como funciona",
-     "b": "Uma locomotiva a vapor anda melhor em um sentido. Para inverter sua direção ou levá-la a uma via de reparo, ela era parada sobre uma ponte móvel que girava em torno de um eixo central. Assim, um único dispositivo distribuía as máquinas por várias vias dispostas em leque."
+     "b": "Uma locomotiva a vapor é feita para andar melhor para a frente. Para inverter seu sentido ou levá-la a um trilho de reparo, ela era parada sobre uma ponte móvel que girava em torno de um eixo central até ficar alinhada com os trilhos de destino. Assim, um único mecanismo distribuía as máquinas para a casa de máquinas e os pátios."
     },
     {
-     "t": "O girador de Baquedano",
-     "b": "Em 2000, Ian Thomson informou que o girador ainda existia e que provavelmente poderia voltar a funcionar sem grandes problemas. Uma fonte colaborativa mais recente o descreve com capacidade para dezesseis locomotivas e em processo de restauração. Ambas as afirmações devem ser conferidas em uma visita técnica."
+     "t": "Uma peça que resistiu ao tempo",
+     "b": "O girador faz parte do recinto da casa de máquinas. Em 2000, o historiador ferroviário Ian Thomson, num estudo para o Conselho de Monumentos Nacionais, observou que seria viável fazê-lo funcionar de novo sem grandes problemas."
+    },
+    {
+     "t": "O tênder do «Presidente Ríos»",
+     "b": "Sobre o girador descansa um tênder com o número 3557, o da locomotiva «Presidente Ríos», batizada em homenagem ao presidente Juan Antonio Ríos. Segundo sua pintura, foi a primeira de sua série construída na Oficina Central de San Bernardo. Falta-lhe um de seus dois truques, os conjuntos de rodas que o sustentavam."
     }
    ],
    "curiosities": [],
-   "visit": {}
+   "visit": {
+    "access": "Faz parte do pátio ferroviário de Baquedano, que é propriedade privada. A entrada e as visitas guiadas são combinadas com o escritório municipal de turismo.",
+    "contact": "Escritório municipal de turismo de Sierra Gorda: +56 9 8811 1006 ou +56 9 6138 9556, Jaime Guzmán 119, Baquedano."
+   },
+   "safety": [
+    "Observe-o de fora: não caminhe sobre a ponte nem dentro da estrutura."
+   ]
   },
   "maestranza": {
    "name": "Oficinas Ferroviárias de Baquedano",
-   "alt": [
-    "Estação-oficina"
-   ],
-   "intro": "A maestranza é a oficina onde se consertam e mantêm locomotivas e vagões. Em Baquedano, a estação e as oficinas nasceram juntas.",
+   "alt": [],
+   "intro": "Uma maestranza é a oficina onde se consertam e mantêm locomotivas e vagões. Em Baquedano, a centenas de quilômetros de qualquer cidade com oficinas, esse ofício era indispensável para que os trens continuassem cruzando o deserto.",
    "sections": [
     {
-     "t": "Uma oficina no meio do deserto",
-     "b": "Desde 1889 projetava-se uma estação com oficinas no entroncamento da linha para a Bolívia com a linha longitudinal. A construção começou em 1910 e transformou Baquedano em um ponto estratégico do norte: aqui eram revisadas as máquinas que precisavam atravessar centenas de quilômetros de deserto."
+     "t": "Por que aqui",
+     "b": "A Ferrovia de Antofagasta à Bolívia tinha suas oficinas em Mejillones, Antofagasta e Calama. Já ao longo de todo o Longitudinal entre Pueblo Hundido e Pintados não havia uma cidade onde instalar uma. A partir de 1919 e durante décadas, a empresa da Ferrovia de Antofagasta à Bolívia operou também esse trecho de 709 quilômetros, e Baquedano tornou-se seu ponto de apoio para guardar as locomotivas, abastecê-las e mantê-las."
     },
     {
-     "t": "Proprietários",
-     "b": "Segundo Thomson, a Ferrovia de Antofagasta à Bolívia vendeu suas instalações de Baquedano à Empresa de Ferrovias do Estado em 1960. A partir de 1990 a rede norte foi operada pela Ferronor, privatizada no fim daquela década. Parte da antiga oficina está incluída na declaração de Monumento Histórico de 1983."
+     "t": "Os ofícios da oficina",
+     "b": "Nas oficinas e na casa de máquinas trabalhavam mecânicos, maquinistas, foguistas e seus ajudantes. Muitos viviam com suas famílias no primeiro acampamento de Baquedano, em casas de adobe a poucos passos dos trilhos."
+    },
+    {
+     "t": "Da ferrovia britânica ao Estado",
+     "b": "Em 1960, a Ferrovia de Antofagasta à Bolívia vendeu suas instalações de Baquedano à Empresa de Ferrovias do Estado. Em 1988 a Rede Norte passou à Corfo, que a chamou de Ferronor, e em 1997 a empresa foi privatizada. Parte das oficinas está incluída na declaração de Monumento Histórico de 1983."
     }
    ],
    "curiosities": [],
    "timeline": [
     {
-     "d": "1889",
-     "t": "Estudo do governo recomenda uma estação com oficinas."
-    },
-    {
-     "d": "1910",
-     "t": "Começa sua construção."
+     "d": "1919",
+     "t": "A Ferrovia de Antofagasta à Bolívia assume a operação do Longitudinal entre Pueblo Hundido e Pintados."
     },
     {
      "d": "1960",
-     "t": "O FCAB vende suas instalações de Baquedano à EFE."
+     "t": "Venda de suas instalações de Baquedano às Ferrovias do Estado."
     },
     {
-     "d": "1990",
-     "t": "A Ferronor começa a operar."
+     "d": "1983",
+     "t": "Parte das oficinas fica protegida como Monumento Histórico."
+    },
+    {
+     "d": "1988",
+     "t": "A Rede Norte passa à Corfo com o nome de Ferronor."
+    },
+    {
+     "d": "1997",
+     "t": "A Ferronor é privatizada."
     }
    ],
-   "visit": {}
+   "visit": {
+    "access": "Faz parte do pátio ferroviário de Baquedano, que é propriedade privada. A entrada e as visitas guiadas são combinadas com o escritório municipal de turismo.",
+    "contact": "Escritório municipal de turismo de Sierra Gorda: +56 9 8811 1006 ou +56 9 6138 9556, Jaime Guzmán 119, Baquedano."
+   },
+   "safety": [
+    "Há estruturas antigas e material fora de uso: não entre em galpões nem em áreas fechadas."
+   ]
   },
   "torre-de-agua": {
-   "name": "Torre de Água",
-   "alt": [],
-   "intro": "As locomotivas a vapor precisavam de grandes quantidades de água. As torres ou reservatórios elevados permitiam abastecer rapidamente os tênderes.",
-   "sections": [],
-   "curiosities": [],
-   "visit": {}
-  },
-  "coches-vagones": {
-   "name": "Carros e vagões de interesse patrimonial",
+   "name": "Caixas-d’água ferroviárias",
    "alt": [
-    "Vagões salitreiros"
+    "Torre de água"
    ],
-   "intro": "Junto às locomotivas conservam-se carros de passageiros e vagões de carga que mostram como se viajava e como o salitre era transportado.",
+   "intro": "Sem água não havia vapor, e sem vapor não havia trens. Em Baquedano, caixas-d’água elevadas abasteciam as locomotivas em pleno deserto do Atacama.",
    "sections": [
     {
-     "t": "O que as fontes registram",
-     "b": "O estudo de Thomson menciona vários carros de passageiros e outros veículos ferroviários, entre eles dois vagões salitreiros, incluídos na declaração de 1983. Uma fonte colaborativa mais recente menciona numerosos carros de passageiros e carros-dormitório. O inventário detalhado de cada veículo, com número e origem, está pendente de verificação."
+     "t": "A água, combustível invisível",
+     "b": "Uma locomotiva a vapor aquece água em sua caldeira até transformá-la em vapor sob pressão, que move os pistões e faz girar as rodas. Por isso, a cada viagem consumia enormes quantidades de água, que precisava reabastecer em pontos fixos do percurso. As ferrovias instalaram caixas-d’água elevadas em lugares estratégicos: do alto, a água descia por gravidade até o tênder."
     },
     {
-     "t": "Inventário do Museu Virtual Ferroviário",
-     "b": "Junto às locomotivas conservam-se vagões de caliche e de salitre, um carro-salão, um carro-dormitório, um carro de correio e vagões-depósito trazidos de vários lugares do Chile. Perto do girador há um tênder que, pela numeração, corresponderia à locomotiva 3557 «Presidente Ríos», a primeira construída na Maestranza Central de San Bernardo."
+     "t": "As caixas-d’água de Baquedano",
+     "b": "Antes da chegada do Longitudinal, a Ferrovia de Antofagasta à Bolívia já tinha aqui um tanque de água para suas locomotivas. Com a nova ferrovia, o abastecimento cresceu: hoje se conserva uma caixa-d’água elevada na entrada da casa de máquinas, e outras duas de desenho parecido, junto ao primeiro acampamento, abasteciam as locomotivas do Longitudinal."
     }
    ],
-   "curiosities": [],
-   "visit": {}
+   "curiosities": [
+    "Embora as locomotivas de Baquedano tenham sido adaptadas para queimar óleo, continuaram precisando de água: o combustível aquecia a caldeira, mas o vapor que as movia vinha da água."
+   ],
+   "visit": {
+    "access": "Faz parte do pátio ferroviário de Baquedano, que é propriedade privada. A entrada e as visitas guiadas são combinadas com o escritório municipal de turismo.",
+    "contact": "Escritório municipal de turismo de Sierra Gorda: +56 9 8811 1006 ou +56 9 6138 9556, Jaime Guzmán 119, Baquedano."
+   },
+   "safety": [
+    "Não suba nas caixas-d’água nem em suas estruturas de apoio."
+   ]
+  },
+  "coches-vagones": {
+   "name": "Carros e vagões do conjunto ferroviário",
+   "alt": [
+    "Vagões salitreiros",
+    "Vagões de caliche"
+   ],
+   "intro": "Junto às locomotivas conservam-se carros de passageiros e vagões de carga. Eles mostram como se viajava pelo norte e como o caliche e o salitre chegavam do pampa aos portos.",
+   "sections": [
+    {
+     "t": "Carros para longas viagens",
+     "b": "Entre os carros conservados há carros-dormitório de madeira, testemunhas das viagens de vários dias do Longitudinal. Um deles, com a inscrição «Car N.º 29», mantém os mecanismos das janelas e uma de suas sacadas. Outro foi adaptado como escritório da casa de máquinas e conserva a cor amarela e as letras «Ferrocarriles del Estado»."
+    },
+    {
+     "t": "Vagões para o caliche e o salitre",
+     "b": "Os vagões de caliche levavam o mineral do pampa até as usinas de beneficiamento. O vagão C5Ct-747 tem chassi metálico com laterais de madeira, tara de 12.840 quilos e capacidade para até 35.000. Pertenceu a uma ferrovia salitreira de bitola larga, de 1.435 milímetros, diferente da bitola métrica do Longitudinal."
+    },
+    {
+     "t": "Protegidos desde 1983",
+     "b": "O Decreto Supremo n.º 1639, de 16 de dezembro de 1983, incluiu no Monumento Histórico vários carros de diferentes origens e épocas e outros veículos de material rodante, entre eles dois vagões para o transporte de salitre."
+    }
+   ],
+   "curiosities": [
+    "A locomotiva 3525 está estacionada entre os vagões salitreiros, longe da casa de máquinas."
+   ],
+   "visit": {
+    "access": "Faz parte do pátio ferroviário de Baquedano, que é propriedade privada. A entrada e as visitas guiadas são combinadas com o escritório municipal de turismo.",
+    "contact": "Escritório municipal de turismo de Sierra Gorda: +56 9 8811 1006 ou +56 9 6138 9556, Jaime Guzmán 119, Baquedano."
+   },
+   "safety": [
+    "Não suba nas locomotivas nem nos vagões: eles têm peças soltas, bordas cortantes e superfícies instáveis.",
+    "A madeira e o metal estão frágeis depois de muitos anos ao sol."
+   ]
   },
   "otros-elementos-ferroviarios": {
-   "name": "Outros edifícios e elementos do conjunto ferroviário",
+   "name": "Casa de força e acampamentos ferroviários",
    "alt": [
     "Casa de força",
     "Acampamentos ferroviários"
    ],
-   "intro": "O conjunto ferroviário vai além das locomotivas: inclui a casa de força, parte da oficina e os acampamentos onde viviam os trabalhadores.",
+   "intro": "O conjunto ferroviário de Baquedano não era só um lugar de trens: era também um espaço de trabalho e de vida comunitária, com sua casa de força, seus galpões e os acampamentos onde viviam as famílias ferroviárias.",
    "sections": [
     {
-     "t": "Casa de força e oficina",
-     "b": "A casa de força fornecia energia ao recinto. Thomson sugere que ela pode ter sido construída pela Ferrovia de Antofagasta à Bolívia e a inclui, junto com parte da oficina, entre os bens da declaração de 1983."
+     "t": "A casa de força",
+     "b": "A casa de força fornecia energia ao pátio ferroviário. Faz parte do Monumento Histórico declarado em 1983, junto com a casa de máquinas e parte das oficinas. Acredita-se que possa ter sido construída pela Ferrovia de Antofagasta à Bolívia, pois seu estilo difere do da casa de máquinas vizinha."
     },
     {
-     "t": "Acampamentos ferroviários",
-     "b": "O guia turístico municipal menciona os acampamentos ferroviários entre os atrativos de Baquedano. Ali viveram as famílias de maquinistas, foguistas e mecânicos. Sua história detalhada aguarda depoimentos locais e fontes de arquivo."
+     "t": "O primeiro acampamento",
+     "b": "As primeiras moradias dos trabalhadores foram erguidas junto à antiga estação da ferrovia longitudinal, com casas de adobe como as das oficinas salitreiras. Ali viviam maquinistas, foguistas, mecânicos e suas famílias, a poucos metros dos trilhos. Junto ao acampamento, duas caixas-d’água elevadas abasteciam as locomotivas."
+    },
+    {
+     "t": "Um povoado que cresceu com os trilhos",
+     "b": "Em junho de 1926 foi fundado, junto ao pátio ferroviário, o vilarejo que os moradores chamaram de «El Pueblo». Mais tarde chegaram famílias das oficinas salitreiras que fechavam, e as construções do povoado foram mudando junto com a ferrovia."
     }
    ],
    "curiosities": [],
-   "visit": {}
+   "visit": {
+    "access": "Faz parte do pátio ferroviário de Baquedano, que é propriedade privada. A entrada e as visitas guiadas são combinadas com o escritório municipal de turismo.",
+    "contact": "Escritório municipal de turismo de Sierra Gorda: +56 9 8811 1006 ou +56 9 6138 9556, Jaime Guzmán 119, Baquedano."
+   },
+   "timeline": [
+    {
+     "d": "06-1926",
+     "t": "Fundação de «El Pueblo» junto ao pátio ferroviário."
+    },
+    {
+     "d": "1983",
+     "t": "A casa de força fica protegida como Monumento Histórico."
+    }
+   ],
+   "safety": [
+    "Respeite as casas habitadas e a privacidade de seus moradores.",
+    "Não entre em construções deterioradas."
+   ]
   },
   "locomotora-3511": {
-   "name": "Locomotiva nº 3511",
+   "name": "Locomotiva n.º 3511",
    "alt": [
     "A 3511"
    ],
-   "intro": "A 3511 é a locomotiva que aparece no logotipo de Historias de la Pampa. É uma máquina a vapor Baldwin tipo W que, segundo as fontes, transportou uma comitiva presidencial e ainda fazia excursões pelo deserto em 1990.",
+   "intro": "A 3511 é a locomotiva do logotipo de Historias de la Pampa. Esta Baldwin tipo W cruzou a cordilheira na Ferrovia Transandina, puxou o trem que trouxe ao Chile o presidente argentino Juan Domingo Perón e foi a única locomotiva do conjunto que voltou a funcionar depois da restauração de 1985.",
    "sections": [
     {
-     "t": "Uma locomotiva com história",
-     "b": "Segundo Ian Thomson, no início da década de 1950 a 3511 puxou um trem que levava a comitiva do presidente argentino Juan Domingo Perón durante sua visita. Em setembro de 1990 foi fotografada em Baquedano aguardando a partida de uma excursão pelo deserto do Atacama."
+     "t": "Da Transandina ao deserto",
+     "b": "No início da década de 1950, quando estava designada à Ferrovia Transandina Chilena, a 3511 puxou o trem que trouxe ao Chile, em visita oficial, o presidente argentino Juan Domingo Perón. Mais tarde chegou ao norte, onde trabalhou na Rede Norte."
     },
     {
-     "t": "Dos trilhos ao monumento",
-     "b": "Em 1996 a 3511 foi declarada inoperante. Em setembro de 1999, a Ferronor anunciou que ela seria reparada. Segundo um relatório de Ian Thomson de janeiro de 2003, a locomotiva ainda mal tinha condições de operar e circulou uma única vez em 2002, em fevereiro, em uma atividade promovida pela prefeita de Sierra Gorda para lembrar o patrimônio ferroviário de Baquedano. Não encontramos fontes posteriores sobre seu estado de conservação atual, que fica pendente de verificação."
+     "t": "A máquina que voltou à vida",
+     "b": "Em 1985, a Universidade de Antofagasta a escolheu por seu bom estado para devolvê-la a uma condição de funcionamento; para repará-la usaram-se peças da locomotiva 3530. Curiosamente, ninguém no projeto sabia então de sua passagem pela Transandina. Em setembro de 1990 ainda puxava excursões turísticas pelo deserto do Atacama."
     },
     {
-     "t": "Transandino e visita de Perón",
-     "b": "O Museu Virtual Ferroviário indica que a 3511 serviu na Ferrovia Transandina por Los Andes e foi usada durante uma visita oficial de Juan Domingo Perón. Perón visitou oficialmente o Chile em fevereiro de 1953; nenhuma fonte consultada precisa a data exata da viagem da 3511. Hoje está na garagem do conjunto. O ano de fabricação e suas restaurações continuam pendentes de verificação."
+     "t": "Guardada a sete chaves",
+     "b": "Quando o primeiro museu entrou em decadência, a 3511 foi a única peça que se salvou da deterioração: a Ferronor a guardou trancada em outra parte do pátio. Em 1996 foi declarada inoperante, e em fevereiro de 2002 circulou mais uma vez, numa atividade promovida pela prefeita de Sierra Gorda para lembrar o patrimônio ferroviário de Baquedano."
     }
    ],
    "curiosities": [
-    "É a única locomotiva do recinto com registros fotográficos publicados de excursões turísticas em funcionamento (1990)."
+    "É a única locomotiva do conjunto que não está dentro da casa de máquinas: fica guardada na cocheira do pátio."
    ],
    "timeline": [
     {
      "d": "c. 1950–1953",
-     "t": "Transporta a comitiva do presidente Perón (Thomson)."
+     "t": "Puxa o trem que traz ao Chile o presidente Perón."
     },
     {
      "d": "1983",
      "t": "Incluída na declaração de Monumento Histórico."
     },
     {
+     "d": "1985",
+     "t": "Volta a funcionar após a restauração da Universidade de Antofagasta."
+    },
+    {
      "d": "09-1990",
-     "t": "Fotografada operando uma excursão no deserto."
+     "t": "Puxa excursões turísticas pelo deserto."
     },
     {
      "d": "1996",
      "t": "Declarada inoperante."
     },
     {
-     "d": "09-1999",
-     "t": "A Ferronor anuncia seu reparo."
-    },
-    {
      "d": "02-2002",
-     "t": "Circula uma vez em uma atividade municipal sobre o patrimônio ferroviário."
+     "t": "Circula uma vez numa atividade municipal sobre o patrimônio ferroviário."
     }
    ],
-   "visit": {}
+   "visit": {
+    "access": "Fica no pátio ferroviário de Baquedano, que é propriedade privada. A entrada é combinada com o escritório municipal de turismo.",
+    "contact": "Escritório municipal de turismo de Sierra Gorda: +56 9 8811 1006 ou +56 9 6138 9556, Jaime Guzmán 119, Baquedano."
+   },
+   "safety": [
+    "Não suba nas locomotivas nem nos vagões: eles têm peças soltas, bordas cortantes e superfícies instáveis."
+   ]
   },
   "locomotora-3501": {
-   "name": "Locomotiva nº 3501",
+   "name": "Locomotiva n.º 3501",
    "alt": [],
-   "intro": "A 3501 é uma das quatro locomotivas Baldwin tipo W conservadas na casa de máquinas de Baquedano.",
-   "sections": [],
+   "intro": "A 3501 abre a numeração das tipo W, uma das famílias de locomotivas de maior sucesso da Rede Norte. É uma Baldwin conservada na casa de máquinas de Baquedano.",
+   "sections": [
+    {
+     "t": "A primeira da série",
+     "b": "Seu número, 3501, é o primeiro da série tipo W da Rede Norte. Como suas irmãs conservadas em Baquedano, foi fabricada pela Baldwin nos Estados Unidos e trabalhou no Longitudinal Norte até o fim da tração a vapor, por volta de 1978."
+    }
+   ],
    "curiosities": [],
-   "visit": {}
+   "visit": {
+    "access": "Fica no pátio ferroviário de Baquedano, que é propriedade privada. A entrada é combinada com o escritório municipal de turismo.",
+    "contact": "Escritório municipal de turismo de Sierra Gorda: +56 9 8811 1006 ou +56 9 6138 9556, Jaime Guzmán 119, Baquedano."
+   },
+   "timeline": [
+    {
+     "d": "1983",
+     "t": "Incluída na declaração de Monumento Histórico."
+    },
+    {
+     "d": "1985",
+     "t": "Restaurada como peça de exposição."
+    }
+   ],
+   "safety": [
+    "Não suba nas locomotivas nem nos vagões: eles têm peças soltas, bordas cortantes e superfícies instáveis."
+   ]
   },
   "locomotora-3518": {
-   "name": "Locomotiva nº 3518",
+   "name": "Locomotiva n.º 3518",
    "alt": [],
-   "intro": "A 3518 é outra das locomotivas Baldwin tipo W da antiga Rede Norte que ficaram em Baquedano.",
+   "intro": "A 3518 é uma Baldwin tipo W que não percorreu só o norte do Chile: nos anos cinquenta foi enviada à Ferrovia de Arica a La Paz e arrendada à sua seção boliviana.",
    "sections": [
     {
-     "t": "Dados a verificar",
-     "b": "Já se afirmou que em 1954 ela foi destinada à Ferrovia de Arica a La Paz e depois arrendada à sua seção boliviana. Não encontramos fonte que o confirme, por isso o dado continua pendente."
-    }
-   ],
-   "curiosities": [],
-   "visit": {}
-  },
-  "locomotora-3525": {
-   "name": "Locomotiva nº 3525",
-   "alt": [],
-   "intro": "A 3525 é uma Baldwin tipo W «Mikado». Fotografias publicadas a mostram dentro da antiga casa de máquinas em 2012 e 2013.",
-   "sections": [
-    {
-     "t": "Serviço na Rede Norte",
-     "b": "Segundo o Museu Virtual Ferroviário, a 3525 trabalhou durante muitos anos entre La Calera e Pueblo Hundido (hoje Diego de Almagro). Por volta de 1957, as Mikado tipo W ampliaram seu raio até Pintados e Iquique. Foi retirada de serviço pelo Decreto 5/13, de 19 de julho de 1978, e declarada Monumento Histórico pelo D.S. nº 1639 de 1983."
-    }
-   ],
-   "curiosities": [],
-   "visit": {}
-  },
-  "locomotora-3573": {
-   "name": "Locomotiva nº 3573",
-   "alt": [],
-   "intro": "A 3573 foi construída pela empresa alemã Borsig com os mesmos projetos das Baldwin tipo W.",
-   "sections": [
-    {
-     "t": "Da Ferrovia de Arica a La Paz",
-     "b": "Segundo Thomson, a 3573 foi construída originalmente para a Ferrovia de Arica a La Paz. Depois chegou à rede norte e faz parte do conjunto protegido de Baquedano. Seu ano de fabricação está pendente de verificação."
-    }
-   ],
-   "curiosities": [],
-   "visit": {}
-  },
-  "locomotora-3223": {
-   "name": "Locomotiva nº 3223",
-   "alt": [],
-   "intro": "A 3223 é a única locomotiva do conjunto que pertenceu à frota original da empresa que construiu a linha longitudinal.",
-   "sections": [
-    {
-     "t": "Uma Henschel tipo Q",
-     "b": "Segundo Thomson, a 3223 foi fabricada pela empresa alemã Henschel. É do tipo Q, com disposição de rodas 2-6-0, e é a única sobrevivente em Baquedano da frota da Chilean Northern Railway, a companhia britânica que construiu o trecho longitudinal entre Pueblo Hundido e Pintados."
-    },
-    {
-     "t": "Identificação a confirmar",
-     "b": "Há uma discrepância na identificação desta máquina na documentação de proteção patrimonial. Os dados técnicos (Henschel, tipo Q, 2-6-0) vêm de Thomson e devem ser confirmados antes de serem considerados definitivos."
-    }
-   ],
-   "curiosities": [],
-   "visit": {}
-  },
-  "locomotora-3530": {
-   "name": "Locomotiva nº 3530 (desaparecida)",
-   "alt": [],
-   "intro": "A 3530 esteve em Baquedano e foi incluída no decreto de 1983, mas foi sucateada. Sua ficha lembra que o patrimônio também se perde.",
-   "sections": [
-    {
-     "t": "Uma ausência documentada",
-     "b": "Thomson indica que a 3530 estava protegida pelo decreto de Monumento Histórico, mas foi desmontada para virar sucata. Não há documentação conclusiva sobre a conservação de algumas de suas peças, nem dados técnicos verificados. É apresentada como patrimônio de consulta virtual."
-    }
-   ],
-   "curiosities": [],
-   "visit": {}
-  },
-  "chacabuco": {
-   "name": "Salitreira Chacabuco",
-   "alt": [
-    "Antiga Oficina Chacabuco",
-    "Campo de prisioneiros políticos de Chacabuco"
-   ],
-   "intro": "Chacabuco foi uma das últimas grandes salitreiras construídas no Chile. Inaugurada em 1924, fechou poucos anos depois e, em 1973, foi transformada em campo de prisioneiros políticos. Hoje é Monumento Histórico e lugar de memória.",
-   "sections": [
-    {
-     "t": "Origem e construção",
-     "b": "Chacabuco foi construída entre 1922 e 1924 em terrenos da antiga salitreira Lastenia. Seus proprietários foram a Anglo Nitrate Company e, depois, a Anglo Lautaro Nitrate Company. Segundo Thomson, foi a última e a maior das salitreiras que usaram o sistema Shanks, com produção de cerca de 150 mil toneladas métricas de salitre por ano. As estimativas de sua força de trabalho variam entre 1.500 e mais de 3.000 pessoas."
-    },
-    {
-     "t": "A vida na salitreira",
-     "b": "Como outras salitreiras, Chacabuco era uma cidade completa, com moradias para os trabalhadores e suas famílias e espaços comunitários. As fontes mencionam um teatro, cujo edifício ainda se conserva, além de biblioteca, piscina e espaços esportivos. As fichas individuais de cada edifício serão incorporadas quando houver registros suficientes."
-    },
-    {
-     "t": "O fechamento",
-     "b": "A crise econômica dos anos 1930 e o declínio do sistema Shanks paralisaram a salitreira. As fontes não coincidem na data: Thomson e outros autores indicam que ela parou em 1938; a imprensa regional e outras fontes apontam 1940 como fechamento definitivo. Nas décadas seguintes começou seu desmonte. Em 1968 foi adquirida pela Soquimich e, em 26 de julho de 1971, o Decreto Supremo nº 1749 a declarou Monumento Histórico."
-    },
-    {
-     "t": "Campo de prisioneiros e memória",
-     "b": "Após o golpe de Estado de 1973, em 10 de novembro daquele ano Chacabuco foi aberta como campo de prisioneiros políticos, com detidos trazidos de diferentes partes do país. Foi um dos maiores centros de detenção do Chile. Os números variam: um decreto de 2018 fala em cerca de 1.300 prisioneiros e outras fontes em até 1.800. O campo funcionou até 1975, embora algumas fontes indiquem o fim de 1974. Hoje o lugar é reconhecido como Monumento Histórico e Lugar de Memória, e as associações de ex-prisioneiros lembram que não se trata apenas de uma atração turística."
-    },
-    {
-     "t": "Conservação e presente",
-     "b": "Segundo Thomson, os militares abandonaram o local em 1979 e ele foi entregue ao Ministério de Bens Nacionais. Em 1990 começou uma restauração com recursos da Alemanha e, em 1992, foi aberto à visitação. Em 2018, um novo decreto modificou sua declaração a pedido da Corporação Memória Campo de Prisioneiros Políticos de Chacabuco. Em seu centenário, em 2024, foi lançado um passeio virtual em 3D."
-    },
-    {
-     "t": "Proteção",
-     "b": "Além do D.S. nº 1749 de 1971, o D.S. nº 536 de 1989 incorporou suas pilhas de rejeito (tortas de ripio) e o D.S. nº 9 de 2018 modificou sua denominação e limites como «Oficina Salitrera y Campo de Prisioneros Chacabuco»."
+     "t": "Uma viajante internacional",
+     "b": "Trabalhou durante muitos anos na Rede Norte das Ferrovias do Estado. Pelo Decreto 5/319, de 31 de dezembro de 1954, foi destinada à Ferrovia de Arica a La Paz, e pelo Decreto A.T.M. n.º 0682/209, de 29 de agosto de 1955, foi arrendada à seção boliviana dessa linha. Seu tênder, do tipo Vanderbilt, foi modificado para carregar óleo."
     }
    ],
    "curiosities": [
-    "Chacabuco fica ao lado da Rodovia 5, perto do entroncamento para Calama.",
-    "Foi construída a um custo de cerca de um milhão de libras esterlinas, segundo o Álbum del Desierto."
+    "Os tênderes Vanderbilt são reconhecidos por seu tanque cilíndrico, parecido com um grande tambor deitado."
+   ],
+   "visit": {
+    "access": "Fica no pátio ferroviário de Baquedano, que é propriedade privada. A entrada é combinada com o escritório municipal de turismo.",
+    "contact": "Escritório municipal de turismo de Sierra Gorda: +56 9 8811 1006 ou +56 9 6138 9556, Jaime Guzmán 119, Baquedano."
+   },
+   "timeline": [
+    {
+     "d": "31-12-1954",
+     "t": "Destinada à Ferrovia de Arica a La Paz."
+    },
+    {
+     "d": "29-08-1955",
+     "t": "Arrendada à seção boliviana dessa linha."
+    },
+    {
+     "d": "1983",
+     "t": "Incluída na declaração de Monumento Histórico."
+    }
+   ],
+   "safety": [
+    "Não suba nas locomotivas nem nos vagões: eles têm peças soltas, bordas cortantes e superfícies instáveis."
+   ]
+  },
+  "locomotora-3525": {
+   "name": "Locomotiva n.º 3525",
+   "alt": [],
+   "intro": "A 3525 é uma Baldwin tipo W que ainda traz na cabine um registro escrito à mão de seu último grande reparo, feito em Iquique em 1971.",
+   "sections": [
+    {
+     "t": "De La Calera ao Norte Grande",
+     "b": "Trabalhou durante muitos anos entre La Calera e Pueblo Hundido, hoje Diego de Almagro. Por volta de 1957, quando as tipo W ampliaram seu percurso, chegou até Pintados e Iquique. Foi retirada de serviço pelo Decreto 5/13, de 19 de julho de 1978, e declarada Monumento Histórico em 1983."
+    },
+    {
+     "t": "As marcas de seu trabalho",
+     "b": "Foi adaptada para queimar óleo, tem um tênder cilíndrico do tipo Vanderbilt e conserva o capuz da chaminé. Em sua cabine lê-se uma inscrição: «Reparada el 27 de mayo del 71, Iquique». Está estacionada entre os vagões salitreiros, longe da casa de máquinas."
+    }
+   ],
+   "curiosities": [
+    "Seu próprio tênder está junto à locomotiva 3518: com os anos, tênderes e locomotivas do conjunto acabaram trocados."
+   ],
+   "visit": {
+    "access": "Fica no pátio ferroviário de Baquedano, que é propriedade privada. A entrada é combinada com o escritório municipal de turismo.",
+    "contact": "Escritório municipal de turismo de Sierra Gorda: +56 9 8811 1006 ou +56 9 6138 9556, Jaime Guzmán 119, Baquedano."
+   },
+   "timeline": [
+    {
+     "d": "c. 1957",
+     "t": "As tipo W estendem seu percurso até Pintados e Iquique."
+    },
+    {
+     "d": "27-05-1971",
+     "t": "Reparada em Iquique, segundo a inscrição da cabine."
+    },
+    {
+     "d": "19-07-1978",
+     "t": "Retirada de serviço pelo Decreto 5/13."
+    },
+    {
+     "d": "16-12-1983",
+     "t": "Declarada Monumento Histórico."
+    }
+   ],
+   "safety": [
+    "Não suba nas locomotivas nem nos vagões: eles têm peças soltas, bordas cortantes e superfícies instáveis."
+   ]
+  },
+  "locomotora-3573": {
+   "name": "Locomotiva n.º 3573",
+   "alt": [],
+   "intro": "A 3573 é uma tipo W de alma norte-americana e corpo alemão: foi fabricada pela firma Borsig seguindo os projetos da Baldwin, para a Ferrovia de Arica a La Paz.",
+   "sections": [
+    {
+     "t": "Projeto americano, fábrica alemã",
+     "b": "Foi construída pela empresa alemã Borsig com os mesmos projetos técnicos das Baldwin tipo W, para a Ferrovia de Arica a La Paz. Mais tarde chegou à Rede Norte. Foi adaptada para queimar óleo e tem um tênder do tipo Vanderbilt que não é o original."
+    }
+   ],
+   "curiosities": [
+    "Em Baquedano convivem locomotivas fabricadas nos Estados Unidos e na Alemanha que pertencem a uma mesma família de projeto."
+   ],
+   "visit": {
+    "access": "Fica no pátio ferroviário de Baquedano, que é propriedade privada. A entrada é combinada com o escritório municipal de turismo.",
+    "contact": "Escritório municipal de turismo de Sierra Gorda: +56 9 8811 1006 ou +56 9 6138 9556, Jaime Guzmán 119, Baquedano."
+   },
+   "timeline": [
+    {
+     "d": "1983",
+     "t": "Incluída na declaração de Monumento Histórico."
+    }
+   ],
+   "safety": [
+    "Não suba nas locomotivas nem nos vagões: eles têm peças soltas, bordas cortantes e superfícies instáveis."
+   ]
+  },
+  "locomotora-3223": {
+   "name": "Locomotiva n.º 3223",
+   "alt": [],
+   "intro": "A 3223 é o projeto mais antigo do conjunto e a única que pertenceu à companhia britânica que construiu o Longitudinal entre Pueblo Hundido e Pintados.",
+   "sections": [
+    {
+     "t": "Uma Henschel tipo Q",
+     "b": "Foi fabricada pela empresa alemã Henschel. É do tipo Q, com disposição de rodas 2-6-0, e tecnologicamente um pouco mais primitiva que as tipo W ao seu redor. Foi a única do conjunto que fez parte da frota da Chilean Northern Railway, a companhia que construiu o trecho longitudinal entre Pueblo Hundido e Pintados."
+    },
+    {
+     "t": "Detalhes de fábrica",
+     "b": "Tem um desenho mais europeu que as Mikado e foi adaptada para queimar óleo. Suas peças guardam marcas de origem: as ferragens das rodas motrizes foram fabricadas pela Krupp em 1912, e o gancho de engate, em 1914, os anos em que o Longitudinal era construído e inaugurado."
+    }
+   ],
+   "curiosities": [],
+   "visit": {
+    "access": "Fica no pátio ferroviário de Baquedano, que é propriedade privada. A entrada é combinada com o escritório municipal de turismo.",
+    "contact": "Escritório municipal de turismo de Sierra Gorda: +56 9 8811 1006 ou +56 9 6138 9556, Jaime Guzmán 119, Baquedano."
+   },
+   "timeline": [
+    {
+     "d": "1912",
+     "t": "Data de fabricação das ferragens de suas rodas motrizes (Krupp)."
+    },
+    {
+     "d": "1983",
+     "t": "Incluída na declaração de Monumento Histórico."
+    }
+   ],
+   "safety": [
+    "Não suba nas locomotivas nem nos vagões: eles têm peças soltas, bordas cortantes e superfícies instáveis."
+   ]
+  },
+  "locomotora-3530": {
+   "name": "Locomotiva n.º 3530 (desaparecida)",
+   "alt": [],
+   "intro": "A 3530 fazia parte do conjunto protegido em 1983, mas foi sucateada. Suas peças ajudaram outra locomotiva, a 3511, a voltar a circular.",
+   "sections": [
+    {
+     "t": "Protegida, mas perdida",
+     "b": "O Decreto Supremo n.º 1639 de 1983 incluiu a 3530 entre as locomotivas protegidas de Baquedano. No entanto, foi desmontada como sucata: argumentou-se que seu desmanche já havia começado quando chegou a ordem de deter o processo."
+    },
+    {
+     "t": "Uma herança na 3511",
+     "b": "Em 1985, durante a restauração da casa de máquinas, usaram-se peças da 3530 para devolver a 3511 a uma condição de funcionamento. Assim, parte desta máquina continuou percorrendo o deserto."
+    }
+   ],
+   "curiosities": [],
+   "visit": {
+    "access": "Esta locomotiva não existe mais como peça completa; sua ficha é de consulta."
+   },
+   "timeline": [
+    {
+     "d": "16-12-1983",
+     "t": "Incluída na declaração de Monumento Histórico."
+    },
+    {
+     "d": "1985",
+     "t": "Suas peças são usadas para reparar a 3511."
+    }
+   ]
+  },
+  "chacabuco": {
+   "name": "Oficina Salitreira Chacabuco",
+   "alt": [
+    "Ex-Oficina Chacabuco",
+    "Campo de prisioneiros políticos de Chacabuco"
+   ],
+   "intro": "Chacabuco foi a última grande cidade do salitre erguida com o sistema Shanks. Inaugurada em 1924, foi durante anos o coração do Cantão Central; décadas depois de seu fechamento, tornou-se campo de prisioneiros políticos. Hoje é Monumento Histórico e Sítio de Memória.",
+   "sections": [
+    {
+     "t": "A última grande oficina Shanks",
+     "b": "Chacabuco foi construída entre 1922 e 1924 em terrenos da antiga oficina Lastenia, com um custo superior a um milhão de libras esterlinas. Sua construção está associada à Companhia Salitreira Lastenia e à The Lautaro Nitrate Company, que absorveu a primeira em 1923; ambas eram ligadas ao empresário croata Pascual Baburizza. Foi a última e a maior das oficinas que usaram o sistema Shanks, no qual o caliche era dissolvido em água quente para cristalizar o salitre. Segundo o geógrafo Óscar Bermúdez, foi projetada para produzir 15.000 toneladas de salitre por mês."
+    },
+    {
+     "t": "Uma cidade modelo no deserto",
+     "b": "O Conselho de Monumentos Nacionais a reconhece como a oficina principal do Cantão Central e como um modelo de organização urbana. Tinha moradias para operários, empregados e suas famílias, armazém da companhia, escola, igreja, praça e um teatro que ainda se ergue como seu edifício emblemático. Sua paróquia, impulsionada por Baburizza, começou a funcionar em setembro de 1925. Bermúdez calculou entre 1.400 e 1.700 trabalhadores e uma população total de 5.000 a 7.000 pessoas."
+    },
+    {
+     "t": "Resistir à crise",
+     "b": "A crise mundial de 1930 parou quase todas as oficinas Shanks ao longo da ferrovia de Antofagasta à Bolívia. Chacabuco foi a exceção: continuou trabalhando vários anos mais, até sua paralisação em 1938. Depois, boa parte de sua maquinaria foi retirada. Em 1968 passou às mãos da Soquimich, e em 26 de julho de 1971 o Decreto Supremo n.º 1749 a declarou Monumento Histórico."
+    },
+    {
+     "t": "Campo de prisioneiros e memória",
+     "b": "Após o golpe de Estado de 1973, em novembro daquele ano Chacabuco foi transformada em campo de prisioneiros políticos, com detidos trazidos de diferentes regiões do país. Funcionou até abril de 1975, e por ele passaram cerca de 1.300 pessoas. Os prisioneiros organizaram aulas, oficinas, peças de teatro e atividades artísticas como formas de resistência e de cuidado mútuo. As associações de ex-prisioneiros lembram que este não é apenas um atrativo turístico, mas um lugar de memória."
+    },
+    {
+     "t": "Proteção e presente",
+     "b": "Os militares abandonaram o local em 1979, e ele ficou a cargo do Ministério de Bens Nacionais. Em 1990 começou uma restauração e em 1992 foi aberto a visitas. O D.S. n.º 536 de 1989 incorporou à proteção seus montes de rejeitos, e o Decreto n.º 9 de 2018, solicitado pela Corporação Memória Campo de Prisioneiros Políticos de Chacabuco, a reconheceu como «Oficina Salitreira e Campo de Prisioneiros Chacabuco». Em 2024, em seu centenário, foi lançado um passeio virtual em 3D."
+    }
+   ],
+   "curiosities": [
+    "Os montes de rejeitos, as grandes colinas de material descartado que cercam a oficina, também estão protegidos como parte do monumento.",
+    "Chacabuco foi o primeiro bem de patrimônio industrial declarado Monumento Nacional no Chile, em 1971."
    ],
    "timeline": [
     {
      "d": "1922",
-     "t": "Começa a construção em terrenos da antiga salitreira Lastenia."
+     "t": "Começa a construção em terrenos da ex-oficina Lastenia."
     },
     {
      "d": "1924",
      "t": "Inauguração."
     },
     {
-     "d": "1938 / 1940",
-     "t": "Paralisação (as fontes divergem quanto ao ano)."
+     "d": "09-1925",
+     "t": "Começa a funcionar sua paróquia."
+    },
+    {
+     "d": "1938",
+     "t": "Paralisação da oficina."
     },
     {
      "d": "1968",
-     "t": "Adquirida pela Soquimich."
+     "t": "Passa às mãos da Soquimich."
     },
     {
      "d": "26-07-1971",
-     "t": "D.S. nº 1749: Monumento Histórico."
+     "t": "D.S. n.º 1749: Monumento Histórico."
     },
     {
-     "d": "10-11-1973",
-     "t": "Abre como campo de prisioneiros políticos."
+     "d": "11-1973",
+     "t": "Transformada em campo de prisioneiros políticos."
     },
     {
-     "d": "1974 / 1975",
-     "t": "Fechamento do campo (as fontes divergem)."
+     "d": "04-1975",
+     "t": "Fechamento do campo de prisioneiros."
     },
     {
      "d": "1979",
-     "t": "Entregue ao Ministério de Bens Nacionais."
+     "t": "Fica a cargo do Ministério de Bens Nacionais."
     },
     {
-     "d": "1990–1992",
-     "t": "Restauração e abertura à visitação."
+     "d": "1992",
+     "t": "Abertura a visitas após a restauração."
     },
     {
-     "d": "2018",
-     "t": "O Decreto nº 9 modifica sua declaração."
+     "d": "15-01-2018",
+     "t": "Decreto n.º 9: nova denominação e limites."
     },
     {
      "d": "2024",
-     "t": "Centenário e passeio virtual em 3D."
+     "t": "Centenário e passeio virtual 3D."
     }
    ],
    "visit": {
-    "access": "Sítio patrimonial e de memória. As condições de visita, horários e valores vigentes devem ser confirmados antes da viagem com a instituição responsável ou com o escritório de turismo municipal. Percorra apenas as áreas liberadas: há muros e telhados instáveis.",
-    "how": "Ao lado da Rodovia 5, perto do entroncamento para Calama (Rodovia 25).",
-    "duration": "Variável conforme o percurso liberado.",
-    "difficulty": "Terreno de terra e cascalho, com desníveis."
+    "access": "Sítio patrimonial e de memória. Antes de viajar, confirme dias, horários e condições de visita no escritório municipal de turismo. Percorra só as áreas liberadas.",
+    "how": "Junto à Rodovia 5, perto do entroncamento para Calama (Rodovia 25).",
+    "contact": "Escritório municipal de turismo de Sierra Gorda: +56 9 8811 1006 ou +56 9 6138 9556, Jaime Guzmán 119, Baquedano."
    },
    "safety": [
-    "É um lugar de memória: comporte-se com respeito.",
-    "Não suba em muros nem telhados.",
+    "É um sítio de memória: percorra-o com respeito.",
+    "Não suba em muros nem telhados: há estruturas instáveis.",
     "Leve água, proteção solar e calçado fechado."
    ]
   },
   "lastenia-salinas": {
-   "name": "Salitreira Lastenia Salinas",
+   "name": "Oficina Salitreira Lastenia Salinas",
    "alt": [
-    "Oficina Lastenia"
+    "Oficina Lastenia",
+    "La Salinas"
    ],
-   "intro": "Lastenia é a salitreira em cujos terrenos foi erguida Chacabuco. Em 2018 foi declarada Monumento Histórico.",
+   "intro": "Antes de Chacabuco existiu aqui La Salinas, uma das oficinas pioneiras do Cantão Central. Nela foi montada em 1872 uma usina que transformava água salobra em água potável usando apenas a energia do sol.",
    "sections": [
     {
-     "t": "Antecedentes",
-     "b": "A Companhia Salitreira Lastenia controlou várias salitreiras do Cantão Central, como Aconcagua, Filomena, Araucana e Ausonia. Chacabuco foi construída nos terrenos da antiga salitreira Lastenia. O Decreto nº 9, de janeiro de 2018, declarou Monumento Histórico a Salitreira Lastenia Salinas, situada na comuna de Sierra Gorda, e fixou os limites do monumento."
+     "t": "Água doce graças ao sol",
+     "b": "A oficina chamou-se originalmente «La Salinas» e cresceu graças à ferrovia de Antofagasta à Bolívia. Em 1872, o engenheiro sueco Charles Wilson montou aqui a primeira usina industrial de destilação solar para obter água potável de que se tem notícia. Sob grandes telhados de vidro, o sol evaporava a água salobra, e o vapor se condensava para torná-la potável."
     },
     {
-     "t": "La Salinas e a destilação solar",
-     "b": "Segundo o decreto de 2018, a salitreira se chamava originalmente «La Salinas» e nela foi construída, em 1872, a primeira usina de destilação solar para obter água potável de que se tem notícia. A antiga salitreira, a Companhia Salitreira Lastenia e a posterior construção de Chacabuco são três realidades distintas. A localização precisa de seus vestígios em relação a Chacabuco deve ser verificada no local."
+     "t": "Uma longa vida salitreira",
+     "b": "A oficina teve uma longa vida. No início do século XX ficava junto à estação Salinas, e nela foram testados novos processos de elaboração do salitre. Mais tarde deu nome à Companhia Salitreira Lastenia, que chegou a controlar oficinas como Aconcagua, Filomena e Araucana. Por volta de 1921 seu acampamento estava quase vazio: os registros daqueles anos anotam só dezessete pessoas."
+    },
+    {
+     "t": "De Lastenia a Chacabuco",
+     "b": "Nos terrenos de Lastenia foi erguida entre 1922 e 1924 a grande oficina Chacabuco. Por isso a antiga oficina, a companhia que levava seu nome e Chacabuco são três histórias distintas, mas entrelaçadas. O Decreto n.º 9, de 15 de janeiro de 2018, declarou Monumento Histórico a Oficina Salitreira Lastenia Salinas e a incorporou ao conjunto protegido de Chacabuco."
     }
    ],
-   "curiosities": [],
-   "visit": {}
+   "curiosities": [
+    "As usinas de destilação solar do deserto do Atacama são um antecedente precoce do uso industrial da energia solar."
+   ],
+   "visit": {
+    "access": "Seus vestígios fazem parte do entorno de Chacabuco. Consulte o escritório municipal de turismo antes de visitá-los.",
+    "contact": "Escritório municipal de turismo de Sierra Gorda: +56 9 8811 1006 ou +56 9 6138 9556, Jaime Guzmán 119, Baquedano."
+   },
+   "timeline": [
+    {
+     "d": "1872",
+     "t": "Charles Wilson monta a usina de destilação solar."
+    },
+    {
+     "d": "c. 1921",
+     "t": "O acampamento registra só 17 habitantes."
+    },
+    {
+     "d": "1922–1924",
+     "t": "Construção de Chacabuco em seus terrenos."
+    },
+    {
+     "d": "15-01-2018",
+     "t": "Decreto n.º 9: Monumento Histórico."
+    }
+   ],
+   "safety": [
+    "Os vestígios são frágeis: observe-os sem mexer neles.",
+    "Não leve objetos: o local é protegido."
+   ]
   },
   "francisco-puelma": {
-   "name": "Salitreira Francisco Puelma",
+   "name": "Oficina Salitreira Francisco Puelma",
    "alt": [
-    "Oficina Puelma"
+    "Oficina Puelma",
+    "Carmen Alto"
    ],
-   "intro": "Esta salitreira leva o nome de Francisco Puelma, um dos pioneiros que impulsionaram a busca de salitre ao sul do rio Loa.",
+   "intro": "Antes se chamava Carmen Alto. Em 1907 recebeu o nome de Francisco Puelma, um dos pioneiros do salitre em Antofagasta, e chegou a ser o centro de serviços da Companhia de Salitres de Antofagasta, com oficinas e hospital.",
    "sections": [
     {
      "t": "Um nome pioneiro",
-     "b": "Segundo o historiador Sergio González, o explorador José Antonio Moreno acreditou que havia salitre ao sul do rio Loa, o que motivou industriais como Francisco Puelma e José Santos Ossa a iniciar sua busca. Anos depois surgiram duas salitreiras com seus nomes no Cantão Central. O guia municipal inclui a Oficina Puelma entre os sítios da comuna."
+     "b": "Francisco Puelma, junto com José Santos Ossa e Manuel Antonio Lama, formou a Sociedade Exploradora do Deserto do Atacama, antecessora da Companhia de Salitres e Ferrovia de Antofagasta. Em 1907, a Companhia de Salitres de Antofagasta trocou o nome de sua oficina Carmen Alto pelo de Francisco Puelma para homenageá-lo. A oficina trabalhava com o sistema Shanks, a uns 300 metros da estação Carmen Alto, no quilômetro 122 da ferrovia de Antofagasta à Bolívia."
     },
     {
-     "t": "Proteção",
-     "b": "Suas ruínas foram declaradas Monumento Histórico pelo D.S. nº 281, de 23 de maio de 1989, segundo o estudo de patrimônio do Plano Regulador Comunal. Antes se chamava Carmen Alto, começou a produzir em 1907 com o sistema Shanks e fica a cerca de 300 metros da estação Carmen Alto (km 122 da ferrovia de Antofagasta à Bolívia). Encontra-se muito deteriorada."
+     "t": "Oficina e hospital do cantão",
+     "b": "Em agosto de 1923, um jornalista do diário «El Abecé» a encontrou em plena reconstrução, com 460 trabalhadores. Suas oficinas, dirigidas por um engenheiro alemão, tinham fundição, caldeiraria e tornos, e atendiam todas as oficinas da companhia. Também funcionava ali um hospital para os trabalhadores da empresa, com alas para homens e mulheres. As casas novas eram de adobe e zinco, de dois ou três cômodos, com cozinha e quintal."
+    },
+    {
+     "t": "A primeira a se apagar",
+     "b": "Em 1925 suas instalações passaram à The Lautaro Nitrate Company. Com a crise mundial do salitre, a oficina fechou em 1932: foi a primeira das oficinas Shanks do cantão a desaparecer. Suas ruínas foram declaradas Monumento Histórico pelo D.S. n.º 281, de 23 de maio de 1989."
     }
    ],
-   "curiosities": [],
-   "visit": {}
+   "curiosities": [
+    "Em vez de uma praça, em 1923 o centro do acampamento tinha um coreto."
+   ],
+   "visit": {
+    "access": "Ruínas protegidas, perto da Rodovia 25. Antes de visitá-las, consulte o escritório municipal de turismo.",
+    "contact": "Escritório municipal de turismo de Sierra Gorda: +56 9 8811 1006 ou +56 9 6138 9556, Jaime Guzmán 119, Baquedano."
+   },
+   "timeline": [
+    {
+     "d": "1907",
+     "t": "Carmen Alto passa a se chamar Francisco Puelma."
+    },
+    {
+     "d": "08-1923",
+     "t": "Visita do diário «El Abecé» durante sua reconstrução."
+    },
+    {
+     "d": "1925",
+     "t": "Passa à The Lautaro Nitrate Company."
+    },
+    {
+     "d": "1932",
+     "t": "Fechamento da oficina."
+    },
+    {
+     "d": "23-05-1989",
+     "t": "D.S. n.º 281: Monumento Histórico."
+    }
+   ],
+   "safety": [
+    "Os muros de adobe e de zinco podem desabar: não se aproxime de suas bases nem suba neles.",
+    "Não entre em terrenos cercados nem em áreas com operações de mineração.",
+    "Não leve objetos: cada fragmento faz parte da memória do lugar.",
+    "Leve água, proteção solar e calçado fechado."
+   ]
   },
   "jose-santos-ossa": {
-   "name": "Salitreira José Santos Ossa",
+   "name": "Oficina Salitreira José Santos Ossa",
    "alt": [
     "Oficina Ossa"
    ],
-   "intro": "Seu nome lembra José Santos Ossa, explorador e industrial ligado aos inícios do salitre no atual território de Antofagasta.",
+   "intro": "Leva o nome de José Santos Ossa, o explorador que em 1866 obteve do governo boliviano uma concessão para explorar salitre no Salar del Carmen. Foi uma das poucas oficinas do cantão que continuaram trabalhando durante a crise de 1921.",
    "sections": [
     {
-     "t": "Antecedentes",
-     "b": "A salitreira aparece nas listas do Cantão Central. Segundo documentos da Universidade de Antofagasta, foi uma das poucas salitreiras da região que não paralisaram suas atividades durante a crise de 1921. Sua localização exata dentro dos limites da comuna e seu estado atual estão pendentes de verificação."
+     "t": "Homenagem a um explorador",
+     "b": "José Santos Ossa percorreu o deserto do Atacama em busca de minérios e, em 1866, obteve do governo da Bolívia uma concessão para explorar salitre no Salar del Carmen, perto da atual Antofagasta. Com Francisco Puelma e Manuel Antonio Lama formou a sociedade que deu origem à Companhia de Salitres e Ferrovia de Antofagasta. Anos depois, a Companhia de Salitres de Antofagasta deu seu nome a esta oficina, localizada junto à parada Ossa da ferrovia."
     },
     {
-     "t": "Funcionamento",
-     "b": "O estudo de patrimônio municipal indica que funcionou entre 1910 e 1926, com acampamento em quadrícula e fileiras de casas separadas da área industrial, a 132 km a nordeste de Antofagasta."
+     "t": "Um acampamento em quadrícula",
+     "b": "A oficina funcionou entre 1910 e 1926. Seu acampamento foi organizado numa quadrícula regular de seis quarteirões, com fileiras de casas separadas da área industrial. Por volta de 1921 viviam aqui 986 homens e 679 mulheres, e a oficina foi uma das poucas do Cantão Central que não pararam durante a crise daquele ano. Quando seu caliche se esgotou, a oficina Chacabuco aproveitou parte de seus terrenos."
+    },
+    {
+     "t": "Arqueologia do salitre",
+     "b": "No início da década de 1980, os arqueólogos Gonzalo Alcaide e Bente Bittmann realizaram escavações nesta oficina, um dos primeiros estudos arqueológicos de um assentamento salitreiro do Cantão Central. Ainda se reconhecem o traçado de suas ruas, restos da antiga ferrovia e as plataformas industriais."
     }
    ],
    "curiosities": [],
-   "visit": {}
+   "visit": {
+    "access": "Vestígios em pleno pampa, sem serviços. Antes de tentar chegar, consulte o acesso no escritório municipal de turismo.",
+    "contact": "Escritório municipal de turismo de Sierra Gorda: +56 9 8811 1006 ou +56 9 6138 9556, Jaime Guzmán 119, Baquedano."
+   },
+   "timeline": [
+    {
+     "d": "1866",
+     "t": "José Santos Ossa obtém a concessão do Salar del Carmen."
+    },
+    {
+     "d": "1910",
+     "t": "A oficina começa a funcionar."
+    },
+    {
+     "d": "1921",
+     "t": "Continua trabalhando durante a crise salitreira."
+    },
+    {
+     "d": "1926",
+     "t": "Fim de suas atividades."
+    },
+    {
+     "d": "c. 1981–1984",
+     "t": "Escavações arqueológicas de Alcaide e Bittmann."
+    }
+   ],
+   "safety": [
+    "Os muros de adobe e de zinco podem desabar: não se aproxime de suas bases nem suba neles.",
+    "Não entre em terrenos cercados nem em áreas com operações de mineração.",
+    "Não leve objetos: cada fragmento faz parte da memória do lugar.",
+    "Leve água, proteção solar e calçado fechado."
+   ]
   },
   "anibal-pinto": {
-   "name": "Salitreira Aníbal Pinto",
+   "name": "Oficina Salitreira Aníbal Pinto",
    "alt": [],
-   "intro": "Salitreira do Cantão Central mencionada em listas históricas."
-  },
-  "arturo-prat": {
-   "name": "Salitreira Arturo Prat",
-   "alt": [],
-   "intro": "Salitreira do Cantão Central associada, nas fontes, à Companhia de Salitres de Antofagasta."
-  },
-  "lina": {
-   "name": "Salitreira Lina",
-   "alt": [],
-   "intro": "O guia turístico municipal a inclui entre os sítios da comuna.",
+   "intro": "Foi uma das oficinas mais populosas do Cantão Central: na década de 1910 viviam nela entre duas e três mil pessoas. Pertenceu à Companhia de Salitres de Antofagasta, a principal empresa salitreira de capitais chilenos da região.",
    "sections": [
     {
-     "t": "Antecedentes",
-     "b": "Fontes sobre a imigração croata indicam que Jorge (Juraj) Sabioncello Kevešić, de Nerežišća (ilha de Brač), construiu a salitreira em 1918 e foi seu proprietário. Fotografias de 1918 registram seu pessoal. Foi abandonada por volta de 1930. O estudo de patrimônio municipal a situa perto da área de Spence, a cerca de 14 km ao sul de Sierra Gorda, com acesso difícil e em melhor estado que outras salitreiras."
+     "t": "Uma oficina da companhia chilena",
+     "b": "A Companhia de Salitres de Antofagasta nasceu em 1886 da divisão da antiga Companhia de Salitres e Ferrovia de Antofagasta; desde então, a ferrovia ficou em mãos britânicas e o salitre, nas mãos desta empresa de capitais majoritariamente chilenos. A oficina Aníbal Pinto, construída sob a direção do engenheiro Schröder, começou a funcionar no fim de 1912, a um quilômetro da parada Maipú da ferrovia. Em 1918 produziu 58.960 toneladas de salitre."
+    },
+    {
+     "t": "Uma pequena cidade",
+     "b": "O geógrafo Óscar Bermúdez estimou sua população na década de 1910 entre duas e três mil pessoas. Por volta de 1921 registravam-se 1.274 homens e 880 mulheres. Como em outras oficinas, o armazém da companhia ocupava o centro cívico e administrativo do acampamento: ali se compravam alimentos, roupas e ferramentas, e os vizinhos se encontravam."
+    },
+    {
+     "t": "Sob novos donos",
+     "b": "Em 1925, a Companhia de Salitres de Antofagasta transferiu suas propriedades à The Lautaro Nitrate Company, que incorporou a Aníbal Pinto a suas oficinas. A crise de 1930 acabou por apagar as oficinas Shanks do cantão."
     }
+   ],
+   "curiosities": [
+    "Seu nome lembra o presidente Aníbal Pinto, que governou o Chile entre 1876 e 1881."
+   ],
+   "timeline": [
+    {
+     "d": "1886",
+     "t": "Nasce a Companhia de Salitres de Antofagasta."
+    },
+    {
+     "d": "fim de 1912",
+     "t": "A oficina começa a funcionar."
+    },
+    {
+     "d": "1918",
+     "t": "Produz 58.960 toneladas de salitre."
+    },
+    {
+     "d": "1925",
+     "t": "Passa à The Lautaro Nitrate Company."
+    }
+   ],
+   "visit": {
+    "access": "Vestígios em pleno pampa, sem serviços. Antes de tentar chegar, consulte o acesso no escritório municipal de turismo.",
+    "contact": "Escritório municipal de turismo de Sierra Gorda: +56 9 8811 1006 ou +56 9 6138 9556, Jaime Guzmán 119, Baquedano."
+   },
+   "safety": [
+    "Os muros de adobe e de zinco podem desabar: não se aproxime de suas bases nem suba neles.",
+    "Não entre em terrenos cercados nem em áreas com operações de mineração.",
+    "Não leve objetos: cada fragmento faz parte da memória do lugar.",
+    "Leve água, proteção solar e calçado fechado."
+   ]
+  },
+  "arturo-prat": {
+   "name": "Oficina Salitreira Arturo Prat",
+   "alt": [],
+   "intro": "Vizinha da Aníbal Pinto e da mesma companhia, a oficina Arturo Prat é um bom exemplo de como se organizava um acampamento salitreiro de porte médio: centenas de casas de adobe e de zinco alinhadas junto à usina.",
+   "sections": [
+    {
+     "t": "Junto à parada Maipú",
+     "b": "A oficina pertenceu à Companhia de Salitres de Antofagasta e ficava a pouco mais de um quilômetro da parada Maipú da ferrovia, muito perto da oficina Aníbal Pinto. Em 1912 começou suas operações com cerca de 1.180 trabalhadores. Em 1918 produziu 56.433 toneladas de salitre."
+    },
+    {
+     "t": "Casas de adobe e de zinco",
+     "b": "Óscar Bermúdez a usou como exemplo de acampamento Shanks de porte médio: tinha 164 casas de adobe e 345 de calamina, as chapas de metal ondulado usadas em todo o pampa. As de zinco eram mais baratas e rápidas de erguer, mas no deserto ficavam muito quentes de dia e geladas à noite. Por volta de 1921 viviam aqui 1.186 homens e 712 mulheres."
+    },
+    {
+     "t": "O fim de uma época",
+     "b": "Em 1925, com a transferência das propriedades da Companhia de Salitres de Antofagasta, a oficina passou à The Lautaro Nitrate Company. A crise de 1930 acabou com as oficinas Shanks do cantão."
+    }
+   ],
+   "curiosities": [
+    "Seu nome lembra o capitão Arturo Prat, herói do combate naval de Iquique de 1879."
+   ],
+   "timeline": [
+    {
+     "d": "1912",
+     "t": "Começa suas operações."
+    },
+    {
+     "d": "1918",
+     "t": "Produz 56.433 toneladas de salitre."
+    },
+    {
+     "d": "1925",
+     "t": "Passa à The Lautaro Nitrate Company."
+    }
+   ],
+   "visit": {
+    "access": "Vestígios em pleno pampa, sem serviços. Antes de tentar chegar, consulte o acesso no escritório municipal de turismo.",
+    "contact": "Escritório municipal de turismo de Sierra Gorda: +56 9 8811 1006 ou +56 9 6138 9556, Jaime Guzmán 119, Baquedano."
+   },
+   "safety": [
+    "Os muros de adobe e de zinco podem desabar: não se aproxime de suas bases nem suba neles.",
+    "Não entre em terrenos cercados nem em áreas com operações de mineração.",
+    "Não leve objetos: cada fragmento faz parte da memória do lugar.",
+    "Leve água, proteção solar e calçado fechado."
+   ]
+  },
+  "lina": {
+   "name": "Oficina Salitreira Lina",
+   "alt": [],
+   "intro": "Erguida em 1918 pelo empresário croata Jorge Sabioncello, Lina é uma das oficinas mais bem conservadas da comuna, com seus pavilhões alinhados em torno de uma praça central.",
+   "sections": [
+    {
+     "t": "Um salitreiro croata",
+     "b": "Jorge (Juraj) Sabioncello Kevešić, nascido em Nerežišća, na ilha croata de Brač, construiu a oficina em 1918 e foi seu proprietário. Ela foi erguida sobre uma jazida isolada, a nordeste do cantão, e despachava seu salitre por Antofagasta. Fotografias daquele ano mostram seu pessoal e trabalhadores instalando tubulações. Por volta de 1921 viviam em Lina 792 homens e 408 mulheres."
+    },
+    {
+     "t": "Pavilhões e praça",
+     "b": "Seu acampamento é um conjunto homogêneo de pavilhões alinhados, com uma praça central onde se erguia um odeón, o coreto para a retreta, os concertos de banda que animavam os domingos do pampa. Por volta de 1930, com a grande crise do salitre, a oficina foi abandonada."
+    },
+    {
+     "t": "Lina hoje",
+     "b": "Fica afastada da rodovia, junto a uma área de mineração. Em 2004, um estudo arqueológico ligado a um projeto de mineração registrou o povoado. O estudo de patrimônio do Plano Regulador Comunal de 2022 a descreveu em melhores condições que outras ex-oficinas e propôs recuperar sua praça."
+    }
+   ],
+   "curiosities": [
+    "Muitos dos empresários salitreiros do Cantão Central eram imigrantes croatas, como Pascual Baburizza e Jorge Sabioncello."
+   ],
+   "timeline": [
+    {
+     "d": "1918",
+     "t": "Jorge Sabioncello constrói a oficina."
+    },
+    {
+     "d": "c. 1930",
+     "t": "A oficina é abandonada."
+    },
+    {
+     "d": "2004",
+     "t": "Registro arqueológico do povoado."
+    }
+   ],
+   "visit": {
+    "access": "Fica junto a uma área de mineração, longe da rodovia. Não tente chegar por conta própria: consulte o escritório municipal de turismo.",
+    "contact": "Escritório municipal de turismo de Sierra Gorda: +56 9 8811 1006 ou +56 9 6138 9556, Jaime Guzmán 119, Baquedano."
+   },
+   "safety": [
+    "Os muros de adobe e de zinco podem desabar: não se aproxime de suas bases nem suba neles.",
+    "Não entre em terrenos cercados nem em áreas com operações de mineração.",
+    "Não leve objetos: cada fragmento faz parte da memória do lugar.",
+    "Leve água, proteção solar e calçado fechado."
    ]
   },
   "aconcagua": {
-   "name": "Salitreira Aconcagua",
+   "name": "Oficina Salitreira Aconcagua",
    "alt": [],
-   "intro": "Pertenceu à Companhia Salitreira Lastenia, segundo estudos do Cantão Bolívia."
-  },
-  "filomena": {
-   "name": "Salitreira Santa Filomena",
-   "alt": [
-    "Filomena"
-   ],
-   "intro": "Pertenceu à Companhia Salitreira Lastenia e foi estudada junto com Ausonia por sua vida cotidiana."
-  },
-  "ausonia": {
-   "name": "Salitreira Ausonia",
-   "alt": [],
-   "intro": "Pertenceu à Companhia Salitreira Lastenia e foi estudada junto com Filomena por sua vida cotidiana."
-  },
-  "araucana": {
-   "name": "Salitreira Concepción ou Araucana",
-   "alt": [
-    "Araucana",
-    "Concepción"
-   ],
-   "intro": "A Araucana pertenceu à Companhia Salitreira Lastenia. A equivalência com o nome «Concepción» está pendente de verificação.",
+   "intro": "Em 1923, um jornalista que percorreu o pampa descreveu Aconcagua como uma oficina modelo: ruas limpas, praça com pimenteiras, escola, biblioteca operária e um teatro para umas quatrocentas pessoas.",
    "sections": [
     {
-     "t": "Concepción e Araucana são a mesma salitreira?",
-     "b": "As coordenadas de referência das duas salitreiras são diferentes: Concepción aparece junto à antiga estação Chela, e Araucana mais ao sul. Fontes sobre a imigração croata mencionam uma «salitreira Concepción de curta duração». Por enquanto, tudo indica que eram estabelecimentos distintos; é preciso verificar."
+     "t": "Irmã de Ausonia e Filomena",
+     "b": "Aconcagua foi construída no início do século XX junto com Ausonia e Filomena, sob a direção do engenheiro italiano Eduardo Cavallero, para a Companhia Salitreira El Progreso de Antofagasta. Após a falência dessa companhia, em 1913 as três oficinas passaram à firma Baburizza, Bruna y Compañía, dos empresários croatas Pascual Baburizza e Lukinovic, e depois à Companhia Salitreira Lastenia. Ficava a um quilômetro a nordeste da parada La Noria, perto da estação Sierra Gorda."
+    },
+    {
+     "t": "Uma visita em 1923",
+     "b": "Em agosto de 1923, o diário «El Abecé» descreveu suas ruas calçadas e lavadas de manhã e à tarde, e os prêmios mensais para as casas mais arrumadas, como máquinas de costura ou uma cama de ferro. As ruas tinham nomes de províncias e povoados mineiros do Chile. Tinha a escola «Benjamín Vicuña Mackenna», uma filarmônica, um teatro de umas quatrocentas poltronas junto à Biblioteca Operária e uma fonda com duas mesas de bilhar."
+    },
+    {
+     "t": "A usina",
+     "b": "A usina contava com três grandes motores a diesel, um gerador de 600 cavalos de força e seis locomotivas para mover o caliche. Também tinha uma casa de iodo, o outro produto valioso que se extraía dos caliches. Por volta de 1921 viviam aqui 894 homens e 511 mulheres, e Aconcagua foi uma das oficinas que continuaram trabalhando durante a crise daquele ano."
     }
+   ],
+   "curiosities": [
+    "Para que as crianças não se aproximassem dos cavalos e carroças, os espaços entre as calçadas eram fechados com arame farpado."
+   ],
+   "timeline": [
+    {
+     "d": "c. 1905",
+     "t": "Construção junto com Ausonia e Filomena."
+    },
+    {
+     "d": "18-03-1913",
+     "t": "Passa à Baburizza, Bruna y Cía. com Ausonia e Filomena."
+    },
+    {
+     "d": "1921",
+     "t": "Continua trabalhando durante a crise salitreira."
+    },
+    {
+     "d": "08-1923",
+     "t": "Visita e reportagem do diário «El Abecé»."
+    }
+   ],
+   "visit": {
+    "access": "Vestígios em pleno pampa, sem serviços. Antes de tentar chegar, consulte o acesso no escritório municipal de turismo.",
+    "contact": "Escritório municipal de turismo de Sierra Gorda: +56 9 8811 1006 ou +56 9 6138 9556, Jaime Guzmán 119, Baquedano."
+   },
+   "safety": [
+    "Os muros de adobe e de zinco podem desabar: não se aproxime de suas bases nem suba neles.",
+    "Não entre em terrenos cercados nem em áreas com operações de mineração.",
+    "Não leve objetos: cada fragmento faz parte da memória do lugar.",
+    "Leve água, proteção solar e calçado fechado."
+   ]
+  },
+  "filomena": {
+   "name": "Oficina Salitreira Filomena",
+   "alt": [
+    "Santa Filomena"
+   ],
+   "intro": "Filomena foi uma das três oficinas que o engenheiro Eduardo Cavallero ergueu no início do século XX. Sua vida cotidiana na década de 1920, com sua biblioteca e seu teatro, está entre as mais bem estudadas do Cantão Central.",
+   "sections": [
+    {
+     "t": "Do Progreso à Lastenia",
+     "b": "Filomena foi construída junto com Ausonia e Aconcagua para a Companhia Salitreira El Progreso de Antofagasta. Em 1913 passou à firma Baburizza, Bruna y Compañía, e mais tarde fez parte da Companhia Salitreira Lastenia. Ficava junto à parada Solitario da ferrovia e despachava seu salitre por Mejillones. Entre 1923 e 1928 pertenceu à The Lautaro Nitrate Company."
+    },
+    {
+     "t": "A usina e seus fornos",
+     "b": "Tinha 24 cachuchos, os grandes tanques onde se fervia o caliche. Em 15 de março de 1923 suas chaminés se apagaram para grandes reparos e voltaram a ser acesas no fim de maio. Uma casa de força com motores e caldeiras Tosi e geradores Westinghouse lhe dava energia, e suas oficinas tinham uns 1.200 metros quadrados."
+    },
+    {
+     "t": "Livros no pampa",
+     "b": "Junto ao teatro funcionava uma biblioteca com uns seiscentos volumes e uma sala de leitura onde se recebiam jornais de Antofagasta, nacionais e operários. Por volta de 1921 viviam em Filomena 930 homens e 570 mulheres, e a oficina foi uma das que continuaram trabalhando durante a crise daquele ano."
+    }
+   ],
+   "curiosities": [
+    "Em 1923 seu administrador era Andrés Guic, um dos muitos croatas que dirigiram oficinas no pampa."
+   ],
+   "timeline": [
+    {
+     "d": "c. 1905",
+     "t": "Construção junto com Ausonia e Aconcagua."
+    },
+    {
+     "d": "1913",
+     "t": "Passa à Baburizza, Bruna y Cía."
+    },
+    {
+     "d": "1921",
+     "t": "Continua trabalhando durante a crise salitreira."
+    },
+    {
+     "d": "15-03-1923",
+     "t": "Suas chaminés se apagam para grandes reparos; voltam a ser acesas no fim de maio."
+    },
+    {
+     "d": "1923–1928",
+     "t": "Pertence à The Lautaro Nitrate Company."
+    }
+   ],
+   "visit": {
+    "access": "Vestígios em pleno pampa, sem serviços. Antes de tentar chegar, consulte o acesso no escritório municipal de turismo.",
+    "contact": "Escritório municipal de turismo de Sierra Gorda: +56 9 8811 1006 ou +56 9 6138 9556, Jaime Guzmán 119, Baquedano."
+   },
+   "safety": [
+    "Os muros de adobe e de zinco podem desabar: não se aproxime de suas bases nem suba neles.",
+    "Não entre em terrenos cercados nem em áreas com operações de mineração.",
+    "Não leve objetos: cada fragmento faz parte da memória do lugar.",
+    "Leve água, proteção solar e calçado fechado."
+   ]
+  },
+  "ausonia": {
+   "name": "Oficina Salitreira Ausonia",
+   "alt": [],
+   "intro": "A 1.431 metros de altitude e a mais de 130 quilômetros de Antofagasta, Ausonia foi a obra maior do engenheiro italiano Eduardo Cavallero, que aperfeiçoou aqui o sistema Shanks e lhe deu, provavelmente, seu nome.",
+   "sections": [
+    {
+     "t": "A oficina de Cavallero",
+     "b": "Eduardo Cavallero, engenheiro mecânico nascido em Gênova em 1847, organizou a partir de 1903 a Companhia Salitreira El Progreso de Antofagasta. Em 1905 informou que Ausonia estava em construção com 380 operários, enquanto também se erguiam Aconcagua e Filomena. Seu nome, que evoca uma antiga região da Itália, teria sido escolhido por ele. Cavallero modificou o sistema Shanks com um «dissolvedor contínuo» patenteado, que outras oficinas também adotaram."
+    },
+    {
+     "t": "Armazém de pedra",
+     "b": "Em 1911 entrou em funcionamento uma usina de iodo. O jornalista Isaac Arce descreveu suas casas como confortáveis e higiênicas, seu armazém todo de pedra, com muros de 70 a 80 centímetros de espessura, e uma casa da administração que parecia uma mansão. Tinha escola, enfermaria com médico residente, padaria, teatro, filarmônica e time de futebol. A parada La Peineta, a uns três quilômetros, a ligava à ferrovia."
+    },
+    {
+     "t": "Mudanças de dono",
+     "b": "Em 1913, a firma de Pascual Baburizza comprou Ausonia, Aconcagua e Filomena do Banco de Chile, que havia ficado com os bens da companhia falida. Entre 1923 e 1928 a oficina pertenceu à The Lautaro Nitrate Company. Por volta de 1921 viviam aqui 1.000 homens e 534 mulheres, e Ausonia foi uma das que continuaram trabalhando durante a crise daquele ano. Sua produção se manteve até pouco antes de 1930. Hoje restam seus alicerces."
+    }
+   ],
+   "curiosities": [
+    "Em 1913 foi publicado um álbum de vinte fotografias da Companhia Salitreira El Progreso, com imagens desta oficina."
+   ],
+   "timeline": [
+    {
+     "d": "1905",
+     "t": "Ausonia em construção, com 380 operários."
+    },
+    {
+     "d": "1911",
+     "t": "Começa a funcionar sua usina de iodo."
+    },
+    {
+     "d": "18-03-1913",
+     "t": "Passa à Baburizza, Bruna y Cía."
+    },
+    {
+     "d": "1921",
+     "t": "Continua trabalhando durante a crise salitreira."
+    },
+    {
+     "d": "1923–1928",
+     "t": "Pertence à The Lautaro Nitrate Company."
+    },
+    {
+     "d": "c. 1930",
+     "t": "Fim de sua produção."
+    }
+   ],
+   "visit": {
+    "access": "Suas ruínas ficam a uns três quilômetros da estrada de Antofagasta a Calama, em pleno pampa. Consulte o acesso no escritório municipal de turismo.",
+    "contact": "Escritório municipal de turismo de Sierra Gorda: +56 9 8811 1006 ou +56 9 6138 9556, Jaime Guzmán 119, Baquedano."
+   },
+   "safety": [
+    "Os muros de adobe e de zinco podem desabar: não se aproxime de suas bases nem suba neles.",
+    "Não entre em terrenos cercados nem em áreas com operações de mineração.",
+    "Não leve objetos: cada fragmento faz parte da memória do lugar.",
+    "Leve água, proteção solar e calçado fechado."
+   ]
+  },
+  "araucana": {
+   "name": "Oficina Salitreira Araucana",
+   "alt": [
+    "Araucana"
+   ],
+   "intro": "Araucana, junto à estação Unión, foi uma das oficinas da Companhia Salitreira Lastenia. Em 1918 produziu mais de 58.000 toneladas de salitre, e nela foram testados novos processos de elaboração.",
+   "sections": [
+    {
+     "t": "Uma oficina da Lastenia",
+     "b": "Araucana ficava junto à estação Unión da ferrovia e pertencia à Companhia Salitreira Lastenia, que despachava seu salitre por Antofagasta e Mejillones. Em 1918 produziu 58.172 toneladas de salitre. Por volta de 1921 viviam aqui 594 homens e 451 mulheres, e a oficina foi uma das poucas do distrito que continuaram trabalhando durante a crise daquele ano."
+    },
+    {
+     "t": "Um laboratório no pampa",
+     "b": "Os técnicos Ludovico Perroni e Carlos Grillo testaram em Lastenia e Araucana novos processos para melhorar a elaboração do salitre, numa época em que as companhias buscavam aproveitar caliches cada vez mais pobres. Em 1929, Araucana figurava entre as oficinas da The Lautaro Nitrate Company no distrito de Antofagasta."
+    }
+   ],
+   "curiosities": [
+    "Perto da antiga estação Chela existiu outra oficina de curta duração, Concepción, que não deve ser confundida com Araucana."
+   ],
+   "timeline": [
+    {
+     "d": "1918",
+     "t": "Produz 58.172 toneladas de salitre."
+    },
+    {
+     "d": "1921",
+     "t": "Continua trabalhando durante a crise salitreira."
+    },
+    {
+     "d": "1929",
+     "t": "Figura entre as oficinas da The Lautaro Nitrate Company."
+    }
+   ],
+   "visit": {
+    "access": "Vestígios em pleno pampa, sem serviços. Antes de tentar chegar, consulte o acesso no escritório municipal de turismo.",
+    "contact": "Escritório municipal de turismo de Sierra Gorda: +56 9 8811 1006 ou +56 9 6138 9556, Jaime Guzmán 119, Baquedano."
+   },
+   "safety": [
+    "Os muros de adobe e de zinco podem desabar: não se aproxime de suas bases nem suba neles.",
+    "Não entre em terrenos cercados nem em áreas com operações de mineração.",
+    "Não leve objetos: cada fragmento faz parte da memória do lugar.",
+    "Leve água, proteção solar e calçado fechado."
    ]
   },
   "anita": {
-   "name": "Salitreira Anita",
+   "name": "Oficina Salitreira Anita",
    "alt": [],
-   "intro": "Mencionada em tabelas secundárias do Cantão Central.",
+   "intro": "Anita foi uma das oficinas agrupadas em torno da estação Unión, de onde o salitre da Companhia Salitreira El Loa viajava até o porto de Mejillones.",
    "sections": [
     {
-     "t": "A verificar",
-     "b": "Os registros geográficos mostram duas salitreiras chamadas Anita (uma em Tarapacá e outra em Antofagasta). Seu vínculo com a Companhia Salitreira El Loa não pôde ser confirmado."
+     "t": "Rumo a Mejillones",
+     "b": "Por volta de 1919, Anita pertencia à Companhia Salitreira El Loa, que também administrava as oficinas Angamos, Candelaria, Cecilia, Curicó, Luisis e María. Todas despachavam seu salitre por Mejillones, um porto ligado à ferrovia de Antofagasta à Bolívia. Na década de 1900, a oficina havia pertencido a outra empresa, a Companhia Salitreira Pampa Alta."
+    },
+    {
+     "t": "Seus habitantes",
+     "b": "Por volta de 1921 registravam-se em Anita 919 homens e 558 mulheres. Como em outras oficinas, a vida girava em torno da usina, do armazém e da estação, por onde chegavam as provisões e as notícias."
     }
+   ],
+   "curiosities": [
+    "Existe outra oficina chamada Anita em Tarapacá: a de Sierra Gorda pertence ao antigo Cantão Central de Antofagasta."
+   ],
+   "timeline": [
+    {
+     "d": "1908–1909",
+     "t": "Pertence à Companhia Salitreira Pampa Alta."
+    },
+    {
+     "d": "1919",
+     "t": "Figura entre as oficinas da Companhia Salitreira El Loa."
+    }
+   ],
+   "visit": {
+    "access": "Vestígios em pleno pampa, sem serviços. Antes de tentar chegar, consulte o acesso no escritório municipal de turismo.",
+    "contact": "Escritório municipal de turismo de Sierra Gorda: +56 9 8811 1006 ou +56 9 6138 9556, Jaime Guzmán 119, Baquedano."
+   },
+   "safety": [
+    "Os muros de adobe e de zinco podem desabar: não se aproxime de suas bases nem suba neles.",
+    "Não entre em terrenos cercados nem em áreas com operações de mineração.",
+    "Não leve objetos: cada fragmento faz parte da memória do lugar.",
+    "Leve água, proteção solar e calçado fechado."
    ]
   },
   "blanco-encalada": {
-   "name": "Salitreira Blanco Encalada",
+   "name": "Oficina Salitreira Blanco Encalada",
    "alt": [],
-   "intro": "Mencionada em listas secundárias do Cantão Central."
-  },
-  "edwards": {
-   "name": "Salitreira Edwards",
-   "alt": [],
-   "intro": "Mencionada em listas secundárias do Cantão Central.",
+   "intro": "Blanco Encalada, no setor de Salinas, pertenceu à firma Carrasco y Zanelli. Sua história mostra como as oficinas do cantão paravam e recomeçavam ao ritmo do mercado do salitre.",
    "sections": [
     {
-     "t": "A verificar",
-     "b": "Não encontramos fontes que confirmem que a salitreira Edwards seja a mesma que «Agustín Edwards» ou que «Salar del Carmen», a primeira exploração salitreira de Antofagasta (1869)."
+     "t": "Uma oficina em Salinas",
+     "b": "A oficina ficava no setor de Salinas, junto à ferrovia, e despachava seu salitre por Antofagasta e Mejillones. Em 1918 e 1919 figurava como propriedade da firma Carrasco y Zanelli. Naquele ano não registrou produção. Eram tempos instáveis: com o fim da Primeira Guerra Mundial a demanda de salitre caiu, e em 1921 uma crise parou grande parte das oficinas do cantão."
+    },
+    {
+     "t": "Gente do pampa",
+     "b": "Por volta de 1921 registravam-se em Blanco Encalada 732 homens e 423 mulheres. Em 1929 figurava entre as oficinas da The Lautaro Nitrate Company no distrito de Antofagasta."
     }
+   ],
+   "curiosities": [
+    "Seu nome lembra o almirante Manuel Blanco Encalada, primeiro presidente do Chile. Não deve ser confundida com outros lugares do país que levam o mesmo nome."
+   ],
+   "timeline": [
+    {
+     "d": "1918",
+     "t": "Propriedade de Carrasco y Zanelli; sem produção naquele ano."
+    },
+    {
+     "d": "1929",
+     "t": "Figura entre as oficinas da The Lautaro Nitrate Company."
+    }
+   ],
+   "visit": {
+    "access": "Vestígios em pleno pampa, sem serviços. Antes de tentar chegar, consulte o acesso no escritório municipal de turismo.",
+    "contact": "Escritório municipal de turismo de Sierra Gorda: +56 9 8811 1006 ou +56 9 6138 9556, Jaime Guzmán 119, Baquedano."
+   },
+   "safety": [
+    "Os muros de adobe e de zinco podem desabar: não se aproxime de suas bases nem suba neles.",
+    "Não entre em terrenos cercados nem em áreas com operações de mineração.",
+    "Não leve objetos: cada fragmento faz parte da memória do lugar.",
+    "Leve água, proteção solar e calçado fechado."
+   ]
+  },
+  "edwards": {
+   "name": "Oficina Salitreira Agustín Edwards",
+   "alt": [
+    "Edwards",
+    "Oficina Edwards"
+   ],
+   "intro": "Batizada em homenagem a Agustín Edwards Ossandón, um dos investidores chilenos que impulsionaram o salitre em Antofagasta, foi uma das oficinas menores da Companhia de Salitres de Antofagasta.",
+   "sections": [
+    {
+     "t": "Uma oficina pequena",
+     "b": "A Companhia de Salitres de Antofagasta a construiu em 1908 e 1909, e esperava que começasse a produzir em março de 1909. Foi uma de suas oficinas de menor produção: na década de 1910 viviam nela entre 600 e 700 pessoas. Por volta de 1921 registravam-se 413 homens e 329 mulheres."
+    },
+    {
+     "t": "Um nome dos primórdios",
+     "b": "Agustín Edwards Ossandón foi, junto com José Santos Ossa e Francisco Puelma, um dos capitalistas chilenos da Companhia de Salitres e Ferrovia de Antofagasta, a empresa que iniciou a indústria salitreira na região. Quando a oficina deixou de trabalhar, a vizinha Chacabuco aproveitou o caliche de seus terrenos."
+    }
+   ],
+   "curiosities": [],
+   "timeline": [
+    {
+     "d": "1908–1909",
+     "t": "Construção pela Companhia de Salitres de Antofagasta."
+    },
+    {
+     "d": "1925",
+     "t": "Passa à The Lautaro Nitrate Company."
+    }
+   ],
+   "visit": {
+    "access": "Vestígios em pleno pampa, sem serviços. Antes de tentar chegar, consulte o acesso no escritório municipal de turismo.",
+    "contact": "Escritório municipal de turismo de Sierra Gorda: +56 9 8811 1006 ou +56 9 6138 9556, Jaime Guzmán 119, Baquedano."
+   },
+   "safety": [
+    "Os muros de adobe e de zinco podem desabar: não se aproxime de suas bases nem suba neles.",
+    "Não entre em terrenos cercados nem em áreas com operações de mineração.",
+    "Não leve objetos: cada fragmento faz parte da memória do lugar.",
+    "Leve água, proteção solar e calçado fechado."
    ]
   },
   "chela": {
-   "name": "Salitreira Chela",
-   "alt": [],
-   "intro": "O nome Chela corresponde a uma antiga estação ferroviária, ao Pique Chela e a uma salitreira citada em inventários turísticos. Não encontramos documentação de uma «Salitreira Chela»; junto à antiga estação Chela existiu a salitreira Concepción."
+   "name": "Estação Chela e oficina Concepción",
+   "alt": [
+    "Chela",
+    "Oficina Chela",
+    "Oficina Concepción"
+   ],
+   "intro": "Chela foi uma estação da ferrovia de Antofagasta à Bolívia entre Baquedano e Sierra Gorda. Junto a ela foi erguida a oficina Concepción, de vida curta, que contava com seu próprio poço de água.",
+   "sections": [
+    {
+     "t": "Estações para o salitre",
+     "b": "Entre os quilômetros 122 e 170 da ferrovia de Antofagasta à Bolívia alinhavam-se mais de vinte e cinco oficinas do Cantão Central. Cada uma se ligava à via por uma estação ou parada, por onde chegavam as provisões e saía o salitre. Chela era um desses pontos, entre Baquedano e Sierra Gorda."
+    },
+    {
+     "t": "A oficina Concepción",
+     "b": "Junto à ex-estação Chela existiu a oficina Concepción, uma salitreira de curta duração. Entre seus vestígios conserva-se um poço de água, recurso vital no deserto. O estudo de patrimônio do Plano Regulador Comunal propõe tratar a recuperação da estação e da oficina como um conjunto."
+    },
+    {
+     "t": "Um nome que se repete",
+     "b": "O nome Chela aparece várias vezes no mapa do pampa: a estação, o Pique Chela e a oficina que às vezes é chamada assim em inventários turísticos. Cada um desses lugares tem sua própria história."
+    }
+   ],
+   "curiosities": [
+    "As oficinas do cantão nem sempre ficavam junto à via: muitas se ligavam a ela por ramais ou caminhos de poucos quilômetros."
+   ],
+   "visit": {
+    "access": "Vestígios em pleno pampa, sem serviços. Antes de tentar chegar, consulte o acesso no escritório municipal de turismo.",
+    "contact": "Escritório municipal de turismo de Sierra Gorda: +56 9 8811 1006 ou +56 9 6138 9556, Jaime Guzmán 119, Baquedano."
+   },
+   "safety": [
+    "Nunca se aproxime da borda de poços: podem ser muito profundos.",
+    "Os muros de adobe e de zinco podem desabar: não se aproxime de suas bases nem suba neles.",
+    "Não entre em terrenos cercados nem em áreas com operações de mineração.",
+    "Não leve objetos: cada fragmento faz parte da memória do lugar."
+   ]
   },
   "sargento-aldea": {
-   "name": "Salitreira Sargento Aldea",
+   "name": "Oficina Salitreira Sargento Aldea",
    "alt": [],
-   "intro": "Consta da lista preliminar do projeto."
+   "intro": "No fim de 1920, um grande incêndio destruiu boa parte de Sargento Aldea. Três anos depois, a oficina se reerguia com casas de adobe e uma moderna correia transportadora.",
+   "sections": [
+    {
+     "t": "Uma oficina da Companhia de Salitres",
+     "b": "Sargento Aldea pertenceu à Companhia de Salitres de Antofagasta e ficava a um quilômetro ao norte da parada El Buitre da ferrovia. Seu nome lembra o sargento Juan de Dios Aldea, que acompanhou Arturo Prat na abordagem do combate naval de Iquique."
+    },
+    {
+     "t": "Fogo e reconstrução",
+     "b": "No fim de 1920, um grande incêndio destruiu grande parte da oficina. Em agosto de 1923, o diário «El Abecé» registrou sua reconstrução: 76 casas demolidas haviam sido substituídas por moradias de adobe de três cômodos, e outras 198 casas antigas de zinco seriam renovadas aos poucos. Por volta de 1921, em plena recuperação, registravam-se 317 homens e 194 mulheres."
+    },
+    {
+     "t": "Técnica moderna",
+     "b": "O caliche chegava à usina por uma correia transportadora, e os engenheiros de Puelma instalaram um andarivel, um cabo aéreo de uns 700 metros, que estava sendo inaugurado nos dias daquela visita. As oficinas centrais da companhia ficavam na oficina Francisco Puelma."
+    }
+   ],
+   "curiosities": [],
+   "timeline": [
+    {
+     "d": "fim de 1920",
+     "t": "Um grande incêndio destrói boa parte da oficina."
+    },
+    {
+     "d": "08-1923",
+     "t": "O diário «El Abecé» registra sua reconstrução."
+    },
+    {
+     "d": "1925",
+     "t": "Passa à The Lautaro Nitrate Company."
+    }
+   ],
+   "visit": {
+    "access": "Vestígios em pleno pampa, sem serviços. Antes de tentar chegar, consulte o acesso no escritório municipal de turismo.",
+    "contact": "Escritório municipal de turismo de Sierra Gorda: +56 9 8811 1006 ou +56 9 6138 9556, Jaime Guzmán 119, Baquedano."
+   },
+   "safety": [
+    "Os muros de adobe e de zinco podem desabar: não se aproxime de suas bases nem suba neles.",
+    "Não entre em terrenos cercados nem em áreas com operações de mineração.",
+    "Não leve objetos: cada fragmento faz parte da memória do lugar.",
+    "Leve água, proteção solar e calçado fechado."
+   ]
   },
   "pampa-union": {
    "name": "Pampa Unión",
    "alt": [
     "Povoado de Pampa Unión"
    ],
-   "intro": "Pampa Unión não foi uma salitreira, mas um povoado livre que cresceu junto a uma estação ferroviária para oferecer serviços, comércio e diversão aos trabalhadores das salitreiras vizinhas.",
+   "intro": "Pampa Unión não foi uma oficina salitreira, mas um povoado livre que cresceu junto a uma estação da ferrovia para oferecer serviços, comércio e diversão aos trabalhadores das oficinas próximas.",
    "sections": [
     {
      "t": "Um hospital e uma estação",
-     "b": "Pampa Unión foi fundada em 1911 por iniciativa do médico chileno Lautaro Ponce Arellano, que obteve uma concessão para erguer um hospital: o Sanatório Pampa Blanca, que funcionou entre 1911 e 1930. Atendia trabalhadores feridos ou doentes que, de outro modo, teriam de viajar mais de cem quilômetros até Antofagasta. O nome do povoado vem da estação Pampa Unión da Ferrovia de Antofagasta à Bolívia, ao lado da qual ele cresceu."
+     "b": "Pampa Unión nasceu em 1911 por iniciativa do médico Lautaro Ponce Arellano, que obteve uma concessão para erguer um hospital: o Sanatório Pampa Blanca, que funcionou entre 1911 e 1930. Atendia trabalhadores feridos ou doentes que, de outro modo, teriam de viajar mais de cem quilômetros até Antofagasta. O povoado tomou o nome da estação Pampa Unión da ferrovia de Antofagasta à Bolívia, junto à qual cresceu até se tornar um importante centro comercial do pampa."
     },
     {
      "t": "Comércio e vida cotidiana",
-     "b": "Pampa Unión tinha duas ruas longitudinais e seis transversais, paralelas à ferrovia. Havia gráfica, cartório de registro civil, telefones, armazéns, bares e prostíbulos, mas nenhuma igreja. Os trabalhadores moravam em cortiços de adobe com piso de terra e telhado de zinco. Sua população habitual girava em torno de duas mil pessoas, mas nos períodos de maior atividade a população flutuante chegava a entre dez e quinze mil. Viviam ali chilenos, bolivianos, peruanos, croatas e chineses, entre outros."
+     "b": "Tinha duas ruas longitudinais e seis transversais, paralelas à via férrea. Havia gráfica, cartório de registro civil, telefones, armazéns, bares e prostíbulos, mas não igreja. Os trabalhadores viviam em cortiços de adobe com piso de terra e telhados de zinco. Sua população habitual girava em torno de duas mil pessoas, mas nos momentos de maior atividade sua população flutuante chegava a entre dez e quinze mil. Conviviam chilenos, bolivianos, peruanos, croatas e chineses, entre outros."
     },
     {
      "t": "Epidemias e ordem",
-     "b": "Em 1913, epidemias de peste bubônica e febre amarela causaram muitas mortes, sobretudo de crianças. Perto do povoado fica o chamado Cemitério dos Empestados, associado a esses surtos. Em 1921 instalou-se um posto dos Carabineros."
+     "b": "Em 1913, epidemias de peste bubônica e febre amarela causaram muitas mortes, especialmente de crianças. Em 1921 foi instalado um posto de Carabineros."
     },
     {
-     "t": "Decadência e ruínas",
-     "b": "A crise de 1929 e o salitre sintético reduziram a demanda pelo salitre chileno. Pampa Unión se despovoou na década de 1930 e, por volta de 1940, estava quase vazia. Em 1954 foi desmontada por ordem da Governação de Antofagasta. Hoje restam ruínas de edifícios, o traçado de suas ruas e um cemitério com cerca de seiscentos túmulos, muitos deles infantis e vários profanados. Foi declarada Monumento Histórico pelo D.S. nº 716, de 17 de outubro de 1990, e seus limites foram fixados em 2008."
+     "t": "Do abandono à proteção",
+     "b": "A crise de 1929 e o salitre sintético afundaram a demanda do salitre chileno. Pampa Unión se despovoou na década de 1930 e, por volta de 1940, estava quase vazio. Em 1954 foi desmantelado por ordem da Governadoria de Antofagasta. Restam ruínas de edifícios, o traçado de suas ruas e um cemitério com cerca de seiscentos túmulos, muitos deles de crianças. Foi declarado Monumento Histórico pelo D.S. n.º 716, de 17 de outubro de 1990, e seus limites foram fixados em 2008."
     }
    ],
    "curiosities": [
-    "Pesquisas arqueológicas recentes estudaram a história de seus comércios, incluindo os espaços de trabalho sexual, para compreender a vida social do pampa.",
-    "Não circulava dinheiro: usavam-se fichas obtidas com o trabalho nas salitreiras."
+    "Pesquisas arqueológicas recentes estudaram seus comércios, incluindo os espaços de trabalho sexual, para compreender a vida social do pampa.",
+    "Em Pampa Unión não circulava dinheiro: usavam-se as fichas que os trabalhadores recebiam nas oficinas."
    ],
    "timeline": [
     {
@@ -673,11 +1436,11 @@
     },
     {
      "d": "1921",
-     "t": "Instala-se um posto dos Carabineros."
+     "t": "É instalado um posto de Carabineros."
     },
     {
      "d": "1930",
-     "t": "O sanatório fecha."
+     "t": "Fecha o sanatório."
     },
     {
      "d": "c. 1940",
@@ -685,40 +1448,61 @@
     },
     {
      "d": "1954",
-     "t": "Desmonte por ordem da Governação."
+     "t": "Desmantelamento por ordem da Governadoria."
     },
     {
      "d": "17-10-1990",
-     "t": "D.S. nº 716: Monumento Histórico."
+     "t": "D.S. n.º 716: Monumento Histórico."
+    },
+    {
+     "d": "26-06-2008",
+     "t": "São fixados os limites do monumento."
     }
    ],
    "visit": {
-    "access": "Ruínas visíveis da Rodovia 25. Não temos informação verificada sobre administração, cercas ou horários. Visite com cautela, sem entrar nas estruturas e respeitando o cemitério.",
-    "how": "No Salar del Carmen, ao lado da Rodovia 25, a cerca de 30 km a sudoeste de Sierra Gorda.",
-    "difficulty": "Terreno irregular de terra e entulho."
+    "access": "Ruínas visíveis da Rodovia 25. Percorra-as com cuidado, sem entrar nas estruturas e com respeito pelo cemitério. Para visitas guiadas, consulte o escritório municipal de turismo.",
+    "how": "No setor de Pampa Alta, ao lado da Rodovia 25.",
+    "contact": "Escritório municipal de turismo de Sierra Gorda: +56 9 8811 1006 ou +56 9 6138 9556, Jaime Guzmán 119, Baquedano."
    },
    "safety": [
     "Muros de adobe instáveis: não se aproxime de suas bases.",
     "O cemitério é um lugar de memória: não mexa nos túmulos.",
-    "Não retire objetos: tudo faz parte do sítio protegido."
+    "Não leve objetos: tudo faz parte do sítio protegido."
    ]
   },
   "cementerio-apestados": {
    "name": "Cemitério dos Empestados",
-   "alt": [
-    "Cementerio de los Apestados"
-   ],
-   "intro": "Perto de Pampa Unión há um cemitério associado às epidemias que atingiram os povoados salitreiros no início do século XX.",
+   "alt": [],
+   "intro": "Nos arredores de Pampa Unión, um cemitério afastado guarda a memória das epidemias que atingiram os povoados salitreiros no início do século XX.",
    "sections": [
     {
      "t": "Memória das epidemias",
-     "b": "Fontes de divulgação o relacionam às epidemias que atingiram Pampa Unión por volta de 1913, e depoimentos recolhidos em Caracoles mencionam outras epidemias no pampa, como a varíola de 1905. No entanto, não encontramos documentação primária que precise qual doença ou acontecimento deu origem a este cemitério. Ele ficaria a cerca de cinco quilômetros a leste de Pampa Unión. O guia municipal o inclui entre os sítios da comuna. Pedimos que seja visitado com respeito e sem mexer nas sepulturas."
+     "b": "No início do século XX, a falta de água, a superlotação e a chegada constante de viajantes faziam com que as doenças contagiosas se espalhassem rapidamente pelo pampa. Em 1913, a peste bubônica e a febre amarela causaram muitas mortes em Pampa Unión, sobretudo de crianças. Em tempos de epidemia, as vítimas eram sepultadas longe dos povoados, em cemitérios separados."
+    },
+    {
+     "t": "Um lugar de silêncio",
+     "b": "A memória local liga este cemitério, a uns cinco quilômetros a leste de Pampa Unión, a essas epidemias. Depoimentos recolhidos em Caracoles lembram outras, como a varíola de 1905. O guia turístico municipal o inclui entre os sítios da comuna como um espaço de respeito e recolhimento."
     }
    ],
    "curiosities": [],
    "visit": {
-    "access": "Lugar de memória. Condições de acesso não verificadas."
-   }
+    "access": "Sítio funerário e de memória. Consulte o escritório municipal de turismo antes de visitá-lo.",
+    "contact": "Escritório municipal de turismo de Sierra Gorda: +56 9 8811 1006 ou +56 9 6138 9556, Jaime Guzmán 119, Baquedano."
+   },
+   "timeline": [
+    {
+     "d": "1905",
+     "t": "Epidemia de varíola lembrada em depoimentos do pampa."
+    },
+    {
+     "d": "1913",
+     "t": "Epidemias de peste bubônica e febre amarela em Pampa Unión."
+    }
+   ],
+   "safety": [
+    "Não toque nas sepulturas nem leve objetos.",
+    "Percorra o lugar em silêncio e com respeito."
+   ]
   },
   "pique-chela": {
    "name": "Pique Chela",
@@ -726,73 +1510,81 @@
     "Balneário Pique Chela",
     "Casona Vergara"
    ],
-   "intro": "No meio do pampa, um poço de água que abastecia os trens se transformou em um balneário com piscina. Hoje é um lugar abandonado e perigoso, que convém conhecer à distância.",
+   "intro": "No meio do pampa, um poço que abastecia de água os trens transformou-se num balneário com piscina. Hoje é um local abandonado e perigoso, que convém conhecer a distância.",
    "sections": [
     {
      "t": "Água para os trens",
-     "b": "O Pique Chela é um recinto retangular de cerca de quatro mil metros quadrados, construído no fim do século XIX. Seu elemento principal é um poço com mais de quarenta metros de profundidade, de onde se extraía água subterrânea para abastecer os trens. Hoje o poço está seco e representa um perigo."
+     "b": "O Pique Chela é um recinto retangular de uns quatro mil metros quadrados, erguido no fim do século XIX. Seu coração é um pique, um poço vertical de mais de quarenta metros de profundidade, de onde se extraía água subterrânea para abastecer os trens. O poço está seco e é um perigo grave."
     },
     {
      "t": "Um balneário no pampa",
-     "b": "Segundo as fontes colaborativas consultadas, na década de 1920 o lugar foi adaptado como balneário e local de descanso. Conserva uma piscina metálica de cerca de doze por seis metros, restos de cabines e uma casa-refeitório conhecida como Casona Vergara. Um grupo de árvores secas permite reconhecê-lo da estrada."
+     "b": "Na década de 1920 o lugar foi adaptado como balneário e local de descanso. Conserva uma piscina metálica de uns doze por seis metros, restos de cabines e uma casa-refeitório conhecida como Casona Vergara. Um grupo de árvores secas permite reconhecê-lo da estrada."
     },
     {
      "t": "Abandono",
-     "b": "Entre 1950 e 1980 a ferrovia deixou de usar a água do poço, em meio a uma crise mineira, e o recinto foi sendo abandonado. Em 2025, um relatório do Ministério de Obras Públicas registrou obras de acesso e cercas no setor Pique Chela, como parte da concessão rodoviária Rutas del Loa."
-    },
-    {
-     "t": "Pique Chela e Salitreira Chela?",
-     "b": "Compartilham o nome, mas para esta versão não encontramos fontes que verifiquem uma relação histórica direta entre o Pique Chela e a Salitreira Chela. Por isso as apresentamos em fichas separadas."
-    },
-    {
-     "t": "Relação com a salitreira Concepción",
-     "b": "O estudo de patrimônio municipal menciona a antiga estação Chela junto à antiga salitreira Concepción, que tem um poço de água. As coordenadas de referência de Concepción coincidem aproximadamente com o setor do Pique Chela. A relação entre ambos deve ser verificada; não confundir com uma «Salitreira Chela», que não está documentada."
+     "b": "Entre 1950 e 1980, a ferrovia deixou de usar a água do pique e o recinto foi sendo abandonado. Em 2025, um relatório do Ministério de Obras Públicas registrou obras de acesso e cercas no setor, como parte da concessão rodoviária Rutas del Loa."
     }
    ],
    "curiosities": [
-    "Fica a cerca de 12 km da localidade de Sierra Gorda, junto à Rodovia 25."
+    "Fica a uns 12 km da localidade de Sierra Gorda, junto à Rodovia 25."
    ],
    "visit": {
-    "access": "Não se incentiva a entrada. O poço de mais de 40 m é um perigo grave. Observe-o apenas do lado de fora.",
-    "how": "Referência geral: perto da Rodovia 25, a oeste de Sierra Gorda."
+    "access": "Não se promove a entrada: o pique de mais de 40 metros é um perigo grave. Observe-o só pelo lado de fora.",
+    "how": "Junto à Rodovia 25, a oeste de Sierra Gorda."
    },
    "safety": [
-    "Nunca se aproxime da borda do poço.",
+    "Nunca se aproxime da borda do pique.",
     "Não entre na piscina nem nas construções.",
-    "Respeite as cercas instaladas."
+    "Respeite as cercas."
+   ],
+   "timeline": [
+    {
+     "d": "fim do século XIX",
+     "t": "Construção do recinto e do pique."
+    },
+    {
+     "d": "década de 1920",
+     "t": "É adaptado como balneário."
+    },
+    {
+     "d": "1950–1980",
+     "t": "A ferrovia deixa de usar sua água."
+    },
+    {
+     "d": "2025",
+     "t": "Obras de acesso e cercas da concessão Rutas del Loa."
+    }
    ]
   },
   "sierra-gorda": {
    "name": "Sierra Gorda",
-   "alt": [
-    "Povoado de Sierra Gorda"
-   ],
-   "intro": "Sierra Gorda é o povoado que dá nome à comuna. Nasceu como um vilarejo mineiro na rota das carretas e hoje é conhecido por seu festival e por sua ligação com a mineração.",
+   "alt": [],
+   "intro": "Sierra Gorda nasceu como um vilarejo no caminho das carroças rumo ao mineral de prata de Caracoles. Hoje é um povoado com identidade própria e dá nome à comuna, cuja capital é Baquedano.",
    "sections": [
     {
-     "t": "Um nome dado por Domeyko",
-     "b": "Diversas fontes atribuem o nome Sierra Gorda ao cientista Ignacio Domeyko, que teria descrito assim uma extensão de montanhas baixas e consecutivas neste setor do deserto. A data exata e o documento original dessa descrição estão pendentes de verificação."
+     "t": "Um nome de montanhas baixas",
+     "b": "O nome é atribuído ao cientista Ignacio Domeyko, que teria descrito assim uma sucessão de morros baixos e arredondados neste setor do deserto."
     },
     {
-     "t": "Vilarejo mineiro e ferroviário",
-     "b": "Segundo a enciclopédia colaborativa, o povoado surgiu como um vilarejo mineiro, parada quase obrigatória das carretas que seguiam para as minas do interior, como Caracoles. Sua história também está ligada à ferrovia e às salitreiras do Cantão Central."
+     "t": "O caminho de Caracoles",
+     "b": "Depois da descoberta da prata de Caracoles, em 1870, por aqui passavam as carroças que levavam alimentos, água e materiais ao mineral. Por volta de 1872 formou-se o vilarejo. A ferrovia chegou em 1885, e em 1889 foi construída a estação, pensada para atender o mineral de Caracoles: um edifício térreo, de pinho-do-oregon e estilo neoclássico inglês. Com o trem chegaram casas compradoras de metais, hotéis, lojas e fondas, e Sierra Gorda chegou a ser conhecida como a «Cidade do Ar»."
+    },
+    {
+     "t": "Povoado e comuna",
+     "b": "A fundação do povoado e a criação da comuna são fatos distintos. A comuna de Sierra Gorda foi criada em 1980 pelo D.F.L. n.º 1-2868, com Baquedano como capital, e sua Municipalidade foi instalada em 1º de junho de 1981. Segundo o Censo 2024 do INE, a comuna tem 1.472 habitantes: 707 homens e 765 mulheres. Os censos anteriores contavam todas as pessoas presentes na noite do censo, incluindo os trabalhadores dos acampamentos de mineração; o de 2024 registra só quem reside habitualmente na comuna."
     },
     {
      "t": "Identidade e presente",
-     "b": "Sierra Gorda realiza todo verão o Festival del Desierto, que reúne milhares de pessoas. Sua escola leva o nome de «Caracoles», em lembrança da antiga mina de prata. Segundo o Censo de 2024, a comuna tem 1.472 habitantes e uma área de cerca de 12.886 quilômetros quadrados. O guia municipal indica que há hospedagem no povoado."
-    },
-    {
-     "t": "Ferrovia, estação e comuna",
-     "b": "Segundo a Prefeitura, o povoado se formou por volta de 1872, a ferrovia chegou em 1885 e em 1889 começou a estação. O estudo de patrimônio descreve a estação como um volume de estilo neoclássico inglês, inteiramente de pinho-do-oregon, em estado regular e sem uso. Caracoles foi chamada de «Califórnia do Sul» e Sierra Gorda de «Cidade do Ar». A comuna foi criada em 1980 e a Prefeitura em 1º de junho de 1981."
+     "b": "Todo verão, Sierra Gorda celebra o Festival do Deserto. Sua escola leva o nome de «Caracoles», em lembrança do antigo mineral, e todo ano seus bombeiros e moradores peregrinam até o cemitério de Caracoles para homenagear os antigos voluntários."
     }
    ],
    "curiosities": [
-    "Os bombeiros de Sierra Gorda fazem todo ano uma romaria ao cemitério de Caracoles."
+    "Enquanto Caracoles era chamado de «a Califórnia do Sul», Sierra Gorda era conhecida como «a Cidade do Ar»."
    ],
    "timeline": [
     {
      "d": "1870",
-     "t": "Descoberta da prata de Caracoles, a leste do atual povoado."
+     "t": "Descoberta da prata de Caracoles."
     },
     {
      "d": "c. 1872",
@@ -808,15 +1600,11 @@
     },
     {
      "d": "1980",
-     "t": "Criação da comuna."
+     "t": "Criação da comuna de Sierra Gorda (marco administrativo)."
     },
     {
-     "d": "2008",
-     "t": "A comuna é cenário das filmagens de um filme de James Bond."
-    },
-    {
-     "d": "2019",
-     "t": "Romaria de bombeiros e moradores a Caracoles."
+     "d": "01-06-1981",
+     "t": "É instalada a Municipalidade."
     },
     {
      "d": "2024",
@@ -824,45 +1612,38 @@
     }
    ],
    "visit": {
-    "access": "Localidade habitada de livre circulação.",
-    "contact": "Escritório de turismo municipal: +56 9 8811 1006 / +56 9 6138 9556."
+    "access": "Localidade habitada, com livre circulação por suas ruas públicas.",
+    "contact": "Escritório municipal de turismo de Sierra Gorda: +56 9 8811 1006 ou +56 9 6138 9556, Jaime Guzmán 119, Baquedano."
    },
    "services": {
-    "nearby": "Hospedagem no povoado, segundo o guia turístico municipal. Outros serviços a verificar."
+    "nearby": "Hospedagem no povoado, segundo o guia turístico municipal."
    }
   },
   "caracoles": {
-   "name": "Antiga Mina de Caracoles",
-   "alt": [
-    "Mina de prata de Caracoles",
-    "Placilla"
-   ],
-   "intro": "Em março de 1870, em território então boliviano, um grupo de cateadores encontrou prata na serra de Caracoles. A notícia desencadeou uma febre mineira que transformou a história de Antofagasta.",
+   "name": "Mineral de Caracoles",
+   "alt": [],
+   "intro": "Em março de 1870, num território então boliviano, um grupo de cateadores encontrou prata na serra de Caracoles. A notícia desencadeou uma febre mineira que transformou a história de Antofagasta.",
    "sections": [
     {
      "t": "A descoberta",
-     "b": "A expedição do cateador José Díaz Gana partiu de Antofagasta em março de 1870. Segundo o estudo arqueológico de García-Albarido, Lorca e Rivera, o grupo chegou à serra de Caracoles em 23 de março e, no dia seguinte, encontrou prata nativa na quebrada La Deseada. A origem do nome «Caracoles» não é explicada nas fontes consultadas."
+     "b": "A expedição organizada pelo cateador José Díaz Gana saiu de Antofagasta em março de 1870. O grupo chegou à serra de Caracoles em 23 de março e, no dia seguinte, encontrou prata nativa na quebrada La Deseada."
     },
     {
      "t": "A febre da prata",
-     "b": "Em poucos anos, as choças iniciais se transformaram em povoados. A autoridade boliviana chamou o Primeiro Caracoles de «assento principal» e, por volta de 1872, a mina já tinha vários setores. As moradias passaram de barracas a recintos de pedra seca e, depois, a casas de madeira e zinco. Capitais chilenos investiram fortemente na mina, cuja prata saía pela costa."
+     "b": "Em poucos anos, as choças iniciais se transformaram em povoados. O mineral tinha cerca de 1.000 pessoas em 1871, o dobro em 1872 e umas 5.000 em 1874, distribuídas nas placillas Norte, capital administrativa boliviana, e Isla. Havia igreja, subprefeitura, correio, cadeia, quartel, bombeiros, teatros, hotéis e cemitérios. As moradias passaram de barracas a recintos de pedra seca e, depois, a casas de madeira e zinco. Capitais chilenos investiram fortemente no mineral, e muitos migrantes chegaram de Copiapó e Coquimbo."
     },
     {
      "t": "Entre a Bolívia e o Chile",
-     "b": "Caracoles é fundamental para entender a história compartilhada do Chile e da Bolívia. A partir de meados da década de 1870 sua produção caiu devido à tecnologia precária e à distância dos portos. Após a Guerra do Pacífico, o Chile criou a província de Antofagasta e Caracoles foi sede de departamento."
+     "b": "Caracoles é fundamental para entender a história compartilhada do Chile e da Bolívia. A partir de meados da década de 1870 sua produção caiu pelo esgotamento dos veios mais ricos, pela tecnologia precária e pela distância dos portos. Após a Guerra do Pacífico, o Chile criou a província de Antofagasta e Caracoles foi sede de departamento. Por volta de 1880 predominavam os pirquineros, mineiros independentes que trabalhavam seus próprios veios."
     },
     {
      "t": "Novas vidas e abandono",
-     "b": "Na década de 1930, um instituto de fomento mineiro construiu uma usina industrial e, nos anos 1950, a CORFO voltou a ocupar o local. Hoje Caracoles é um sítio arqueológico com restos de moradias, fundições, depósitos de lixo e três cemitérios. Na década de 1990, o cemitério principal foi gravemente saqueado."
-    },
-    {
-     "t": "População e vida cotidiana",
-     "b": "Segundo o livro patrimonial de 2022, a mina tinha cerca de 1.000 pessoas em 1871, o dobro em 1872 e umas 5.000 em 1874, distribuídas entre os povoados Norte (capital administrativa boliviana) e Isla, com igreja, subprefeitura, correio, cadeia, quartel, bombeiros, teatros, hotéis e cemitérios. Por volta de 1880 predominavam os pirquineiros. Fases posteriores: usina do Instituto de Fomento Mineiro (1936–1955), Universidade Técnica do Estado (1970) e Flomax (1976–1989)."
+     "b": "No século XX houve novas tentativas de exploração: uma usina do Instituto de Fomento Mineiro entre 1936 e 1955, trabalhos da Universidade Técnica do Estado por volta de 1970 e da empresa Flomax entre 1976 e 1989. Hoje Caracoles é um sítio arqueológico com restos de moradias, fundições, depósitos de lixo e três cemitérios. Na década de 1990, o cemitério principal foi gravemente saqueado."
     }
    ],
    "curiosities": [
     "José Díaz Gana usou parte de sua fortuna para encomendar um palácio de estilo mourisco em Santiago.",
-    "Em meados da década de 1870 um grande incêndio atingiu o povoado; seus bombeiros são lembrados em um mausoléu."
+    "Em meados da década de 1870, um grande incêndio atingiu o povoado; seus bombeiros são lembrados num mausoléu."
    ],
    "timeline": [
     {
@@ -870,83 +1651,68 @@
      "t": "Descoberta de prata nativa na quebrada La Deseada."
     },
     {
-     "d": "1872",
-     "t": "A mina já tem vários setores."
+     "d": "1874",
+     "t": "O mineral reúne umas 5.000 pessoas."
     },
     {
-     "d": "1874 / 1876",
+     "d": "década de 1870",
      "t": "Grande incêndio no povoado."
     },
     {
      "d": "1879–1883",
-     "t": "Guerra do Pacífico; depois Caracoles é sede de departamento chileno."
+     "t": "Guerra do Pacífico; depois, Caracoles é sede de departamento chileno."
     },
     {
-     "d": "1892",
-     "t": "Reorganização como subdelegação."
+     "d": "1936–1955",
+     "t": "Usina do Instituto de Fomento Mineiro."
     },
     {
-     "d": "Década de 1930",
-     "t": "Usina industrial de fomento mineiro."
+     "d": "1976–1989",
+     "t": "Trabalhos da empresa Flomax."
     },
     {
-     "d": "Década de 1950",
-     "t": "Reocupação pela CORFO."
-    },
-    {
-     "d": "Década de 1990",
-     "t": "Saque do Cemitério Caracoles 1."
+     "d": "década de 1990",
+     "t": "Saque do cemitério principal."
     }
    ],
    "visit": {
-    "access": "Não se incentivam visitas por conta própria. Sítio arqueológico sensível, em um setor de estradas difíceis e próximo a minas em atividade. Conheça-o virtualmente.",
-    "how": "Referência geral: setor de serras a leste de Sierra Gorda."
+    "access": "Não se promovem visitas por conta própria: é um sítio arqueológico sensível, de caminhos difíceis e próximo a operações de mineração. Conheça-o por meio desta audioguia.",
+    "how": "Setor de cordilheira a leste de Sierra Gorda."
    },
    "safety": [
-    "Trilhas apagadas por chuvas e terremotos.",
-    "Presença de minas e propriedade mineira.",
-    "Sítio arqueológico protegido: não retire nem mova nada."
+    "Os caminhos podem estar apagados por chuvas e terremotos.",
+    "Há operações e propriedade de mineração no setor.",
+    "Sítio arqueológico protegido: não leve nem mova nada."
    ]
   },
   "mausoleo-caracoles": {
    "name": "Mausoléu dos Bombeiros de Caracoles",
-   "alt": [
-    "Mausoléu da antiga Mina de Caracoles",
-    "Cemitério nº 1 dos Bombeiros de Caracoles"
-   ],
-   "intro": "No antigo cemitério de Caracoles conserva-se um mausoléu dedicado aos bombeiros da mina, ligado ao grande incêndio de meados da década de 1870. É o monumento que aparece no logotipo de Historias de la Pampa.",
+   "alt": [],
+   "intro": "No antigo cemitério de Caracoles conserva-se um mausoléu dedicado aos bombeiros do mineral, ligado ao grande incêndio de meados da década de 1870. Sua silhueta inspira o logotipo de Historias de la Pampa.",
    "sections": [
     {
      "t": "O grande incêndio",
-     "b": "Na madrugada de 2 de agosto de 1876, um grande incêndio atingiu o povoado de Caracoles. As casas, em sua maioria frágeis, permitiram que o fogo avançasse rapidamente, e a ação das companhias de bombeiros da mina evitou uma tragédia maior. As fontes não coincidem sobre as vítimas: o historiador Ricardo Rabanal aponta registros de três ou quatro mortes, sem precisar se eram civis ou bombeiros, e outras fontes mencionam bombeiros bolivianos falecidos."
+     "b": "Em meados da década de 1870, um grande incêndio assolou o povoado de Caracoles. As casas, em sua maioria de madeira e materiais frágeis, deixaram o fogo avançar rápido, e a ação das companhias de bombeiros voluntários do mineral evitou uma tragédia maior. Entre os lembrados há voluntários bolivianos."
     },
     {
      "t": "O mausoléu",
-     "b": "O estudo arqueológico de García-Albarido, Lorca e Rivera descreve o mausoléu como uma estrutura semissubterrânea de madeira, revestida com zinco liso e ondulado e com acabamentos decorativos de madeira, a cerca de 22 metros a noroeste da entrada do cemitério principal. Sua data de construção não está documentada nas fontes consultadas, e não se sabe com certeza quantas pessoas estão sepultadas ali."
+     "b": "Fica a uns 22 metros a noroeste do acesso do cemitério principal. É uma estrutura semienterrada de pinho-do-oregon com vigas duplas, revestida com chapas de zinco pregadas e molduras de madeira nas quinas, coroada por uma torre de madeira entalhada com espaço para um sino. A entrada fica voltada para o sul, e a escada interna é frágil."
     },
     {
      "t": "Saque, cuidado e memória",
-     "b": "O cemitério foi saqueado na década de 1990. Em setembro de 1999, bombeiros de Antofagasta encontraram o mausoléu aberto: reorganizaram os restos, fecharam os caixões e o lacraram. Desde então, bombeiros e moradores de Sierra Gorda realizam romarias. Nos últimos anos foi apresentado à comunidade um anteprojeto de restauração do muro perimetral, do pórtico e do mausoléu."
-    },
-    {
-     "t": "1874 ou 1876?",
-     "b": "O livro patrimonial de 2022 situa o grande incêndio em 1874, com bombeiros bolivianos mortos; outra fonte o data de 2 de agosto de 1876. Mantemos ambas as datas até que haja documentação primária."
-    },
-    {
-     "t": "Arquitetura",
-     "b": "O mesmo livro descreve uma estrutura de pinho-do-oregon com vigas duplas, revestida com chapas de zinco pregadas e molduras de madeira nos cantos, coroada por uma torre de madeira entalhada com espaço para um sino. A entrada fica ao sul e a escada interna é frágil. Os bombeiros instalaram painéis de cholguán para proteger os túmulos."
+     "b": "O cemitério foi saqueado na década de 1990. Em setembro de 1999, bombeiros de Antofagasta encontraram o mausoléu aberto: reorganizaram os restos, fecharam os caixões e o lacraram, e mais tarde instalaram painéis para proteger os túmulos. Desde então, os bombeiros e moradores de Sierra Gorda realizam romarias. Nos últimos anos foi apresentado à comunidade um anteprojeto para restaurar o muro perimetral, o pórtico e o mausoléu."
     }
    ],
    "curiosities": [
-    "A forma do mausoléu no logotipo é uma representação artística. As descrições arqueológicas consultadas mencionam uma estrutura semissubterrânea de madeira e zinco; convém comparar ambas com fotografias atuais."
+    "A silhueta do mausoléu no logotipo de Historias de la Pampa é uma interpretação artística do monumento."
    ],
    "timeline": [
     {
-     "d": "1874 / 1876",
+     "d": "década de 1870",
      "t": "Grande incêndio de Caracoles."
     },
     {
-     "d": "Década de 1990",
+     "d": "década de 1990",
      "t": "Saque do cemitério."
     },
     {
@@ -959,34 +1725,45 @@
     }
    ],
    "visit": {
-    "access": "Sítio funerário e arqueológico de acesso difícil. Não se incentivam visitas por conta própria; participe de atividades comunitárias organizadas, se houver."
+    "access": "Sítio funerário e arqueológico de acesso difícil. Não se promovem visitas por conta própria; se houver uma romaria ou outra atividade comunitária, participe por meio dela."
    },
    "safety": [
-    "Respeite o cemitério e o mausoléu: não entre nem toque em restos.",
-    "Não retire objetos: o saque já destruiu parte desta história."
+    "Não entre no mausoléu nem toque nos restos.",
+    "Não leve objetos: o saque já destruiu parte desta história."
    ]
   },
   "carro-medio-cajon": {
-   "name": "Vagão medio cajón",
+   "name": "Vagões de meia caixa",
    "alt": [
-    "Vagão C5Bt-18"
+    "Vagão C5Bt-18",
+    "Vagão C5Bt-23"
    ],
-   "intro": "Vagão de carga aberto, de laterais baixas, com grade metálica e truques de chapa, conservado no conjunto de Baquedano.",
+   "intro": "Vagões de carga abertos, de paredes baixas, que formavam longos trens de mercadorias e minerais. Em Baquedano conservam-se dois, protegidos como Monumento Histórico.",
    "sections": [
     {
-     "t": "Ficha",
-     "b": "Segundo o Museu Virtual Ferroviário, é um vagão C5Bt-18 com grade metálica, truques de chapa e batentes com desenho de losangos. Sua tara é de 11.540 kg e uma marca em um truque sugere uma revisão em 1974. Está protegido pelo D.S. nº 1639 de 1983."
+     "t": "Dois vagões, duas histórias",
+     "b": "O vagão C5Bt-18 tem laterais metálicas, truques de chapa e para-choques com desenho de losangos. Pesa vazio 11.540 quilos, e uma marca num de seus truques indica uma revisão em 1974. O C5Bt-23, de 11.340 quilos de tara, teria sido fabricado em Bruxelas pela firma Les Ateliers Métallurgiques e foi construído para uma via de 1.435 milímetros."
+    },
+    {
+     "t": "O que é um truque",
+     "b": "O truque é o conjunto de rodas e eixos sobre o qual se apoia um vagão. Por poder girar, permite que os veículos longos façam as curvas sem descarrilar."
     }
    ],
    "curiosities": [],
-   "visit": {}
+   "visit": {
+    "access": "Faz parte do pátio ferroviário de Baquedano, que é propriedade privada. A entrada e as visitas guiadas são combinadas com o escritório municipal de turismo.",
+    "contact": "Escritório municipal de turismo de Sierra Gorda: +56 9 8811 1006 ou +56 9 6138 9556, Jaime Guzmán 119, Baquedano."
+   },
+   "safety": [
+    "Não suba nas locomotivas nem nos vagões: eles têm peças soltas, bordas cortantes e superfícies instáveis."
+   ]
   }
  },
  "routes": {
   "ruta-ferroviaria": {
    "name": "Rota do patrimônio ferroviário de Estación Baquedano",
    "desc": "Um percurso a pé pela estação, as oficinas, a casa de máquinas, o girador e o material rodante do conjunto ferroviário.",
-   "time": "1 a 2 horas (estimativa, sujeita às condições de acesso ao recinto)",
+   "time": "1 a 2 horas (estimativa)",
    "safety": "Confirme antes as condições de entrada. Não suba em locomotivas nem em vagões. As vias podem estar em uso: atravesse apenas nos locais liberados."
   },
   "ruta-locomotoras": {
@@ -999,11 +1776,11 @@
    "name": "Rota do patrimônio salitreiro",
    "desc": "Um percurso de veículo pelo antigo Cantão Central: Chacabuco, o rastro de Lastenia, o povoado de Pampa Unión e as salitreiras pioneiras.",
    "time": "Meio dia ou um dia inteiro (estimativa)",
-   "safety": "Viaje com água, combustível e alguém que conheça seu itinerário. As salitreiras sem condições de acesso verificadas são conhecidas virtualmente."
+   "safety": "Viaje com água, combustível e alguém que conheça seu itinerário. As oficinas de acesso difícil ou restrito são mais bem conhecidas por meio de suas audioguias."
   },
   "ruta-chacabuco": {
    "name": "Rota histórica de Chacabuco",
-   "desc": "Um percurso sugerido dentro de Chacabuco, sempre pelas áreas liberadas: teatro, praça, armazém (pulpería), moradias, setor industrial e espaços de memória. A localização de cada elemento deve ser confirmada no local.",
+   "desc": "Um percurso sugerido dentro de Chacabuco, sempre pelas áreas liberadas: teatro, praça, armazém, moradias, setor industrial e espaços de memória.",
    "time": "1,5 a 2 horas (estimativa)",
    "safety": "Siga as orientações da equipe responsável. Não entre em construções instáveis.",
    "stops": {
@@ -1017,9 +1794,9 @@
   },
   "ruta-minera": {
    "name": "Rota do patrimônio mineiro",
-   "desc": "Uma experiência virtual por Sierra Gorda, o Pique Chela, a antiga Mina de Caracoles e o mausoléu de seus bombeiros. Estes lugares não são indicados para visitas presenciais por segurança e proteção do patrimônio.",
+   "desc": "Começa no povoado de Sierra Gorda e continua de forma virtual pelo Pique Chela, pelo antigo Mineral de Caracoles e pelo mausoléu de seus bombeiros, lugares que não são promovidos para visitas presenciais por segurança e proteção do patrimônio.",
    "time": "30 a 40 minutos de escuta",
-   "safety": "Experiência virtual: não tente fazer este roteiro por conta própria."
+   "safety": "Os trechos virtuais desta rota não devem ser percorridos por conta própria."
   },
   "ruta-identidad": {
    "name": "Rota da identidade pampina",

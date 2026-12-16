@@ -5,7 +5,7 @@
 (() => {
   'use strict';
 
-  const VERSION = '2.1.0';
+  const VERSION = '2.2.0';
   // Sitio oficial (dominio propio en GitHub Pages). Dirección pública permanente de la plataforma.
   const SITE = { url: 'https://historiasdelapampa.cl', domains: ['historiasdelapampa.cl', 'www.historiasdelapampa.cl'], owner: 'millaraytb-lgtm', repo: 'historias-de-la-pampa' };
   const LANGS = [
@@ -536,9 +536,9 @@
   }
   const words = (chs) => chs.reduce((n, ch) => n + ((ch.t ? ch.t + ' ' : '') + ch.b).split(/\s+/).length, 0);
   const estMinutes = (id) => Math.max(1, Math.round(words(narration(id)) / 145));
-  const audioSourceLabel = (p) => (audioFile(p, S.lang) ? t('audio.pro') : t('audio.tts'));
+  const audioSourceLabel = (p) => (audioFile(p, S.lang) ? t(Photos.timingURL(p.id, S.lang) ? 'audio.synth' : 'audio.pro') : t('audio.tts'));
 
-  function factsDl(rows) { return `<dl class="facts">${rows.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${v == null || v === '' ? `<span class="unv">${esc(t('unverified'))}</span>` : v}</dd>`).join('')}</dl>`; }
+  function factsDl(rows) { return `<dl class="facts">${rows.filter(([, v]) => v != null && v !== '').map(([k, v]) => `<dt>${esc(k)}</dt><dd>${v == null || v === '' ? `<span class="unv">${esc(t('unverified'))}</span>` : v}</dd>`).join('')}</dl>`; }
   const acc = (title, inner, open = false, cls = '', id = '') => `<details class="acc ${cls}" ${open ? 'open' : ''} ${id ? `id="${id}"` : ''}><summary>${esc(title)}</summary><div class="inner">${inner}</div></details>`;
 
   views.place = (id) => {
@@ -560,7 +560,7 @@
       tech = acc(t('tech.title'), factsDl([
         [t('tech.number'), esc(tc.number)], [t('tech.class'), tc.class && esc(tc.class)], [t('tech.wheel'), tc.wheel && esc(tc.wheel)],
         [t('tech.maker'), tc.maker && esc(tc.maker)], [t('tech.country'), tc.country && esc(t('country.' + tc.country))], [t('tech.year'), tc.year],
-        [t('tech.power'), tc.power && esc(t('tech.' + tc.power))], [t('tech.fuel'), tc.fuel], [t('tech.gauge'), tc.gauge && esc(tc.gauge)], [t('tech.dimensions'), tc.dimensions],
+        [t('tech.power'), tc.power && esc(t('tech.' + tc.power))], [t('tech.fuel'), tc.fuel && esc(/^[a-z]+$/.test(tc.fuel) ? t('tech.fuel.' + tc.fuel) : tc.fuel)], [t('tech.gauge'), tc.gauge && esc(tc.gauge)], [t('tech.dimensions'), tc.dimensions],
         [t('place.status'), statusTxt]
       ]), true);
     }
@@ -603,7 +603,7 @@
         ${c.alt && c.alt.length ? `<p class="muted"><strong>${esc(t('place.altnames'))}:</strong> ${esc(c.alt.join(' · '))}</p>` : ''}
         <p class="lead serif">${esc(c.intro || '')}</p>
         <div class="listenbar"><button class="playbig" data-listen="${id}" aria-label="${esc(t('place.listen'))}">${icon('play')}</button>
-          <div style="flex:1;min-width:0"><strong>${esc(t('place.listen'))}</strong><small>≈ ${estMinutes(id)} ${esc(t('audio.minutes'))} · ${esc(langInfo().label)}</small><br><span class="src">${esc(pf ? t('audio.pro') : t('audio.tts'))}</span></div>
+          <div style="flex:1;min-width:0"><strong>${esc(t('place.listen'))}</strong><small>≈ ${estMinutes(id)} ${esc(t('audio.minutes'))} · ${esc(langInfo().label)}</small><br><span class="src">${esc(audioSourceLabel(p))}</span></div>
           <button class="btn small light" data-transcript="${id}">${esc(t('player.transcript'))}</button></div>
         <div class="actions">
           <button class="btn ghost small" data-fav="${id}" aria-pressed="${S.favs.has(id)}">${icon('heart')}<span>${esc(S.favs.has(id) ? t('place.favorite.remove') : t('place.favorite.add'))}</span></button>
@@ -959,7 +959,7 @@
   }
   function initOffline() {
     const form = $('#dlForm'); if (!form) return;
-    const upd = async () => { $('#dlSize').textContent = '…'; const b = await estimateSel(formSelection(form)); $('#dlSize').textContent = '≈ ' + fmtBytes(b); };
+    const upd = async () => { const z = $('#dlSize'); if (!z) return; z.textContent = '…'; const b = await estimateSel(formSelection(form)); const z2 = $('#dlSize'); if (z2) z2.textContent = '≈ ' + fmtBytes(b); };
     form.addEventListener('change', upd); upd(); renderStored(); renderQuota();
     form.onsubmit = (e) => { e.preventDefault(); runDownload(formSelection(form)); };
     $$('[data-dlpreset]').forEach((b) => b.onclick = async () => { const sel = presetSelection(b.dataset.dlpreset); const size = await estimateSel(sel); if (confirm(t('dl.confirm').replace('{size}', fmtBytes(size)).replace('{n}', sel.text.length + sel.img.length))) runDownload(sel); });
@@ -986,13 +986,13 @@
     <div class="panel" style="display:flex;flex-wrap:wrap;gap:18px;align-items:center"><span class="pwbadge"><img src="assets/logos/phaxsi-warmi-600.webp" alt="Phaxsi Warmi" width="180" height="80" style="height:80px"></span>
     <div><strong>${esc(t('about.initiative'))}</strong><br><strong>${esc(t('about.direction'))}</strong><br>${esc(t('about.place'))}</div></div>
     <p class="notice">${esc(t('about.notice'))}</p>
-    <h2>${esc(t('about.method'))}</h2><p>${esc(t('about.method.text'))}</p>
+    <section class="origin" aria-labelledby="originT"><span class="origin-mark" aria-hidden="true">“</span><h2 id="originT">${esc(t('about.origin.title'))}</h2>${(Array.isArray(t('about.origin.text')) ? t('about.origin.text') : []).map((x, i, a) => `<p${i === a.length - 1 ? ' class="origin-close"' : ''}>${esc(x)}</p>`).join('')}<p class="origin-sign"><strong>${esc(t('about.origin.sign'))}</strong><span>${esc(t('about.origin.role'))}</span></p></section>
     <h2>${esc(t('about.credits'))}</h2><p>${esc(t('about.credits.text'))}</p>${footer()}`;
   views.sources = () => {
     const pend = t('sources.pending.items');
     return `<h1 tabindex="-1">${esc(t('sources.title'))}</h1><p class="lead">${esc(t('sources.intro'))}</p>
     <ol class="sources">${Object.entries(S.sources).map(([k, s]) => { const used = S.places.filter((p) => (p.sources || []).includes(k)); return `<li id="src-${k}"><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>. ${esc(s.author)}, ${esc(s.year)}.<br><small class="muted">${esc(t('sources.consulted'))}: ${esc(fmtDate(S.sourcesConsulted))} · ${esc(t('sources.supports'))}: ${esc(s.supports)}</small>${used.length ? `<br><small>${used.map((p) => `<a href="#/lugar/${p.id}">${esc(name(p.id))}</a>`).join(' · ')}</small>` : ''}</li>`; }).join('')}</ol>
-    <h2>${esc(t('sources.pending'))}</h2><ul>${(Array.isArray(pend) ? pend : []).map((x) => `<li>${esc(x)}</li>`).join('')}</ul>${footer()}`;
+    ${Array.isArray(pend) && pend.length ? `<h2>${esc(t('sources.pending'))}</h2><ul>${pend.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}${footer()}`;
   };
   views.settings = () => {
     const p = S.prefs;

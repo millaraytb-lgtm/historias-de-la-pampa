@@ -1,4 +1,4 @@
-# Historias de la Pampa · Audioguía patrimonial (v2.1.0)
+# Historias de la Pampa · Audioguía patrimonial (v2.2.0)
 
 **Escucha el pasado, descubre el territorio.**
 

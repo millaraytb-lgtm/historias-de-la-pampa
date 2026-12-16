@@ -1,5 +1,17 @@
 # Registro de avances – Historias de la Pampa
 
+## Versión 2.2.0 · 16 de diciembre de 2026 — revisión histórica de los 38 lugares
+
+- Reescritura de las 38 fichas y audioguías a partir de fuentes institucionales y especializadas (MUVIFE, Consejo de Monumentos Nacionales, Memoria Chilena, Biblioteca Nacional Digital, BCN, INE, Estudios Atacameños, Chungara, Diálogo Andino, Óscar Bermúdez 1967, «El Abecé» 1923).
+- Se eliminaron las secciones y expresiones provisionales; los antecedentes sin respaldo suficiente pasan a un registro interno fuera de la plataforma.
+- Fundación de localidades diferenciada de la creación de la comuna (D.F.L. 1-2868 de 1980). Población comunal según el Censo 2024 del INE.
+- Coherencia técnica: tipo W (Baldwin y Borsig), tipo Q (Henschel), petróleo bunker, ténderes Vanderbilt; ficha técnica con combustible.
+- Nombres de fichas: «Oficina Salitrera Araucana», «Oficina Salitrera Agustín Edwards», «Estación Chela y oficina Concepción», «Estanques de agua ferroviarios», «Sala de fuerza y campamentos ferroviarios» (identificadores sin cambios).
+- Textos de interfaz sin expresiones provisionales; la ficha omite los datos vacíos en lugar de mostrar «Información no verificada».
+- 14 fuentes nuevas en la bibliografía.
+- «Acerca del proyecto»: el apartado «Cómo se construyó» se reemplaza por «De una idea a un sueño hecho realidad», con el texto de su creadora.
+- Traducciones completas al inglés, portugués y francés; audioguías regeneradas en los cuatro idiomas.
+
 ## Versión 2.1.0 · 16 de diciembre de 2026 — audioguías narradas
 Incluye todo lo de la versión 2.0.1 (dominio oficial, instalación, nueva identidad visual), que no llegó a publicarse por separado.
 

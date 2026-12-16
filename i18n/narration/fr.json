@@ -1,227 +1,248 @@
 {
   "baquedano": [
     "Bienvenue à Baquedano, un village né du bruit des trains.",
-    "Imaginez cet endroit il y a plus d'un siècle : un désert immense, sans rivières ni arbres, traversé par deux chemins de fer. L'un montait de la côte d'Antofagasta vers la Bolivie. L'autre parcourait le nord du Chili du sud au nord. Ici même, là où ils se croisaient, l'État décida de construire une gare avec des ateliers. C'est ainsi qu'en 1910 cet embranchement reçut le nom d'Estación Baquedano, en hommage au général Manuel Baquedano.",
-    "Autour des rails arrivèrent des mécaniciens de locomotive, des chauffeurs, des ouvriers d'atelier et leurs familles. Les premières maisons furent construites en adobe et, peu à peu, le campement devint un village. Lorsque les salpêtrières de la pampa commencèrent à fermer, de nombreuses familles vinrent s'installer ici, et Baquedano continua de grandir.",
-    "Sur ces voies passait le célèbre Longino, le train longitudinal qui reliait les villes du nord. Pendant des décennies, il transporta voyageurs, courrier, marchandises et minerais. Mais les temps changèrent : en juin 1975, le dernier train de voyageurs du Longitudinal Nord quitta Iquique, et dans les années suivantes le trafic ferroviaire diminua. Beaucoup de gens partirent, jusqu'à ce que les grands projets miniers de la fin des années quatre-vingt-dix ramènent de l'activité dans la région.",
-    "Aujourd'hui, Baquedano est le chef-lieu de la commune de Sierra Gorda et abrite l'un des ensembles ferroviaires les plus émouvants du Chili : une rotonde, un pont tournant et des locomotives à vapeur qui se reposent après avoir parcouru le désert.",
-    "Mais Baquedano est surtout un village vivant. Ses habitants entretiennent la mémoire du rail dans ses rues, dans leurs histoires de famille et dans la fierté de vivre à un carrefour. Parcourez le village avec respect et écoutez : le désert garde encore l'écho des trains."
+    "Imaginez ce lieu il y a plus d’un siècle : un désert immense, sans rivières ni arbres, traversé par deux chemins de fer. L’un montait de la côte d’Antofagasta vers la Bolivie. L’autre, le Longitudinal, parcourait le nord du Chili du sud au nord. C’est ici, à soixante-douze kilomètres du port, qu’ils se sont rencontrés. En 1910, cet embranchement a reçu le nom de gare de Baquedano, en hommage au général Manuel Baquedano.",
+    "Le 10 janvier 1914, le train longitudinal a commencé à circuler, et les gens l’ont affectueusement appelé « le Longino ». Dès lors, Baquedano a été un lieu de rencontre : on y changeait de train, on y faisait le plein d’eau et de combustible et on y vérifiait les machines avant de repartir. Et les voyages étaient longs : aller d’Iquique à La Calera pouvait prendre plus de trois jours.",
+    "Autour des rails sont arrivés des mécaniciens de locomotive, des chauffeurs, des ouvriers d’atelier et leurs familles. Les premières maisons étaient en adobe, comme dans les usines de salpêtre, et en juin 1926 a été fondé le hameau que les habitants ont appelé, tout simplement, « El Pueblo », le village. Quand les usines de salpêtre ont commencé à fermer, de nombreuses familles de la pampa sont venues vivre ici, et Baquedano a continué de grandir.",
+    "Mais les temps ont changé. Le 13 juin 1975, le dernier train de voyageurs du Longitudinal Nord a quitté Iquique. Beaucoup de gens sont partis, et ceux qui sont restés ont continué à vivre du chemin de fer et des voyageurs de la route. À la fin des années quatre-vingt-dix, les grands projets miniers ont redonné vie à la région et de nouvelles familles sont arrivées.",
+    "Aujourd’hui, Baquedano est le chef-lieu de la commune de Sierra Gorda et conserve l’un des ensembles ferroviaires les plus émouvants du Chili : une rotonde, un pont tournant et des locomotives à vapeur qui se reposent après avoir parcouru le désert.",
+    "Mais surtout, Baquedano est un village vivant. Ses habitants entretiennent la mémoire ferroviaire dans leurs rues, dans leurs histoires de famille et dans la fierté de vivre à un carrefour. Parcourez le village avec respect et écoutez : le désert garde encore l’écho des trains."
   ],
   "estacion-baquedano": [
-    "Devant vous se trouve l'ancienne gare de Baquedano, le lieu où la vie du village rencontrait chaque jour le chemin de fer.",
-    "Dans une gare comme celle-ci, on vendait les billets, on expédiait colis et courrier, et on organisait le passage des trains de voyageurs et de marchandises. Le chef de gare notait les horaires, recevait les messages et décidait quel train pouvait repartir. Sur le quai se mêlaient voyageurs chargés de valises, ouvriers rentrant chez eux et familles attendant des nouvelles.",
-    "Baquedano était un point de correspondance : on pouvait y passer de la ligne qui montait vers la Bolivie à la ligne longitudinale qui parcourait le nord. C'est pourquoi ses bâtiments ferroviaires furent essentiels pour que les personnes et les marchandises traversent le désert.",
-    "Aujourd'hui, les constructions en bois de cet ensemble portent les traces du temps et ont besoin de soins. Observez-les sans les toucher : chaque planche et chaque fenêtre font partie de l'histoire de ceux qui faisaient rouler les trains du nord."
+    "Vous êtes devant la gare de Baquedano, l’endroit où le nord du Chili se donnait la main.",
+    "Sur ce quai passait le Longino, le train longitudinal qui, à partir de 1914, reliait les villages du nord du sud au nord. Ici, il retrouvait les trains qui montaient d’Antofagasta vers la Bolivie. C’était un lieu de correspondances, d’attentes et de retrouvailles.",
+    "Imaginez l’animation d’un jour de train : des voyageurs avec leurs valises, le chef de gare l’œil sur l’horloge, des sacs de courrier et des colis pour les usines de salpêtre. Pour les familles de la pampa, l’arrivée du train apportait des nouvelles, des visites et des marchandises.",
+    "Le village a grandi autour de ce bâtiment. Les premières maisons ouvrières étaient en adobe, comme dans les usines de salpêtre, et presque toutes les familles vivaient, d’une manière ou d’une autre, du chemin de fer.",
+    "En 1983, la gare et l’ensemble ferroviaire ont été classés Monument historique. Aujourd’hui, ils attendent leur restauration. Regardez-les attentivement : dans leur bois usé par le soleil vit encore la mémoire de milliers de voyages."
   ],
   "casa-de-maquinas": [
-    "Vous êtes devant la rotonde de Baquedano, le grand abri des locomotives.",
-    "Sa construction commença en 1913, l'année même où fut achevé le Réseau Nord du chemin de fer longitudinal. Une rotonde était l'endroit où les locomotives se reposaient, étaient nettoyées et préparées pour leur voyage suivant. Elles y entraient après avoir parcouru des centaines de kilomètres de désert, couvertes de poussière, la chaudière encore chaude.",
-    "Observez le lien entre ce bâtiment et le pont tournant. Les voies qui entraient dans la rotonde partaient de ce grand pont pivotant, comme les rayons d'une roue. Ainsi, une seule plateforme pouvait diriger chaque locomotive vers sa place de repos ou de réparation.",
-    "À l'intérieur travaillaient mécaniciens, chaudronniers, graisseurs et chauffeurs. Ils vérifiaient roues et freins, retiraient les cendres, chargeaient combustible et eau. Les locomotives que vous voyez ici fonctionnaient au pétrole : leurs tenders, ces wagons attelés derrière la machine, durent être adaptés pour le transporter. C'était un travail dur, chaud et plein de savoir-faire, transmis de génération en génération.",
-    "Quand la traction à vapeur prit fin, de nombreuses machines furent démontées et vendues comme ferraille. En 1983, l'ensemble ferroviaire de Baquedano fut classé Monument historique, et cette décision mit fin au démantèlement des locomotives qui sont encore là aujourd'hui.",
-    "Ce bâtiment a besoin de soin et de respect. Ne montez pas sur les machines et n'entrez pas dans les zones non ouvertes au public. Prenez votre temps : vous êtes devant l'un des derniers témoins de la vapeur dans le nord du Chili."
+    "Nous entrons dans la rotonde de Baquedano, le lieu où se reposent les géants de la vapeur.",
+    "Sa construction a commencé en 1913, alors que s’achevait le grand chemin de fer longitudinal du nord. Entre Pueblo Hundido et Pintados, aucune ville ne permettait d’installer un atelier. C’est pourquoi ce bâtiment en plein désert a été si important : ici, les locomotives étaient remisées, prenaient de l’eau et du combustible et recevaient leur entretien.",
+    "Imaginez l’arrivée d’une machine après des centaines de kilomètres : couverte de poussière, la chaudière encore chaude. Mécaniciens, chauffeurs et nettoyeurs la prenaient en charge pour la préparer au voyage suivant. Les locomotives que vous voyez ont été converties au fioul lourd, et leurs tenders modifiés pour ce combustible.",
+    "Vers 1978, l’ère de la vapeur a pris fin, et beaucoup de locomotives ont commencé à être démantelées pour la ferraille. Mais en 1983, à la demande du maire de la commune, l’État a classé cet ensemble Monument historique : la rotonde, ses locomotives, ses voitures et ses wagons de salpêtre. Cette décision les a sauvées.",
+    "En 1985, l’Université d’Antofagasta a restauré le site, et l’une des locomotives, la trois mille cinq cent onze, a repris du service. Aujourd’hui, chaque machine que vous voyez ici témoigne du travail de générations de cheminots de la pampa."
   ],
   "tornamesa": [
-    "Cette structure circulaire est le pont tournant, l'une des pièces les plus ingénieuses du monde ferroviaire.",
-    "Une locomotive à vapeur est conçue pour avancer dans un sens. Pour la retourner, ou pour la conduire vers une voie de réparation, il fallait une plateforme capable de pivoter avec toute la machine dessus. La locomotive s'arrêtait sur un pont mobile, qui tournait autour d'un axe central jusqu'à s'aligner sur la voie voulue.",
-    "D'ici partaient les voies qui menaient à la rotonde, disposées en éventail. En un seul mouvement, les ouvriers pouvaient ranger toutes les locomotives du site.",
-    "Imaginez la scène : une machine de plusieurs dizaines de tonnes avançant lentement sur le pont, le silence attentif des ouvriers, puis la rotation tranquille jusqu'à ce que les rails coïncident. Il fallait précision, force et travail d'équipe.",
-    "Aujourd'hui, le pont tournant reste le cœur de l'ensemble ferroviaire de Baquedano. Observez-le de l'extérieur, sans marcher dessus."
+    "Devant vous se trouve le pont tournant, une plateforme pivotante qui permettait de retourner les locomotives.",
+    "Une machine à vapeur est conçue pour avancer de préférence vers l’avant. Pour changer son sens, ou l’envoyer sur une voie de réparation, on l’arrêtait sur ce pont, qui pivotait lentement autour d’un axe central jusqu’à faire face aux rails de destination.",
+    "Imaginez le moment : une machine de plusieurs dizaines de tonnes avançant lentement sur le pont, les ouvriers attentifs, puis la rotation tranquille jusqu’à ce que les rails coïncident. C’était un travail de précision et de confiance entre collègues.",
+    "Sur le pont tournant repose un tender portant le numéro de la locomotive « Presidente Ríos », baptisée en l’honneur du président Juan Antonio Ríos et construite aux Ateliers centraux de San Bernardo. Chaque pièce de ce site garde une histoire qui relie Baquedano au reste du pays."
   ],
   "maestranza": [
-    "Dans ce secteur fonctionnaient les ateliers qui maintenaient le chemin de fer en vie : la maestranza.",
-    "Dès la fin du dix-neuvième siècle, on envisageait d'installer une gare avec des ateliers à ce carrefour du désert, et la construction commença en 1910. L'emplacement était stratégique : on y révisait les machines avant de longs trajets sans villes ni ateliers à proximité.",
-    "Dans un atelier ferroviaire travaillaient forgerons, tourneurs, mécaniciens, menuisiers et soudeurs. Avec des marteaux, des tours, des forges et beaucoup d'expérience, ils réparaient roues, chaudières, freins et wagons. De nombreuses pièces devaient être fabriquées ou ajustées à la main, car une pièce de rechange pouvait mettre des semaines à arriver.",
-    "Au fil des années, les locomotives à vapeur furent remplacées par des machines diesel, et les métiers changèrent aussi. Mais le savoir des anciens cheminots demeure dans la mémoire de leurs familles et dans l'identité de Baquedano.",
-    "Parcourez cet espace en pensant aux mains qui, jour après jour, ont permis aux trains de traverser le désert."
+    "Voici les ateliers de Baquedano, l’endroit où le chemin de fer reprenait des forces.",
+    "Pensez à la distance : entre Pueblo Hundido et Pintados, sept cents kilomètres de voie traversaient le désert sans une seule ville dotée d’ateliers. C’est pourquoi ce lieu était essentiel. Ici, les locomotives étaient remisées, approvisionnées et réparées pour pouvoir repartir.",
+    "Dans ces hangars travaillaient des ajusteurs, des mécaniciens, des chauffeurs et leurs aides. Beaucoup ont vécu avec leur famille dans les premières maisons d’adobe du village, à quelques pas des rails. Le travail et le foyer n’étaient séparés que de quelques mètres.",
+    "En 1960, le chemin de fer britannique d’Antofagasta à la Bolivie a vendu ces installations à l’État chilien. Aujourd’hui, une partie des ateliers est protégée comme Monument historique, avec la rotonde et ses locomotives."
   ],
   "torre-de-agua": [
     "Sans eau, pas de vapeur ; et sans vapeur, pas de trains.",
-    "Les locomotives à vapeur chauffaient l'eau de leur chaudière jusqu'à la transformer en vapeur sous pression. Cette vapeur actionnait les pistons et faisait tourner les roues. À chaque voyage, les machines consommaient donc d'énormes quantités d'eau, qu'il fallait renouveler à des points fixes du parcours.",
-    "Dans le désert d'Atacama, l'un des endroits les plus secs de la planète, trouver de l'eau était un défi permanent. Les chemins de fer construisirent des puits, des réservoirs et des châteaux d'eau d'où l'eau s'écoulait par gravité dans le tender de la locomotive.",
-    "En regardant les structures de ce site, souvenez-vous que derrière chaque voyage se cachait un réseau silencieux d'eau qui rendait possible la vie ferroviaire dans la pampa."
+    "Les locomotives à vapeur chauffaient de l’eau dans leur chaudière jusqu’à la transformer en vapeur sous pression. Cette vapeur actionnait les pistons et faisait tourner les roues. À chaque voyage, les machines consommaient donc d’énormes quantités d’eau, qu’elles devaient renouveler en des points fixes du parcours.",
+    "Dans le désert d’Atacama, l’un des endroits les plus secs de la planète, trouver de l’eau était un défi permanent. À Baquedano, le chemin de fer d’Antofagasta à la Bolivie disposa d’un réservoir dès ses premières années. Plus tard furent construits des réservoirs surélevés : l’un à l’entrée de la rotonde, deux autres près du premier campement, qui alimentaient les locomotives du Longitudinal.",
+    "De là-haut, l’eau tombait par gravité jusqu’au tender de la locomotive. Quand vous regardez ces structures, souvenez-vous que derrière chaque voyage il y avait un réseau silencieux d’eau qui rendait possible la vie ferroviaire dans la pampa."
   ],
   "coches-vagones": [
-    "Outre les locomotives, Baquedano conserve une collection de voitures et de wagons qui racontent comment on voyageait et ce que l'on transportait dans le nord.",
-    "Il est utile de les distinguer. La locomotive est la machine qui tire le train. Le tender est le wagon attelé derrière elle, qui transporte le combustible et l'eau. Les voitures transportent des personnes, et les wagons transportent des marchandises.",
-    "On trouve ici des wagons à caliche et à salpêtre, qui acheminaient le minerai depuis la pampa ; une voiture-salon, une voiture-lits et une voiture postale, souvenirs des longs voyages du Longino ; et des wagons-entrepôts venus de différentes régions du Chili. Près du pont tournant se trouve même un tender dont le numéro le rattache à la locomotive Presidente Ríos.",
-    "Chacun de ces véhicules a fait partie de l'économie du salpêtre et de la vie quotidienne du nord. C'est pourquoi ils sont protégés comme Monument historique. Observez-les sans monter dessus : le bois et le métal sont devenus fragiles après tant d'années au soleil."
+    "Outre les locomotives, Baquedano conserve une collection de voitures et de wagons qui racontent comment on voyageait et ce que l’on transportait dans le nord.",
+    "Il est utile de les distinguer. La locomotive est la machine qui tire le train. Le tender est le wagon attelé qui porte le combustible et l’eau. Les voitures transportent des personnes, et les wagons des marchandises.",
+    "Parmi les voitures, il y a des voitures-lits en bois, souvenirs des voyages de plusieurs jours du Longino. Imaginez les nuits dans ces compartiments, avec le cliquetis des roues et le désert obscur derrière la fenêtre. L’une de ces voitures a fini en bureau de la rotonde, et elle arbore encore le jaune des Chemins de fer de l’État.",
+    "Les wagons à caliche transportaient le minerai de la pampa. L’un d’eux pouvait charger jusqu’à trente-cinq tonnes, et il venait d’un chemin de fer salpêtrier à voie plus large que celle du Longitudinal.",
+    "Depuis 1983, tous sont protégés comme Monument historique. Observez-les sans monter dessus : chacun a fait partie de l’économie du salpêtre et de la vie quotidienne du nord."
   ],
   "carro-medio-cajon": [
-    "Ce wagon de marchandises est un medio cajón, un wagon ouvert à ridelles basses, utilisé pour transporter des marchandises et des minerais.",
-    "Il possède une rambarde métallique, des bogies en tôle, c'est-à-dire les ensembles de roues qui le portent, et des tampons ornés d'un motif en losanges. À vide, il pèse plus de onze tonnes et demie. Une marque sur l'un de ses bogies indique qu'il a été révisé vers 1974.",
-    "Des wagons comme celui-ci formaient de longs trains qui traversaient le désert. Il fait aujourd'hui partie de l'ensemble protégé de Baquedano et nous rappelle que le chemin de fer ne transportait pas seulement des personnes, mais le travail de toute une région."
+    "Ces wagons de marchandises sont du type à bords bas : des wagons ouverts, aux ridelles basses, utilisés pour transporter marchandises et minerai.",
+    "Regardez leurs roues. Elles sont montées sur des bogies, des ensembles d’essieux qui peuvent pivoter pour que les wagons longs prennent les courbes sans dérailler. L’un de ces wagons a des ridelles métalliques et des tampons à motif de losanges. À vide, il pèse plus de onze tonnes et demie, et une marque sur son bogie enregistre une révision en 1974.",
+    "L’autre aurait été fabriqué à Bruxelles, en Belgique, et fut construit pour une voie plus large que celle du Longitudinal. Ainsi, sur ce site se rassemblent des pièces venues de différents chemins de fer du nord.",
+    "Des wagons comme ceux-ci formaient de longs trains qui traversaient le désert. Ils nous rappellent aujourd’hui que le chemin de fer ne transportait pas seulement des personnes, mais aussi le travail de toute une région."
   ],
   "otros-elementos-ferroviarios": [
-    "L'ensemble ferroviaire de Baquedano n'était pas seulement un lieu de trains : c'était aussi un espace de travail et de vie collective.",
-    "Ici se trouve la centrale électrique, qui alimentait le site, ainsi que des ateliers, des entrepôts et l'ancienne gare du chemin de fer longitudinal. Tout près fut construit le premier campement des travailleurs, avec des maisons en adobe.",
-    "Dans ces logements, les familles de cheminots partageaient le quotidien : les services qui commençaient à l'aube, le sifflet des trains, les enfants qui apprenaient à reconnaître chaque machine à son bruit. Le travail et la maison n'étaient séparés que de quelques mètres de rail.",
-    "Certaines constructions sont anciennes, d'autres ont été ajoutées plus tard. Observez les différences de matériaux et de styles : on y lit l'histoire d'un village qui a changé en même temps que le chemin de fer."
+    "L’ensemble ferroviaire de Baquedano n’était pas seulement un lieu de trains : c’était aussi un espace de travail et de vie collective.",
+    "Ici se trouve la centrale électrique, qui alimentait le site en énergie, à côté d’ateliers, d’entrepôts et de l’ancienne gare du chemin de fer longitudinal. Tout près s’éleva le premier campement ouvrier, aux maisons d’adobe semblables à celles des usines de salpêtre.",
+    "Imaginez la vie dans ces maisons : des postes qui commençaient avant l’aube, le sifflet des trains rythmant les heures, des enfants qui grandissaient en écoutant les machines à quelques mètres de chez eux. Pour les familles de cheminots, le travail et le foyer n’étaient séparés que de quelques mètres de rail.",
+    "En 1926 fut fondé ici le hameau que les habitants appelèrent « El Pueblo », et au fil des ans arrivèrent des familles venues des usines de salpêtre qui fermaient. Observez bien les différences de matériaux et de styles : elles racontent l’histoire d’un village qui a évolué avec le chemin de fer."
   ],
   "locomotora-3511": [
-    "Je vous présente la locomotive numéro trois mille cinq cent onze, la vedette du logo d'Historias de la Pampa.",
-    "C'est une locomotive à vapeur de type W, construite par l'entreprise américaine Baldwin. Ses roues suivent la disposition deux, huit, deux, appelée Mikado : deux petites roues à l'avant, huit grandes roues motrices et deux petites roues à l'arrière. Cette configuration lui donnait la force de tirer des trains lourds sur une voie métrique, c'est-à-dire avec des rails espacés d'un mètre.",
-    "La trois mille cinq cent onze a eu une vie ferroviaire intense. Elle a servi sur le chemin de fer Transandin, qui reliait le Chili à l'Argentine à travers la cordillère des Andes. Et, au début des années cinquante, lors de la visite officielle du président argentin Juan Domingo Perón au Chili, elle a tiré un train de sa délégation.",
-    "Des années plus tard, elle arriva dans le nord. En 1990, elle parcourait encore le désert d'Atacama avec des excursions touristiques au départ de Baquedano. En 1996, elle fut déclarée hors service, mais en février 2002 elle roula encore une fois, lors d'un événement consacré au patrimoine ferroviaire de Baquedano.",
-    "Aujourd'hui, elle repose dans le remisage de l'ensemble ferroviaire, protégée comme Monument historique. En la regardant, pensez à tous les paysages qu'elle a traversés : la haute cordillère, les vallées et la pampa. C'est une voyageuse infatigable qui mérite de continuer à raconter son histoire."
+    "Je vous présente la locomotive numéro trois mille cinq cent onze, la vedette du logo d’Historias de la Pampa.",
+    "C’est une locomotive à vapeur de type W, construite par l’entreprise américaine Baldwin. Ses roues suivent la disposition deux, huit, deux, appelée Mikado : deux petites roues à l’avant, huit grandes roues motrices et deux petites roues à l’arrière.",
+    "Sa vie ferroviaire a été intense. Au début des années cinquante, elle servait sur le chemin de fer Transandin, qui franchissait la cordillère des Andes, et elle a tiré le train qui a amené au Chili, en visite officielle, le président argentin Juan Domingo Perón. Plus tard, elle est arrivée dans le nord.",
+    "En 1985, lors de la restauration de la rotonde, elle a été choisie pour son bon état afin de reprendre du service. Personne ne savait alors qu’elle avait transporté un président. En 1990, elle parcourait encore le désert avec des excursions touristiques, et en février 2002 elle a circulé une dernière fois, lors d’une fête du patrimoine ferroviaire de Baquedano.",
+    "Aujourd’hui, elle se repose dans la remise du site, protégée comme Monument historique. En la regardant, pensez à tous les paysages qu’elle a traversés : la haute cordillère, les vallées et la pampa. C’est une voyageuse infatigable qui mérite de continuer à raconter son histoire."
   ],
   "locomotora-3501": [
-    "Voici la locomotive numéro trois mille cinq cent un, une machine à vapeur Baldwin de type W.",
-    "Elle appartient à une famille de locomotives qui a travaillé sur le Réseau Nord des Chemins de fer de l'État. Grâce à leur disposition d'essieux de type Mikado, ces machines pouvaient tirer des trains de voyageurs et de marchandises sur les longues rampes du nord du Chili.",
-    "Pendant une grande partie du vingtième siècle, des locomotives comme celle-ci ont été la colonne vertébrale des transports dans le désert : elles transportaient minerais, vivres, courrier et voyageurs entre des villages séparés par des centaines de kilomètres.",
-    "En 1983, elle a été protégée comme Monument historique avec le reste de l'ensemble de Baquedano. Observez-la tranquillement, sans monter dessus."
+    "Voici la locomotive numéro trois mille cinq cent un, celle qui ouvre la numérotation des type W.",
+    "Les type W ont été l’une des familles de locomotives les plus réussies du Réseau Nord. Dans les années quarante, elles assuraient presque tout le trafic entre La Calera et Pueblo Hundido, l’actuelle Diego de Almagro. Quand les diesels sont arrivées, elles sont parties vers le nord, jusqu’à Pintados et Iquique.",
+    "Imaginez leur travail quotidien : trains de voyageurs, minerai, vivres et courrier entre des villages séparés par des centaines de kilomètres de désert. Pour beaucoup de familles du nord, le passage de ces machines rythmait la semaine.",
+    "En 1983, elle a été protégée comme Monument historique, et en 1985 elle a été restaurée comme pièce d’exposition. Observez-la tranquillement, sans monter dessus."
   ],
   "locomotora-3518": [
-    "Devant vous se trouve la locomotive numéro trois mille cinq cent dix-huit, une autre des machines Baldwin de type W conservées à Baquedano.",
-    "Comme ses sœurs, elle a servi sur le Réseau Nord des Chemins de fer de l'État, tirant des trains sur la voie métrique qui reliait les villages, les ports et les centres miniers du nord.",
-    "Ces locomotives fonctionnaient au pétrole et pouvaient parcourir de grandes distances dans le désert. Chacune a sa propre histoire de voyages, de réparations et de mécaniciens qui la considéraient comme une compagne de travail.",
-    "Elle est aujourd'hui protégée comme Monument historique. Sa présence nous rappelle que le patrimoine ferroviaire est aussi la mémoire de milliers de travailleurs."
+    "Devant vous se trouve la locomotive numéro trois mille cinq cent dix-huit, une Baldwin de type W à l’histoire internationale.",
+    "Elle a circulé de nombreuses années sur le Réseau Nord, mais fin 1954 un décret l’a affectée au chemin de fer d’Arica à La Paz, la ligne qui relie le port d’Arica à la capitale bolivienne. L’année suivante, elle a été louée à la section bolivienne de ce chemin de fer. Cette machine est donc, elle aussi, montée sur l’Altiplano.",
+    "Remarquez son tender : il est de type Vanderbilt, avec un réservoir cylindrique semblable à un grand tambour couché. Il a été modifié pour transporter du fioul, le combustible que ces locomotives ont utilisé dans leurs dernières années.",
+    "Aujourd’hui, elle est protégée comme Monument historique. Sa présence nous rappelle que les rails du nord ont aussi uni le Chili à la Bolivie."
   ],
   "locomotora-3525": [
-    "Voici la locomotive numéro trois mille cinq cent vingt-cinq, une Baldwin de type W, également appelée Mikado en raison de sa disposition d'essieux deux, huit, deux.",
-    "Pendant de nombreuses années, elle a travaillé sur le Réseau Nord, sur le tronçon entre La Calera et Pueblo Hundido, l'actuelle Diego de Almagro. Vers 1957, les locomotives de ce type ont étendu leur parcours de Pueblo Hundido jusqu'à Pintados, et même jusqu'à Iquique, traversant une grande partie du nord du Chili.",
-    "Elle a été retirée du service en 1978, alors que l'ère de la vapeur touchait à sa fin. Cinq ans plus tard, en 1983, elle a été classée Monument historique avec le reste de l'ensemble de Baquedano.",
-    "Elle repose aujourd'hui dans l'ancienne rotonde. Regardez bien : ses grandes roues motrices racontent l'histoire de milliers de kilomètres parcourus dans le désert."
+    "Voici la locomotive numéro trois mille cinq cent vingt-cinq, une Baldwin de type W.",
+    "Pendant de nombreuses années, elle a circulé entre La Calera et Pueblo Hundido, l’actuelle Diego de Almagro. Vers 1957, elle est montée plus au nord, jusqu’à Pintados et Iquique, traversant une grande partie du désert d’Atacama.",
+    "Approchez votre regard de sa cabine. Quelqu’un y a écrit : « Réparée le 27 mai 71, Iquique ». C’est la trace des mécaniciens qui l’ont maintenue en vie. Imaginez l’atelier d’Iquique, l’odeur d’huile et la fierté de rendre une machine prête à reprendre la voie.",
+    "Elle a été radiée en 1978, quand s’achevait l’ère de la vapeur, et en 1983 elle a été classée Monument historique. Aujourd’hui, elle se repose parmi les wagons à salpêtre, comme si elle attendait encore le signal du départ."
   ],
   "locomotora-3573": [
-    "Voici la locomotive numéro trois mille cinq cent soixante-treize, une machine à vapeur construite par l'entreprise allemande Borsig.",
-    "Fait curieux, elle a été construite selon les mêmes plans que les locomotives Baldwin de type W, d'origine américaine. Ainsi, à Baquedano, des machines de deux pays différents appartiennent à une même famille.",
-    "Elle était à l'origine destinée au chemin de fer d'Arica à La Paz, la ligne internationale qui reliait le port d'Arica à la capitale bolivienne, et elle est arrivée plus tard sur le réseau ferroviaire du nord.",
-    "Comme les autres locomotives de l'ensemble, elle fonctionnait au pétrole. Elle fait aujourd'hui partie du patrimoine protégé de Baquedano et témoigne des liens ferroviaires entre le Chili, la Bolivie et le monde."
+    "Voici la locomotive numéro trois mille cinq cent soixante-treize, une machine à vapeur construite par l’entreprise allemande Borsig.",
+    "Ce qui est curieux, c’est qu’elle a été construite d’après les plans des Baldwin de type W, d’origine américaine. Ainsi, à Baquedano, des machines de deux pays différents appartenant à une même famille se côtoient.",
+    "Elle était destinée à l’origine au chemin de fer d’Arica à La Paz, la ligne internationale qui reliait le port d’Arica à la capitale bolivienne, puis elle est arrivée sur le Réseau Nord, où elle a été convertie au fioul.",
+    "Aujourd’hui, elle fait partie du patrimoine protégé de Baquedano et témoigne des liens ferroviaires entre le Chili, la Bolivie et le monde."
   ],
   "locomotora-3223": [
-    "Voici la locomotive numéro trois mille deux cent vingt-trois, différente des autres machines de l'ensemble.",
-    "Ce n'est pas une type W mais une type Q, avec une disposition d'essieux deux, six, zéro : deux petites roues à l'avant et six roues motrices, sans roues porteuses à l'arrière. Elle a été construite par la firme allemande Henschel.",
-    "On la considère comme la seule survivante à Baquedano de la flotte de la compagnie britannique qui a construit une partie de la ligne longitudinale du nord.",
-    "Observez-la et comparez-la aux grandes Mikado qui l'entourent : leurs différences racontent l'évolution de la technique ferroviaire."
+    "Voici la locomotive numéro trois mille deux cent vingt-trois, différente de toutes les autres de l’ensemble.",
+    "Ce n’est pas une type W, mais une type Q, avec une disposition d’essieux deux, six, zéro : deux petites roues à l’avant et six roues motrices, sans roues porteuses à l’arrière. Elle a été construite par la firme allemande Henschel.",
+    "C’est la seule qui ait appartenu à la compagnie britannique qui construisit le Longitudinal entre Pueblo Hundido et Pintados. Ses pièces portent des marques de fabrique de 1912 et 1914, les années mêmes où l’on posait les rails qui reliaient Baquedano au reste du nord.",
+    "Observez-la et comparez-la aux grandes Mikado qui l’entourent : leurs différences racontent l’évolution de la technique ferroviaire."
   ],
   "locomotora-3530": [
-    "Cette fiche est consacrée à une locomotive que vous ne pouvez plus voir ici : la numéro trois mille cinq cent trente.",
-    "Elle faisait partie de l'ensemble ferroviaire de Baquedano et figurait dans la protection patrimoniale de 1983. Elle a pourtant été démontée avant de pouvoir être conservée entière.",
-    "Son histoire nous rappelle que le patrimoine industriel est fragile. Pendant des années, de nombreuses locomotives du Chili ont été découpées et vendues comme ferraille, et une partie de notre mémoire a disparu avec elles.",
-    "C'est pourquoi chaque machine encore présente à Baquedano est précieuse. Les préserver est l'affaire de tous."
+    "Cette fiche est consacrée à une locomotive que vous ne pouvez plus voir entière : la numéro trois mille cinq cent trente.",
+    "Elle faisait partie de l’ensemble ferroviaire de Baquedano et avait été incluse dans la protection patrimoniale de 1983. Mais elle a été démantelée pour la ferraille, au motif que son démontage avait déjà commencé quand l’ordre de l’arrêter est arrivé.",
+    "Son histoire connaît un rebondissement inattendu : en 1985, ses pièces ont servi à réparer la locomotive trois mille cinq cent onze, qui a ainsi pu reprendre du service. D’une certaine façon, la trois mille cinq cent trente a continué de voyager à travers le désert.",
+    "Son absence nous rappelle que le patrimoine industriel est fragile. C’est pourquoi chaque machine encore présente à Baquedano est précieuse, et en prendre soin est l’affaire de tous."
   ],
   "chacabuco": [
-    "Bienvenue à Chacabuco, une ville du salpêtre au milieu du désert, et aussi un lieu de mémoire.",
-    "Chacabuco a été construite entre 1922 et 1924, à côté des terrains de l'ancienne salpêtrière Lastenia. Elle appartenait à des compagnies britanniques du salpêtre et fut la dernière et la plus grande des salpêtrières à utiliser le procédé Shanks, une méthode qui dissolvait le minerai, appelé caliche, dans de l'eau chaude pour récupérer le salpêtre par cristallisation. Elle a produit jusqu'à environ cent cinquante mille tonnes de salpêtre par an.",
-    "Mais une salpêtrière était bien plus qu'une usine. Des travailleurs y vivaient avec leurs familles, dans des maisons alignées le long de rues droites. Il y avait la pulpería, le magasin de la compagnie, où l'on achetait nourriture et vêtements ; des espaces collectifs et sportifs ; et un théâtre qui se dresse encore comme symbole du lieu. À son apogée, Chacabuco était une ville pleine de vie.",
-    "Cette vie fut brève. La crise économique des années trente et le salpêtre synthétique firent chuter la demande, et la salpêtrière s'arrêta vers la fin de cette décennie. Puis commença le démantèlement de ses installations. En 1971, elle fut classée Monument historique.",
-    "En novembre 1973, après le coup d'État, Chacabuco fut transformée en camp de prisonniers politiques. Des centaines de personnes arrêtées dans différentes régions du pays y furent conduites : ouvriers, professionnels, artistes et écrivains. Ce fut l'un des plus grands centres de détention du Chili ; il fonctionna jusqu'en 1975. Ceux qui y furent détenus se souviennent de la séparation d'avec leurs familles, mais aussi de la solidarité, de l'art et de l'enseignement qu'ils organisèrent pour résister.",
-    "Aujourd'hui, Chacabuco est Monument historique et lieu de mémoire. La parcourir est l'occasion de découvrir l'épopée du salpêtre et de réfléchir aux droits humains. Marchez avec respect, suivez les consignes du site et écoutez ce que ces murs ont à dire."
+    "Bienvenue à Chacabuco, une ville du salpêtre en plein désert et, aussi, un lieu de mémoire.",
+    "Chacabuco a été construite entre 1922 et 1924, sur les terrains de l’ancienne usine Lastenia, et a coûté plus d’un million de livres sterling. Ce fut la dernière et la plus grande des usines à utiliser le procédé Shanks, une méthode qui consistait à dissoudre le caliche dans l’eau chaude et à obtenir le salpêtre par cristallisation.",
+    "Mais une usine de salpêtre était bien plus qu’une fabrique. Imaginez ses rues dans les années vingt : des milliers de personnes, des enfants sur le chemin de l’école, des files au magasin de la compagnie, la place au crépuscule et le théâtre illuminé un soir de spectacle. Ce théâtre se dresse encore comme le symbole du lieu.",
+    "Quand la crise de 1930 a éteint presque toutes les usines de la région, Chacabuco a continué de fonctionner quelques années de plus. Elle s’est arrêtée en 1938, puis une grande partie de ses machines a été démontée. En 1971, elle a été classée Monument historique.",
+    "En novembre 1973, après le coup d’État, Chacabuco a été transformée en camp de prisonniers politiques. Jusqu’en avril 1975, environ mille trois cents personnes, venues de différentes régions du pays, sont passées par ici. Loin de leurs familles, elles ont organisé des cours, des ateliers, du théâtre et de la musique pour résister et se soutenir.",
+    "Aujourd’hui, Chacabuco est un Monument historique et un Lieu de mémoire. La parcourir, c’est découvrir l’histoire du salpêtre et réfléchir aux droits humains. Marchez avec respect, suivez les indications du site et écoutez ce que ces murs ont à dire."
   ],
   "lastenia-salinas": [
-    "Vous êtes près de l'ancienne salpêtrière Lastenia Salinas, appelée à ses débuts La Salinas.",
-    "Ce fut l'une des salpêtrières importantes du canton Central, et le théâtre d'une prouesse technique : en 1872, on y construisit une installation de distillation solaire pour produire de l'eau potable, considérée comme l'une des premières de son genre dont on ait trace. Sous le soleil du désert, l'eau saumâtre s'évaporait puis se condensait pour devenir potable.",
-    "La compagnie salpêtrière Lastenia en vint à contrôler plusieurs salpêtrières de la région. Des années plus tard, Chacabuco, la grande salpêtrière du procédé Shanks, fut construite sur ses terrains. Il est donc important de distinguer trois choses : l'ancienne salpêtrière Lastenia, la compagnie qui portait son nom et la construction ultérieure de Chacabuco.",
-    "En 2018, Lastenia Salinas a été classée Monument historique. Ses vestiges sont fragiles : observez-les sans y toucher."
+    "Vous êtes aux abords de l’ancienne usine Lastenia Salinas, connue à ses débuts sous le nom de La Salinas.",
+    "En 1872, il s’est passé ici quelque chose d’extraordinaire. L’ingénieur suédois Charles Wilson y a installé une unité pour obtenir de l’eau potable grâce à l’énergie du soleil. Imaginez de longues rangées de verrières en plein désert : dessous, l’eau saumâtre chauffait, s’évaporait puis se condensait, devenue une eau que l’on pouvait boire.",
+    "L’usine a eu une longue vie et, au fil des ans, a donné son nom à la Compagnie salpêtrière Lastenia, qui a géré plusieurs usines de la région, comme Aconcagua, Filomena et Araucana. Vers 1921, pourtant, son propre campement était presque vide.",
+    "Entre 1922 et 1924, sur ses terrains, a été construite Chacabuco, la grande usine du procédé Shanks. Il faut donc distinguer trois histoires : l’ancienne usine, la compagnie qui portait son nom et la ville du salpêtre née ensuite.",
+    "Depuis 2018, Lastenia Salinas est un Monument historique. Ses vestiges sont fragiles : observez-les tranquillement, sans y toucher."
   ],
   "francisco-puelma": [
-    "Voici l'ancienne salpêtrière Francisco Puelma, autrefois appelée Carmen Alto.",
-    "Son nom rappelle Francisco Puelma, l'un des entrepreneurs qui lancèrent la recherche du salpêtre dans le désert d'Antofagasta, avec José Santos Ossa et d'autres pionniers.",
-    "La salpêtrière commença à produire en 1907 avec le procédé Shanks. Elle se trouvait tout près de la gare de Carmen Alto, sur le chemin de fer d'Antofagasta à la Bolivie, qui acheminait le salpêtre jusqu'au port. Autour d'elle vivaient des familles ouvrières, dans des rangées de maisons, avec leur propre cimetière.",
-    "Ses ruines sont aujourd'hui protégées comme Monument historique, bien qu'elles soient très dégradées. On distingue encore les murs des logements ouvriers. Observez-les à distance et n'emportez rien : tout ici fait partie de sa mémoire."
+    "Voici l’ancienne usine Francisco Puelma, autrefois appelée Carmen Alto.",
+    "Son nom rappelle Francisco Puelma, l’un des entrepreneurs qui, avec José Santos Ossa, lancèrent la recherche du salpêtre dans le désert d’Antofagasta. En 1907, la Compagnie des salpêtres d’Antofagasta donna son nom à cette usine, qui fonctionnait selon le procédé Shanks près de la gare de Carmen Alto.",
+    "Puelma était bien plus qu’une usine de salpêtre. Elle abritait les ateliers centraux de la compagnie, avec fonderie et tours, et un hôpital qui soignait les travailleurs de toutes ses usines. Imaginez les allées et venues de 1923 : des centaines d’ouvriers reconstruisant l’usine, le vacarme des ateliers et les malades arrivant d’autres usines à la recherche d’un médecin.",
+    "Avec la crise mondiale du salpêtre, Puelma a fermé en 1932 : ce fut la première des usines Shanks du canton à s’éteindre. Aujourd’hui, ses ruines sont protégées comme Monument historique. Observez-les à distance et n’emportez aucun objet : tout fait partie de sa mémoire."
   ],
   "jose-santos-ossa": [
-    "Cette salpêtrière porte le nom de José Santos Ossa, l'explorateur qui obtint en 1866 du gouvernement bolivien une concession pour exploiter le salpêtre du Salar del Carmen, près d'Antofagasta.",
-    "La salpêtrière José Santos Ossa fonctionna à peu près de 1910 à 1926. Son campement avait des rues en damier, avec des rangées de maisons séparées de la zone industrielle. Ce fut l'une des rares salpêtrières de la région à poursuivre son activité pendant la dure crise du salpêtre de 1921.",
-    "Il reste aujourd'hui son tracé et ses ruines dans la pampa, témoins des centaines de familles qui y vécurent et y travaillèrent."
+    "Cette usine porte le nom de José Santos Ossa, l’explorateur qui obtint en 1866 du gouvernement bolivien une concession pour exploiter le salpêtre du Salar del Carmen, près d’Antofagasta. Avec cette découverte commença l’histoire salpêtrière de la région.",
+    "L’usine a fonctionné entre 1910 et 1926. Son campement s’organisait en damier de rues droites, les maisons des ouvriers étant séparées de l’usine. Vers 1921, plus de mille six cents personnes y vivaient.",
+    "Cette année-là, une crise sévère arrêta presque toutes les usines du canton, mais José Santos Ossa continua de tourner. Imaginez ce que cela signifiait pour les familles : tandis qu’ailleurs les cheminées s’éteignaient et que les gens partaient vers la gare avec leurs baluchons, ici le sifflet de l’usine continuait de rythmer les heures.",
+    "Au début des années quatre-vingt, une équipe d’archéologues a fouillé ce lieu pour étudier la vie dans les usines. Il reste aujourd’hui ses tracés et ses ruines dans la pampa, témoins des centaines de familles qui y ont vécu et travaillé."
   ],
   "anibal-pinto": [
-    "La salpêtrière Aníbal Pinto appartenait à la Compagnie des salpêtres d'Antofagasta, la principale entreprise salpêtrière à capitaux chiliens de la région.",
-    "C'était un établissement important : les registres du début des années vingt y comptent plus de deux mille personnes, hommes et femmes, l'un des chiffres les plus élevés du canton Central. En 1918, elle produisit près de cinquante-neuf mille tonnes de salpêtre.",
-    "Derrière ces chiffres, il y avait des familles, des écoles, des magasins et de longues journées de travail sous le soleil. Ses vestiges font aujourd'hui partie du paysage de la pampa."
+    "L’usine Aníbal Pinto appartenait à la Compagnie des salpêtres d’Antofagasta, principale entreprise salpêtrière à capitaux chiliens de la région.",
+    "Elle est entrée en activité fin 1912, près de la halte Maipú du chemin de fer, et est vite devenue l’une des usines les plus peuplées du canton Central : à cette époque, deux à trois mille personnes y vivaient. En 1918, elle a produit près de soixante mille tonnes de salpêtre.",
+    "Au centre du campement se trouvait la pulpería, le magasin de la compagnie. Imaginez un matin de paie : des femmes avec leurs paniers, des enfants collés au comptoir devant les bonbons, et les ouvriers achetant le nécessaire pour la semaine avec les jetons qu’ils recevaient en guise de salaire.",
+    "En 1925, l’usine est passée à la compagnie Lautaro, et quelques années plus tard la grande crise du salpêtre a éteint ses cheminées. Aujourd’hui, ses vestiges font partie du paysage de la pampa."
   ],
   "arturo-prat": [
-    "La salpêtrière Arturo Prat appartenait elle aussi à la Compagnie des salpêtres d'Antofagasta.",
-    "En 1918, elle produisit plus de cinquante-six mille tonnes de salpêtre et, au début des années vingt, elle comptait près de mille neuf cents personnes, hommes et femmes. Comme d'autres salpêtrières du canton Central, elle dépendait du chemin de fer pour recevoir ses fournitures et expédier sa production vers le port.",
-    "Son nom rappelle le héros naval chilien. Elle fait aujourd'hui partie de la mémoire de la pampa salpêtrière d'Antofagasta."
+    "L’usine Arturo Prat faisait partie de la Compagnie des salpêtres d’Antofagasta et était voisine de l’usine Aníbal Pinto, près de la halte Maipú du chemin de fer.",
+    "Elle a commencé à fonctionner en 1912 avec plus de mille ouvriers, et en 1918 elle a produit plus de cinquante-six mille tonnes de salpêtre.",
+    "Son campement comptait cent soixante-quatre maisons d’adobe et trois cent quarante-cinq de tôle. Imaginez vivre dans l’une d’elles : le jour, le soleil chauffait le métal jusqu’à le rendre brûlant ; la nuit, le froid du désert s’infiltrait par les joints. Les familles les arrangeaient avec ce qu’elles avaient, suspendant des tissus et cultivant une plante dans une boîte de conserve.",
+    "En 1925, l’usine est passée à de nouveaux propriétaires et, quelques années plus tard, la crise du salpêtre a éteint ses feux. Son nom rappelle le héros naval Arturo Prat, et ses ruines, les milliers de pampinos qui ont vécu ici."
   ],
   "lina": [
-    "La salpêtrière Lina a une histoire liée à l'immigration croate dans le nord du Chili.",
-    "Elle fut construite en 1918 par Jorge Sabioncello, un entrepreneur né sur l'île de Brač, en Croatie, qui en fut le propriétaire. Des photographies de la même année montrent son personnel et des ouvriers installant des conduites.",
-    "Au début des années vingt, environ mille deux cents personnes y vivaient. Vers 1930, avec la grande crise du salpêtre, elle fut abandonnée. Elle se trouve aujourd'hui près d'une zone minière en activité et son accès est difficile, mais elle conserve encore des murs de maisons ouvrières, en meilleur état que dans d'autres salpêtrières de la région."
+    "L’usine Lina a une histoire liée à l’immigration croate dans le nord du Chili.",
+    "Elle a été construite en 1918 par Jorge Sabioncello, un entrepreneur né sur l’île de Brač, en Croatie. Cette même année, un photographe a fait le portrait de son personnel et des ouvriers qui posaient les canalisations de l’usine. Au début des années vingt, environ mille deux cents personnes y vivaient.",
+    "Son campement s’organisait en pavillons alignés autour d’une place. Il y avait un odeón, un kiosque pour la fanfare. Imaginez un dimanche après-midi : la musique de la retreta, les familles se promenant en habits du dimanche, les enfants courant entre les bancs.",
+    "Vers 1930, avec la grande crise du salpêtre, Lina a été abandonnée. Elle se trouve aujourd’hui à côté d’une zone minière active et son accès est difficile, mais ses murs dessinent encore le village qu’elle fut."
   ],
   "aconcagua": [
-    "La salpêtrière Aconcagua se situait dans le secteur nord du district salpêtrier d'Antofagasta, non loin de Sierra Gorda.",
-    "Elle appartenait à la Compagnie salpêtrière Lastenia, dont les propriétaires étaient liés à la société de Pascual Baburizza. Au début des années vingt, environ mille quatre cents personnes y vivaient, et ce fut l'une des rares salpêtrières à poursuivre son activité pendant la crise de 1921.",
-    "Elle fait aujourd'hui partie du réseau de vestiges salpêtriers de la commune."
+    "L’usine Aconcagua se trouvait au nord-est de la halte La Noria, non loin de la gare de Sierra Gorda.",
+    "Elle a été construite au début du vingtième siècle, en même temps que ses sœurs Ausonia et Filomena, et à partir de 1913 elle a appartenu à la société de l’entrepreneur croate Pascual Baburizza puis à la Compagnie salpêtrière Lastenia.",
+    "En août 1923, un journaliste l’a visitée et a été impressionné. Les rues étaient balayées et lavées matin et soir, et chaque mois les maisons les mieux tenues recevaient une machine à coudre ou un lit en fer. Imaginez la fierté d’une famille de la pampa recevant ce prix devant ses voisins.",
+    "Aconcagua avait une école, une fanfare, une bibliothèque ouvrière et un théâtre d’environ quatre cents places. Vers 1921, quelque mille quatre cents personnes y vivaient, et l’usine a continué de fonctionner pendant la crise de cette année-là. Elle fait aujourd’hui partie du réseau de vestiges salpêtriers de la commune."
   ],
   "filomena": [
-    "Santa Filomena, aussi appelée simplement Filomena, était une salpêtrière de la Compagnie salpêtrière Lastenia, liée aux intérêts de Pascual Baburizza.",
-    "Au début des années vingt, environ mille cinq cents personnes y vivaient, et la salpêtrière continua de fonctionner pendant la crise de 1921. Sa vie quotidienne a été étudiée avec celle de la salpêtrière Ausonia, car toutes deux partageaient la même administration.",
-    "Derrière son nom, il y a des familles, des écoles et des fêtes qui ont fait vivre la pampa."
+    "Filomena, aussi appelée Santa Filomena, fut l’une des trois usines que l’ingénieur italien Eduardo Cavallero construisit au début du vingtième siècle, avec Ausonia et Aconcagua.",
+    "Son usine comptait vingt-quatre cachuchos, les grandes cuves où l’on faisait bouillir le caliche. En mars 1923, ses cheminées se sont éteintes pour une grosse réparation, et fin mai elles fumaient de nouveau. Pour les familles, revoir la fumée était le signe que le travail continuait.",
+    "À côté du théâtre, il y avait une bibliothèque d’environ six cents livres et une salle de lecture avec des journaux d’Antofagasta et de tout le pays. Imaginez un ouvrier qui, après son poste, s’asseyait pour lire les nouvelles ou un livre emprunté, en plein désert.",
+    "Vers 1921, environ mille cinq cents personnes vivaient ici. Derrière son nom, il y a des familles, des écoles et des fêtes qui ont donné vie à la pampa."
   ],
   "ausonia": [
-    "La salpêtrière Ausonia appartenait à la Compagnie salpêtrière Lastenia, puis elle fit partie du mouvement de concentration de l'industrie du salpêtre.",
-    "Au début des années vingt, plus de mille cinq cents personnes y vivaient, et ce fut l'une des salpêtrières qui résistèrent à la crise de 1921. Sa vie quotidienne, comme celle de Filomena, permet de comprendre comment vivaient les familles dans ces campements.",
-    "Ses vestiges font aujourd'hui partie du paysage de l'ancien canton Central."
+    "Ausonia se trouvait à plus de mille quatre cents mètres d’altitude et à plus de cent trente kilomètres d’Antofagasta.",
+    "Ce fut l’œuvre de l’ingénieur italien Eduardo Cavallero, né à Gênes. En 1905, trois cent quatre-vingts ouvriers la construisaient, et son nom, qui évoque une ancienne région d’Italie, aurait été choisi par lui. Cavallero y perfectionna le procédé Shanks avec un dissolveur continu que d’autres usines copièrent.",
+    "Un chroniqueur de l’époque fut surpris : le magasin était entièrement en pierre, avec des murs de près d’un mètre d’épaisseur, et la maison de l’administrateur ressemblait à un manoir. Ausonia avait une école, une infirmerie, une boulangerie, un théâtre, une fanfare et une équipe de football. Imaginez un match du dimanche, sur le terrain de terre, les voisins qui encouragent et le désert pour tribune.",
+    "Vers 1921, plus de mille cinq cents personnes vivaient ici, et l’usine continua de fonctionner pendant la crise de cette année-là. Sa production se maintint jusqu’à peu avant 1930. Il n’en reste aujourd’hui que les fondations, mais on y devine encore la ville qu’elle fut."
   ],
   "araucana": [
-    "La salpêtrière Araucana appartenait à la Compagnie salpêtrière Lastenia. En 1918, elle produisit plus de cinquante-huit mille tonnes de salpêtre et, au début des années vingt, plus de mille personnes y vivaient. Ce fut l'une des rares à poursuivre son activité pendant la crise de 1921.",
-    "Son nom apparaît souvent à côté de celui de Concepción, une autre salpêtrière de courte durée située près de l'ancienne gare de Chela. Les registres suggèrent qu'il pourrait s'agir de deux établissements distincts."
+    "L’usine Araucana se trouvait près de la gare d’Unión et appartenait à la Compagnie salpêtrière Lastenia.",
+    "En 1918, elle a produit plus de cinquante-huit mille tonnes de salpêtre, et au début des années vingt elle réunissait plus de mille personnes. Ce fut l’une des rares à continuer de fonctionner pendant la crise de 1921.",
+    "Araucana fut aussi un petit laboratoire. Ici et à Lastenia, deux techniciens ont expérimenté de nouveaux procédés pour tirer plus de salpêtre de caliches de plus en plus pauvres. Imaginez les essais à l’usine : échantillons, calculs et l’espoir qu’une amélioration sauve l’usine de la crise.",
+    "Aujourd’hui, ses vestiges rappellent les efforts d’une industrie qui a cherché, jusqu’au bout, un moyen de survivre."
   ],
   "anita": [
-    "La salpêtrière Anita faisait partie de l'ancien canton Central. Au début des années vingt, on y recensait environ mille cinq cents personnes, hommes et femmes.",
-    "Comme dans toutes les salpêtrières, la vie tournait autour du travail du caliche, du magasin et de la communauté. Pour les familles de la pampa, ces établissements étaient à la fois foyer, école et lieu de rencontre."
+    "L’usine Anita faisait partie du groupe d’usines rassemblées autour de la gare d’Unión.",
+    "Vers 1919, elle appartenait à la Compagnie salpêtrière El Loa, qui gérait sept usines dans cette zone. Toutes envoyaient leur salpêtre à Mejillones, un port relié à la ligne d’Antofagasta à la Bolivie. De là, les navires l’emportaient vers l’Europe et les États-Unis, où il servait d’engrais.",
+    "Au début des années vingt, environ mille cinq cents personnes vivaient ici. Imaginez l’arrivée du train en gare d’Unión : des sacs de farine, des lettres de parents lointains et, au retour, les sacs de salpêtre qui partaient vers la mer.",
+    "Pour les familles de la pampa, des usines comme Anita étaient à la fois foyer, école et lieu de rencontre."
   ],
   "blanco-encalada": [
-    "La salpêtrière Blanco Encalada appartenait au district salpêtrier d'Antofagasta et, en 1918, elle était la propriété de la société Carrasco y Zanelli. Cette année-là, elle n'enregistra aucune production.",
-    "Au début des années vingt, on y recensait plus de mille personnes, hommes et femmes. Il ne faut pas la confondre avec d'autres lieux du Chili portant le même nom."
+    "L’usine Blanco Encalada se trouvait dans le secteur de Salinas, le long du chemin de fer, et appartenait à la société Carrasco y Zanelli.",
+    "En 1918, elle n’a pas produit de salpêtre. C’était une époque instable pour l’industrie : quand la demande baissait, les usines arrêtaient leurs installations et attendaient des jours meilleurs.",
+    "Imaginez cette attente : les cheminées froides, les hommes cherchant du travail dans d’autres usines et les familles faisant durer les provisions. Malgré tout, vers 1921, plus de mille personnes vivaient ici, et en 1929 l’usine faisait partie de la compagnie Lautaro.",
+    "Son histoire nous rappelle que la vie dans la pampa dépendait d’un marché lointain, décidé de l’autre côté de la mer."
   ],
   "edwards": [
-    "La salpêtrière Edwards faisait partie de l'ancien canton Central. Au début des années vingt, on y recensait plusieurs centaines de travailleurs, hommes et femmes.",
-    "Son nom correspond à celui d'Agustín Edwards Ossandón, l'un des investisseurs chiliens des débuts de l'industrie du salpêtre d'Antofagasta. Son histoire garde encore des questions sans réponse."
+    "L’usine Agustín Edwards porte le nom de l’un des investisseurs chiliens qui lancèrent le salpêtre à Antofagasta.",
+    "La Compagnie des salpêtres d’Antofagasta l’a construite en 1908 et 1909. C’était une petite usine : dans ses meilleures années, six à sept cents personnes y vivaient.",
+    "Dans une usine comme celle-ci, tout le monde se connaissait. Imaginez l’instituteur qui connaissait chaque famille, l’épicier qui savait ce qu’achetait chaque foyer et les enfants qui jouaient dans la même rue jusqu’à la nuit.",
+    "Quand l’usine a cessé son activité, la grande Chacabuco a exploité le caliche de ses terrains. Ainsi, l’histoire des usines du canton s’est rejointe aussi sous la terre."
   ],
   "chela": [
-    "Le nom de Chela apparaît plusieurs fois sur la carte de la pampa : une ancienne gare, un puits d'eau appelé Pique Chela et une salpêtrière mentionnée dans des inventaires touristiques.",
-    "Près de l'ancienne gare de Chela existait aussi la salpêtrière Concepción. Chacun de ces lieux a sa propre histoire, c'est pourquoi nous les présentons séparément."
+    "Le nom Chela apparaît plusieurs fois sur la carte de la pampa. Ici se trouvait l’une des gares du chemin de fer d’Antofagasta à la Bolivie, entre Baquedano et Sierra Gorda.",
+    "Le long de cette ligne, entre les kilomètres cent vingt-deux et cent soixante-dix, s’alignaient plus de vingt-cinq usines de salpêtre. Chaque gare ou halte était une porte : par elle entraient l’eau, les vivres et les nouvelles, et sortait le salpêtre vers le port.",
+    "À côté de la gare de Chela exista l’usine Concepción, une salpêtrière éphémère. Il en reste un puits. Imaginez la valeur de ce puits dans un désert où chaque goutte devait venir de loin ou être cherchée sous terre.",
+    "Aujourd’hui, la gare et l’usine font partie du paysage de la route 25. Observez-les avec respect et à bonne distance."
   ],
   "sargento-aldea": [
-    "La salpêtrière Sargento Aldea faisait partie du canton Central, et son nom rappelle Juan de Dios Aldea, héros naval du combat d'Iquique.",
-    "Au début des années vingt, on y recensait environ cinq cents personnes, hommes et femmes. Comme beaucoup de salpêtrières, son histoire a été marquée par les changements de propriétaires et la réorganisation de l'industrie du salpêtre."
+    "L’usine Sargento Aldea appartenait à la Compagnie des salpêtres d’Antofagasta, et son nom rappelle le sergent Juan de Dios Aldea, compagnon d’Arturo Prat au combat naval d’Iquique.",
+    "Fin 1920, un grand incendie a détruit une bonne partie de l’usine. Imaginez cette nuit-là : le vent de la pampa attisant les flammes, les familles sauvant le peu qu’elles pouvaient de leurs maisons de tôle et les ouvriers luttant contre le feu avec des seaux d’eau.",
+    "L’usine a été reconstruite. En 1923, soixante-seize maisons neuves en adobe remplaçaient celles qui avaient brûlé, et un convoyeur à bande et un téléphérique de sept cents mètres acheminaient le caliche jusqu’à l’usine.",
+    "Son histoire est celle de nombreuses communautés de la pampa : frappées par le désert et par le feu, mais capables de se relever."
   ],
   "pampa-union": [
-    "Bienvenue à Pampa Unión, un village différent dans la pampa du salpêtre.",
-    "Les salpêtrières étaient des campements contrôlés par les compagnies : l'entreprise y possédait les maisons, le magasin et même les règles. Pampa Unión, au contraire, était un village libre, où des commerçants indépendants offraient leurs services aux travailleurs des salpêtrières voisines.",
-    "Son histoire commença en 1911, lorsque le médecin chilien Lautaro Ponce Arellano installa un hôpital, le sanatorium Pampa Blanca, pour soigner les ouvriers blessés ou malades qui devaient jusque-là parcourir plus de cent kilomètres jusqu'à Antofagasta. Autour du sanatorium et à côté de la gare, le village commença à grandir et prit le nom de cette gare.",
-    "Pampa Unión compta une imprimerie, un état civil, le téléphone, des épiceries, des bars et des lieux de divertissement. Sa population habituelle était d'environ deux mille personnes, mais aux périodes de plus forte activité, elle accueillait plusieurs milliers de visiteurs. Y vivaient des Chiliens, des Boliviens, des Péruviens, des Croates et des Chinois, entre autres. Les travailleurs logeaient dans des habitations collectives en adobe, au sol de terre battue et aux toits de tôle.",
-    "La vie y était aussi difficile : les maladies frappaient la population, surtout les enfants. Son cimetière, avec des centaines de tombes d'enfants, en garde le souvenir.",
-    "Avec la crise du salpêtre des années trente, le village se vida peu à peu et, en 1954, il fut démantelé sur ordre des autorités. Ses ruines sont aujourd'hui Monument historique. Parcourez ce lieu avec prudence, sans vous approcher des murs instables, et avec respect pour le cimetière : de nombreuses histoires de la pampa reposent ici."
+    "Bienvenue à Pampa Unión, un village à part dans la pampa du salpêtre.",
+    "Les usines de salpêtre étaient des campements contrôlés par les compagnies : l’entreprise y possédait les maisons, le magasin et même les règles. Pampa Unión, au contraire, était un village libre, où des commerçants indépendants offraient leurs services aux ouvriers des usines voisines.",
+    "Son histoire a commencé en 1911, quand le médecin Lautaro Ponce Arellano a construit un hôpital, le sanatorium Pampa Blanca, pour soigner les ouvriers blessés ou malades qui devaient auparavant parcourir plus de cent kilomètres jusqu’à Antofagasta. Autour du sanatorium et de la gare a grandi le village, qui a pris le nom de cette gare.",
+    "Pampa Unión a compté une imprimerie, un état civil, le téléphone, des magasins, des cantines et des maisons de divertissement. Imaginez un jour de paie : trains et charrettes arrivant des usines, la musique s’échappant des cantines, le brouhaha de Chiliens, Boliviens, Péruviens, Croates et Chinois dans ses deux rues principales.",
+    "La vie était aussi dure. En 1913, les épidémies ont frappé la population, surtout les enfants. Son cimetière, avec des centaines de tombes d’enfants, s’en souvient encore.",
+    "Avec la crise du salpêtre, le village s’est peu à peu vidé, et en 1954 il a été démantelé sur ordre des autorités. Aujourd’hui, ses ruines sont un Monument historique. Parcourez ce lieu avec prudence, sans vous approcher des murs instables, et avec respect pour le cimetière : bien des histoires de la pampa reposent ici."
   ],
   "cementerio-apestados": [
-    "Voici un lieu de silence et de mémoire : le cimetière dit des pestiférés.",
-    "Au début du vingtième siècle, la vie dans les villages du salpêtre était difficile. L'eau était rare, les logements précaires, et les maladies contagieuses pouvaient se propager rapidement. Lorsqu'une épidémie survenait, les défunts étaient souvent enterrés loin des villages, dans des cimetières séparés.",
-    "La mémoire locale associe ce cimetière à ces épidémies qui frappèrent la pampa. Les tombes rappellent des hommes, des femmes et des enfants dont la vie s'est achevée loin de leur terre d'origine.",
-    "Si vous visitez ce lieu, faites-le avec respect : ne touchez pas aux sépultures et n'emportez rien. Prendre soin de ces espaces est une façon d'honorer ceux qui ont bâti l'histoire de la pampa."
+    "Voici un lieu de silence et de mémoire : le cimetière dit des Pestiférés.",
+    "Au début du vingtième siècle, la vie dans les villages du salpêtre était difficile. L’eau manquait, les logements étaient surpeuplés et les maladies contagieuses se propageaient vite. En 1913, la peste bubonique et la fièvre jaune ont fait de nombreux morts à Pampa Unión, surtout parmi les enfants.",
+    "Quand une épidémie survenait, les défunts étaient inhumés loin des villages, dans des cimetières séparés. La mémoire locale relie ce lieu à ces tragédies. Ses tombes rappellent des hommes, des femmes et des enfants dont la vie s’est achevée loin de chez eux.",
+    "Si vous visitez ce lieu, faites-le avec respect : ne touchez pas aux sépultures et n’emportez aucun objet. Prendre soin de ces espaces, c’est honorer ceux qui ont bâti l’histoire de la pampa."
   ],
   "pique-chela": [
-    "Depuis la route, on aperçoit quelques arbres secs au milieu du désert. C'est là que se trouve le Pique Chela.",
-    "Un pique est un puits vertical creusé dans le sol. Dans les mines, ces puits permettent de descendre les travailleurs et de remonter le minerai des galeries souterraines. Mais le Pique Chela avait une autre fonction : de son puits, profond de plus de quarante mètres, on tirait de l'eau souterraine, une ressource rare et précieuse dans le désert, qui servait aussi à approvisionner les trains.",
-    "Avec le temps, le lieu devint une petite station de repos au milieu de la pampa. On y voit encore une piscine métallique et une maison appelée Casona Vergara.",
-    "Entre 1950 et 1980, lorsque le chemin de fer cessa d'utiliser son eau, le site fut peu à peu abandonné.",
-    "Aujourd'hui, le puits est à sec et très dangereux. Pour votre sécurité, observez le Pique Chela uniquement de l'extérieur, ne vous approchez jamais du bord du puits et respectez les clôtures."
+    "Depuis la route, on distingue quelques arbres secs au milieu du désert. C’est là que se trouve le Pique Chela.",
+    "Un pique est un puits vertical creusé dans le sol. De celui-ci, profond de plus de quarante mètres, on tirait de l’eau souterraine, une ressource rare et précieuse dans le désert, qui servait à alimenter les trains.",
+    "Dans les années vingt, le lieu est devenu une petite station balnéaire. Imaginez le luxe d’une piscine en pleine pampa : des familles venant se reposer de la chaleur, des enfants qui barbotent et des repas partagés dans la Casona Vergara, qui existe encore.",
+    "Entre 1950 et 1980, quand le chemin de fer a cessé d’utiliser son eau, l’enclos a peu à peu été abandonné.",
+    "Aujourd’hui, le puits est à sec et très dangereux. Pour votre sécurité, observez le Pique Chela uniquement de l’extérieur, ne vous approchez jamais du bord du puits et respectez les clôtures."
   ],
   "sierra-gorda": [
     "Bienvenue à Sierra Gorda, le village qui donne son nom à la commune.",
-    "Son nom est attribué au scientifique Ignacio Domeyko, qui aurait ainsi décrit une succession de montagnes basses et continues dans ce secteur du désert. Le village est né vers 1872, peu après la découverte de l'argent de Caracoles. C'était un hameau minier et une étape obligée pour les charrettes qui parcouraient chaque jour environ quarante-huit kilomètres, chargées de vivres, d'eau et de matériaux pour la mine.",
-    "En 1885 arriva le chemin de fer et, en 1889, fut construite la gare, un beau bâtiment de style anglais en pin d'Oregon qui existe toujours. Avec le train arrivèrent des comptoirs d'achat de métaux, des hôtels, des boutiques et des auberges. Tandis que Caracoles était surnommée la Californie du Sud, Sierra Gorda devint la Cité de l'Air.",
-    "L'essor de l'argent dura une quinzaine d'années. Quand Caracoles déclina, Sierra Gorda perdit aussi des habitants, mais ne disparut pas. Tout au long du vingtième siècle, elle resta liée à la mine : de nombreux mineurs indépendants et travailleurs s'y installèrent, et une usine minière implantée dans les années soixante-dix contribua à la création de la commune en 1980.",
-    "Aujourd'hui, Sierra Gorda est un village à l'identité propre. Chaque été, il célèbre le Festival del Desierto et, chaque année, ses pompiers et ses habitants se rendent en pèlerinage au cimetière de Caracoles pour honorer les anciens volontaires. Parcourez ses rues et discutez avec ses habitants : ici, l'histoire minière est toujours vivante."
+    "Son nom est attribué au scientifique Ignacio Domeyko, qui aurait ainsi décrit les collines basses et arrondies de ce secteur du désert. Le village est né vers 1872, peu après la découverte de l’argent de Caracoles, comme un hameau sur la route des charrettes qui apportaient vivres, eau et matériaux à la mine.",
+    "En 1885, le chemin de fer est arrivé, et en 1889 a été construite la gare, un bâtiment en pin d’Oregon de style anglais. Avec le train sont arrivés des comptoirs d’achat de minerai, des hôtels, des boutiques et des auberges. Tandis que Caracoles était surnommée la Californie du Sud, Sierra Gorda était connue comme la Ville de l’Air.",
+    "Quand l’argent de Caracoles a décliné, Sierra Gorda a perdu des habitants, mais n’a pas disparu. Elle est restée liée aux mines et au chemin de fer. En 1980 a été créée la commune qui porte son nom, avec Baquedano pour chef-lieu.",
+    "Aujourd’hui, Sierra Gorda est un village à l’identité propre. Chaque été, il célèbre le Festival du Désert, et chaque année ses pompiers et ses habitants se rendent en pèlerinage au cimetière de Caracoles pour honorer les anciens volontaires. Parcourez ses rues et parlez avec ses habitants : ici, l’histoire minière est toujours vivante."
   ],
   "caracoles": [
-    "Nous vous invitons à voyager jusqu'à l'ancienne mine de Caracoles, l'une des grandes découvertes d'argent du dix-neuvième siècle.",
-    "En mars 1870, une expédition organisée par le prospecteur José Díaz Gana partit d'Antofagasta et découvrit de l'argent natif dans la sierra de Caracoles. À cette époque, ce territoire appartenait à la Bolivie. La nouvelle se répandit vite et des milliers de personnes arrivèrent pour tenter leur chance. La ruée fut telle que Caracoles fut surnommée la Californie du Sud.",
-    "En 1871, environ mille personnes vivaient ici ; l'année suivante, deux fois plus ; et en 1874, elles étaient près de cinq mille. Deux villages principaux se formèrent, Norte et Isla, avec des rues, une église, une poste, une prison, une caserne, des pompiers, des théâtres, des hôtels, des boutiques et des cimetières. De nombreux migrants venaient de Copiapó et de Coquimbo.",
-    "La vie des pirquineros, les mineurs indépendants, était rude. Ils construisaient leurs maisons en pierres près du filon qu'ils exploitaient, les couvraient de sacs ou de ponchos et dormaient sur des banquettes de pierre et de terre. Les nuits froides, ils se réchauffaient avec du thé, du café ou de l'eau bouillie, et délimitaient leurs concessions avec de petits tas de pierres.",
-    "À partir du milieu des années 1870, la chute du prix de l'argent et l'épuisement des filons les plus riches entraînèrent pauvreté et chômage. Puis la guerre du Pacifique redessina la carte, et le territoire passa au Chili. Au vingtième siècle, il y eut de nouvelles tentatives d'exploitation, mais le site se dépeupla peu à peu, notamment à cause du manque d'eau.",
-    "Aujourd'hui, Caracoles est un site archéologique en ruines, dans une zone difficile d'accès et proche de mines en activité. C'est pourquoi nous vous invitons à le découvrir grâce à cet audioguide. Ses pierres, ses maisons et ses cimetières gardent la mémoire de ceux qui rêvèrent d'argent au milieu du désert."
+    "Nous vous invitons à voyager jusqu’aux anciennes mines d’argent de Caracoles, l’une des grandes découvertes d’argent du dix-neuvième siècle.",
+    "En mars 1870, une expédition organisée par le prospecteur José Díaz Gana quitta Antofagasta et trouva de l’argent natif dans la sierra de Caracoles. À cette époque, ce territoire appartenait à la Bolivie. La nouvelle se répandit vite et des milliers de personnes arrivèrent en quête de fortune. La ruée fut si grande que Caracoles fut surnommée la Californie du Sud.",
+    "En 1871, environ mille personnes vivaient ici ; l’année suivante, le double ; et en 1874, elles étaient près de cinq mille. Deux placillas principales se formèrent, Norte et Isla, avec des rues, une église, une poste, une prison, une caserne, des pompiers, des théâtres, des hôtels, des boutiques et des cimetières. De nombreux migrants vinrent de Copiapó et de Coquimbo.",
+    "La vie des pirquineros, les mineurs indépendants, était rude. Ils bâtissaient leurs maisons en pierre près du filon qu’ils exploitaient, les couvraient de sacs ou de ponchos et dormaient sur des banquettes de pierre et de terre. Les nuits froides, ils se réchauffaient avec du thé, du café ou de l’eau bouillie.",
+    "À partir du milieu des années 1870, l’épuisement des filons les plus riches apporta pauvreté et chômage. Puis la guerre du Pacifique changea la carte, et le territoire passa au Chili. Au vingtième siècle, il y eut de nouvelles tentatives d’exploitation, mais la mine se dépeupla peu à peu.",
+    "Aujourd’hui, Caracoles est un site archéologique, dans une zone difficile d’accès et proche d’exploitations minières. C’est pourquoi nous vous invitons à la découvrir grâce à cet audioguide. Ses pierres, ses maisons et ses cimetières gardent la mémoire de ceux qui rêvèrent d’argent au milieu du désert."
   ],
   "mausoleo-caracoles": [
-    "Dans l'ancien cimetière de Caracoles se dresse un lieu très particulier : le mausolée des pompiers.",
-    "À l'époque de sa splendeur, Caracoles comptait des compagnies de pompiers volontaires. Dans un village construit en bois et en matériaux fragiles, le feu était une menace permanente. Au milieu des années 1870, un grand incendie ravagea la mine, et parmi les victimes figuraient des pompiers, dont des volontaires boliviens.",
-    "Ce mausolée fut construit pour les honorer. Sa structure est en pin d'Oregon, recouverte de plaques de zinc et ornée de moulures en bois aux angles. Il est couronné d'une tour en bois sculpté qui abritait autrefois une cloche. L'entrée est orientée au sud, et à l'intérieur se trouve un escalier très fragile.",
-    "Tant que les pirquineros vécurent à Caracoles, le mausolée fut bien entretenu, avec les casques, les uniformes et un sabre des anciens volontaires. Lorsque la mine fut abandonnée, les pillages détruisirent une grande partie de cet héritage. Les pompiers le refermèrent et protégèrent les tombes.",
-    "Chaque année, autour de l'anniversaire de Sierra Gorda, les pompiers de la commune et la communauté organisent un pèlerinage : ils célèbrent une messe, chantent l'hymne national, défilent et déposent des fleurs dans le mausolée. Pour de nombreuses familles d'anciens pirquineros, c'est la visite la plus attendue de l'année.",
-    "C'est un lieu funéraire et de mémoire. Si vous participez un jour au pèlerinage, faites-le avec respect : n'entrez pas dans le mausolée et ne touchez à aucun reste. Sa préservation dépend de nous tous."
+    "Dans l’ancien cimetière de Caracoles se dresse un lieu très particulier : le mausolée des pompiers.",
+    "Aux grandes heures de la mine, Caracoles comptait des compagnies de pompiers volontaires. Dans un village bâti en bois et en matériaux fragiles, le feu était une menace constante. Au milieu des années 1870, un grand incendie ravagea la mine. Imaginez les cloches d’alarme dans la nuit, les volontaires courant avec leurs pompes à bras et le vent du désert attisant les flammes.",
+    "Ce mausolée fut érigé pour honorer ces pompiers. Sa structure est en pin d’Oregon, revêtue de plaques de zinc, avec des moulures en bois aux angles. Elle est couronnée d’une tour en bois sculpté qui accueillait autrefois une cloche.",
+    "Quand la mine s’est dépeuplée, le pillage a détruit une grande partie du cimetière. En 1999, des pompiers d’Antofagasta ont trouvé le mausolée ouvert, ont remis les restes en ordre et l’ont de nouveau scellé.",
+    "Depuis, les pompiers de Sierra Gorda et la communauté organisent des pèlerinages : ils célèbrent une messe, chantent l’hymne national, défilent et déposent des fleurs au mausolée. Pour de nombreuses familles d’anciens pirquineros, c’est une visite très attendue.",
+    "C’est un lieu funéraire et de mémoire. Si un jour vous participez au pèlerinage, faites-le avec respect : n’entrez pas dans le mausolée et ne touchez pas aux restes. Sa conservation dépend de tous."
   ]
 }

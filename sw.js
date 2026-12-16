@@ -1,11 +1,11 @@
-/* Historias de la Pampa – Service Worker v2.1.0
+/* Historias de la Pampa – Service Worker v2.2.0
    - Precarga la aplicación (funciona sin conexión).
    - Fotografías y audios MP3: cada versión tiene su propia dirección (?v=…), así nunca se muestra
      una versión antigua cuando hay conexión; sin conexión se usa la versión guardada más reciente.
    - Audios: responde solicitudes parciales (Range) desde el caché para reproducir sin conexión.
    - Las teselas de OpenStreetMap NO se guardan (respeto a su política de uso).
    - El panel de administración (admin.html) nunca se guarda en caché. */
-const VERSION = 'hdlp-v2.1.0';
+const VERSION = 'hdlp-v2.2.0';
 const PHOTO_CACHE = 'hdlp-photos-runtime';
 const SHELL = [
   './', 'index.html', 'styles.css', 'app.js', 'stamps.js', 'manifest.json', 'favicon.svg', 'favicon.ico',
